@@ -1,0 +1,827 @@
+"use strict";
+
+/* Diplomat Study Archive | Vanilla JavaScript | no paid dependencies */
+(() => {
+  const ARCHIVE_URL = "./archive.json";
+  const NEWS_URL = "./news.json";
+  const STORAGE_KEY = "dsa.personal.v1";
+  const STORAGE_VERSION = 1;
+  const MAX_IMPORT_BYTES = 5 * 1024 * 1024;
+  const MAX_NOTE_LENGTH = 100000;
+  const SOURCE_LABELS = {
+    ifans: "국립외교원", mofa: "외교부",
+    foreign_affairs: "Foreign Affairs", foreign_policy: "Foreign Policy"
+  };
+  const TYPE_LABELS = {
+    concept: "핵심 이론", case: "국제법 판례", exam: "기출문제", note: "학습 정리"
+  };
+  const state = {
+    archive: [], news: [], newsUpdatedAt: null,
+    archiveLoaded: false, newsLoaded: false,
+    archiveFilter: { subject: "all", type: "all", year: "all", sort: "newest", query: "" },
+    newsFilter: { source: "all", sort: "newest", query: "" },
+    personalTab: "bookmarks", activeMaterialId: null,
+    personal: { version: STORAGE_VERSION, bookmarks: {}, completed: {}, notes: {}, scraps: {} }
+  };
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, className = "", content = "") => {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (content !== undefined && content !== null) node.textContent = String(content);
+    return node;
+  };
+  const text = (value) => String(value ?? "");
+  const isRecord = (value) => value !== null && typeof value === "object" && !Array.isArray(value);
+  const hasOwn = (obj, key) => Object.prototype.hasOwnProperty.call(obj, key);
+  const normalize = (value) => text(value).normalize("NFKC").toLocaleLowerCase().trim();
+  const lines = (value) => text(value).split(/\r?\n/).map(s => s.trim()).filter(Boolean);
+  const csv = (value) => text(value).split(",").map(s => s.trim()).filter(Boolean);
+  const debounce = (fn, ms = 140) => {
+    let handle;
+    return (...args) => { clearTimeout(handle); handle = setTimeout(() => fn(...args), ms); };
+  };
+  const formatDate = (value) => {
+    if (value === null || value === undefined || value === "") return "날짜 미상";
+    const date = new Date(value);
+    return Number.isNaN(date.getTime()) ? "날짜 미상" :
+      new Intl.DateTimeFormat("ko-KR", { timeZone: "Asia/Seoul", year: "numeric", month: "2-digit", day: "2-digit" }).format(date);
+  };
+  const millis = (value) => {
+    const date = new Date(value);
+    return Number.isNaN(date.getTime()) ? 0 : date.getTime();
+  };
+  const nonempty = (value) => typeof value === "string" && value.trim().length > 0;
+  const arrayStrings = (value) => Array.isArray(value) ? value.filter(v => typeof v === "string") : [];
+  function safeUrl(value) {
+    try {
+      const url = new URL(value);
+      return ["https:", "http:"].includes(url.protocol) ? url.href : null;
+    } catch { return null; }
+  }
+  function toast(message, kind = "success") {
+    const holder = $("toast-container");
+    const node = el("div", `toast ${kind}`, message);
+    node.setAttribute("role", kind === "error" ? "alert" : "status");
+    holder.append(node);
+    setTimeout(() => node.remove(), 3500);
+  }
+  function makeButton(label, className, handler, options = {}) {
+    const btn = el("button", className, label);
+    btn.type = "button";
+    if (options.pressed !== undefined) btn.setAttribute("aria-pressed", String(options.pressed));
+    if (options.title) btn.title = options.title;
+    btn.addEventListener("click", handler);
+    return btn;
+  }
+  function openDialog(id) {
+    const dialog = $(id);
+    if (dialog && !dialog.open) dialog.showModal();
+  }
+  function closeDialog(id) {
+    const dialog = $(id);
+    if (dialog?.open) dialog.close();
+  }
+  function resetDialog() {
+    document.querySelectorAll('dialog.modal').forEach(dialog => {
+      dialog.addEventListener("click", event => {
+        if (event.target === dialog) dialog.close();
+      });
+    });
+    document.querySelectorAll("[data-close-dialog]").forEach(btn => {
+      btn.addEventListener("click", () => closeDialog(btn.dataset.closeDialog));
+    });
+  }
+  function confirmAction(message, onAccept) {
+    $("confirm-dialog-message").textContent = message;
+    const accept = $("confirm-accept-btn");
+    const cancel = $("confirm-cancel-btn");
+    const dialog = $("confirm-dialog");
+    const abort = new AbortController();
+    const dismiss = () => { abort.abort(); closeDialog("confirm-dialog"); };
+    accept.addEventListener("click", () => { dismiss(); onAccept(); }, { signal: abort.signal });
+    cancel.addEventListener("click", dismiss, { signal: abort.signal });
+    dialog.addEventListener("close", () => abort.abort(), { signal: abort.signal });
+    openDialog("confirm-dialog");
+  }
+
+  /* 1. Persistent personal state: local-only, no remote writes. */
+  function cleanBooleanMap(value) {
+    const result = {};
+    if (!isRecord(value)) return result;
+    for (const [key, flag] of Object.entries(value)) {
+      if (key && key.length <= 350 && flag === true) result[key] = true;
+    }
+    return result;
+  }
+  function cleanNotes(value) {
+    const result = {};
+    if (!isRecord(value)) return result;
+    for (const [key, body] of Object.entries(value)) {
+      if (key && key.length <= 350 && typeof body === "string" && body.trim()) {
+        result[key] = body.slice(0, MAX_NOTE_LENGTH);
+      }
+    }
+    return result;
+  }
+  function cleanScraps(value) {
+    const result = {};
+    if (!isRecord(value)) return result;
+    for (const [key, entry] of Object.entries(value)) {
+      if (!key || key.length > 350 || !isRecord(entry)) continue;
+      const url = safeUrl(entry.url);
+      if (!url) continue;
+      result[key] = {
+        id: key, url,
+        title: text(entry.title).slice(0, 500),
+        summary: text(entry.summary).slice(0, 4000),
+        source: text(entry.source).slice(0, 100),
+        sourceName: text(entry.sourceName).slice(0, 150),
+        publishedAt: nonempty(entry.publishedAt) ? entry.publishedAt : null,
+        savedAt: nonempty(entry.savedAt) ? entry.savedAt : new Date().toISOString()
+      };
+    }
+    return result;
+  }
+  function cleanPersonal(raw) {
+    if (!isRecord(raw) || raw.version !== STORAGE_VERSION) {
+      throw new Error("지원하지 않는 백업 형식입니다.");
+    }
+    return {
+      version: STORAGE_VERSION,
+      bookmarks: cleanBooleanMap(raw.bookmarks),
+      completed: cleanBooleanMap(raw.completed),
+      notes: cleanNotes(raw.notes),
+      scraps: cleanScraps(raw.scraps)
+    };
+  }
+  function loadPersonal() {
+    try {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      if (saved) state.personal = cleanPersonal(JSON.parse(saved));
+    } catch (err) {
+      console.warn("개인 학습 데이터를 읽지 못했습니다:", err);
+      toast("저장된 학습 데이터를 읽지 못했습니다. 백업을 확인하세요.", "error");
+    }
+  }
+  function savePersonal() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state.personal));
+      return true;
+    } catch (err) {
+      console.error("개인 학습 데이터 저장 실패:", err);
+      toast("브라우저 저장 공간이 부족하거나 저장이 차단되었습니다.", "error");
+      return false;
+    }
+  }
+  function persistChange(update) {
+    const snapshot = JSON.stringify(state.personal);
+    update();
+    if (!savePersonal()) {
+      state.personal = JSON.parse(snapshot);
+      return false;
+    }
+    updateStats();
+    if (!$('my-study-view').hidden) renderPersonal();
+    return true;
+  }
+  function toggleMap(mapName, id) {
+    if (!id) return false;
+    return persistChange(() => {
+      if (state.personal[mapName][id]) delete state.personal[mapName][id];
+      else state.personal[mapName][id] = true;
+    });
+  }
+  function toggleBookmark(id) {
+    if (toggleMap("bookmarks", id)) {
+      renderArchive();
+      refreshMaterialButtons();
+    }
+  }
+  function toggleComplete(id) {
+    if (toggleMap("completed", id)) {
+      renderArchive();
+      refreshMaterialButtons();
+    }
+  }
+  function updateStats() {
+    const set = (id, value) => { if ($(id)) $(id).textContent = String(value); };
+    set("total-materials-count", state.archive.length);
+    set("completed-materials-count", Object.keys(state.personal.completed).filter(id => state.archive.some(item => item.id === id)).length);
+    set("bookmarked-materials-count", Object.keys(state.personal.bookmarks).filter(id => state.archive.some(item => item.id === id)).length);
+    set("my-completed-count", Object.keys(state.personal.completed).length);
+    set("my-bookmarks-count", Object.keys(state.personal.bookmarks).length);
+    set("my-notes-count", Object.keys(state.personal.notes).length);
+    set("my-scraps-count", Object.keys(state.personal.scraps).length);
+  }
+
+  /* 2. Shared JSON ingestion and light schema checks. */
+  async function readJson(url) {
+    const response = await fetch(url, { cache: "no-cache" });
+    if (!response.ok) throw new Error(`${url}: HTTP ${response.status}`);
+    return response.json();
+  }
+  function normalizeArchiveItem(item) {
+    if (!isRecord(item) || !nonempty(item.id) || !nonempty(item.title)) return null;
+    return { ...item, id: item.id.trim(), title: item.title.trim(),
+      subject: text(item.subject), type: text(item.type),
+      year: Number.isInteger(Number(item.year)) && item.year !== null && item.year !== "" ? Number(item.year) : null,
+      summary: text(item.summary), keywords: arrayStrings(item.keywords), relatedIds: arrayStrings(item.relatedIds),
+      issues: arrayStrings(item.issues), holdings: arrayStrings(item.holdings),
+      legalBases: arrayStrings(item.legalBases), examPoints: arrayStrings(item.examPoints),
+      sources: Array.isArray(item.sources) ? item.sources.filter(isRecord) : [],
+      answerOutline: Array.isArray(item.answerOutline) ? item.answerOutline.filter(isRecord) : []
+    };
+  }
+  function normalizeNewsItem(item) {
+    if (!isRecord(item) || !nonempty(item.id) || !nonempty(item.title) || !safeUrl(item.url)) return null;
+    return {
+      id: item.id.trim(), title: item.title.trim(), url: safeUrl(item.url),
+      summary: text(item.summary), source: text(item.source),
+      sourceName: text(item.sourceName || SOURCE_LABELS[item.source] || item.source),
+      publishedAt: typeof item.publishedAt === "string" ? item.publishedAt : null,
+      keywords: arrayStrings(item.keywords)
+    };
+  }
+  async function loadArchive() {
+    $("archive-loading").hidden = false;
+    $("archive-error").hidden = true;
+    try {
+      const payload = await readJson(ARCHIVE_URL);
+      if (!isRecord(payload) || !Array.isArray(payload.items)) throw new Error("archive.json의 items 배열이 없습니다.");
+      const seen = new Set();
+      state.archive = payload.items.map(normalizeArchiveItem).filter(item => {
+        if (!item || seen.has(item.id)) return false;
+        seen.add(item.id);
+        return true;
+      });
+      state.archiveLoaded = true;
+      fillYearFilter();
+      renderArchive();
+      updateStats();
+      renderPersonal();
+    } catch (err) {
+      console.error("아카이브 불러오기 오류:", err);
+      state.archiveLoaded = false;
+      $("archive-error").hidden = false;
+      $("archive-result-count").textContent = "자료를 불러올 수 없습니다.";
+    } finally {
+      $("archive-loading").hidden = true;
+    }
+  }
+  async function loadNews() {
+    $("news-loading").hidden = false;
+    $("news-error").hidden = true;
+    try {
+      const payload = await readJson(NEWS_URL);
+      if (!isRecord(payload) || !Array.isArray(payload.items)) throw new Error("news.json의 items 배열이 없습니다.");
+      const seen = new Set();
+      state.news = payload.items.map(normalizeNewsItem).filter(item => {
+        if (!item || seen.has(item.id)) return false;
+        seen.add(item.id);
+        return true;
+      });
+      state.newsUpdatedAt = payload.updatedAt || null;
+      state.newsLoaded = true;
+      $("news-updated-at").textContent = state.newsUpdatedAt ? formatDate(state.newsUpdatedAt) : "아직 수집되지 않음";
+      renderNews();
+      renderPersonal();
+    } catch (err) {
+      console.error("뉴스 불러오기 오류:", err);
+      state.newsLoaded = false;
+      $("news-error").hidden = false;
+      $("news-result-count").textContent = "뉴스를 불러올 수 없습니다.";
+      $("news-updated-at").textContent = "확인 불가";
+    } finally {
+      $("news-loading").hidden = true;
+    }
+  }
+
+  /* 3. Navigation and filtering. */
+  function switchView(view) {
+    if (!["archive", "news", "my-study"].includes(view)) return;
+    const ids = { archive: "archive-view", news: "news-view", "my-study": "my-study-view" };
+    for (const [key, id] of Object.entries(ids)) $(id).hidden = key !== view;
+    document.querySelectorAll("[data-view]").forEach(btn => {
+      const active = btn.dataset.view === view;
+      btn.classList.toggle("active", active);
+      if (active) btn.setAttribute("aria-current", "page");
+      else btn.removeAttribute("aria-current");
+    });
+    $("mobile-nav").hidden = true;
+    $("mobile-menu-btn").setAttribute("aria-expanded", "false");
+    if (view === "my-study") renderPersonal();
+    window.scrollTo({ top: 0, behavior: "auto" });
+  }
+  function setPressedWithin(containerId, attribute, value) {
+    $(containerId).querySelectorAll(`[${attribute}]`).forEach(btn => {
+      const active = btn.dataset[attribute.replace(/^data-/, "").replace(/-([a-z])/g, (_, c) => c.toUpperCase())] === value;
+      btn.classList.toggle("active", active);
+      btn.setAttribute("aria-pressed", String(active));
+    });
+  }
+  function fillYearFilter() {
+    const selector = $("archive-year-filter");
+    const years = [...new Set(state.archive.map(item => item.year).filter(Number.isInteger))].sort((a, b) => b - a);
+    selector.replaceChildren(new Option("전체 연도", "all"));
+    years.forEach(year => selector.add(new Option(`${year}년`, String(year))));
+    if (!years.includes(Number(state.archiveFilter.year))) state.archiveFilter.year = "all";
+    selector.value = state.archiveFilter.year;
+  }
+  function searchableArchive(item) {
+    return normalize([
+      item.title, item.originalTitle, item.summary, item.content, item.subject,
+      item.type, item.year, item.questionText, item.court,
+      ...item.keywords, ...item.issues, ...item.examPoints, ...item.holdings, ...item.legalBases
+    ].join(" "));
+  }
+  function filteredArchive() {
+    const f = state.archiveFilter;
+    const items = state.archive.filter(item =>
+      (f.subject === "all" || item.subject === f.subject) &&
+      (f.type === "all" || item.type === f.type) &&
+      (f.year === "all" || String(item.year) === f.year) &&
+      (!f.query || searchableArchive(item).includes(normalize(f.query)))
+    );
+    items.sort((a, b) => {
+      if (f.sort === "title") return a.title.localeCompare(b.title, "ko");
+      const diff = (a.year ?? 0) - (b.year ?? 0);
+      return (f.sort === "oldest" ? diff : -diff) || a.title.localeCompare(b.title, "ko");
+    });
+    return items;
+  }
+  function renderArchive() {
+    if (!state.archiveLoaded) return;
+    const items = filteredArchive();
+    const parent = $("archive-list");
+    const fragment = document.createDocumentFragment();
+    items.forEach(item => fragment.append(createArchiveCard(item)));
+    parent.replaceChildren(fragment);
+    $("archive-empty").hidden = items.length > 0;
+    $("archive-result-count").textContent = `${items.length}개 자료 / 전체 ${state.archive.length}개`;
+  }
+  function createArchiveCard(item) {
+    const card = el("article", "archive-card");
+    const header = el("div", "archive-card-header");
+    header.append(el("span", "material-category", `${item.subject} · ${TYPE_LABELS[item.type] || item.type}`));
+    if (item.year !== null) header.append(el("span", "card-meta", `${item.year}년`));
+    const heading = el("h3", "archive-card-title");
+    heading.append(makeButton(item.title, "", () => openMaterial(item.id)));
+    const summary = el("p", "archive-card-summary", item.summary);
+    const tags = el("div", "archive-keywords");
+    item.keywords.slice(0, 4).forEach(keyword => tags.append(el("span", "keyword", keyword)));
+    const footer = el("div", "archive-card-footer");
+    const open = makeButton("상세 보기", "card-open-button", () => openMaterial(item.id));
+    const actions = el("div", "archive-card-actions");
+    const bookmark = !!state.personal.bookmarks[item.id];
+    const completed = !!state.personal.completed[item.id];
+    actions.append(
+      makeButton(bookmark ? "★" : "☆", "bookmark-btn" + (bookmark ? " active" : ""), () => toggleBookmark(item.id), { pressed: bookmark, title: "중요 자료 표시" }),
+      makeButton(completed ? "✓ 완료" : "✓", "complete-btn" + (completed ? " active" : ""), () => toggleComplete(item.id), { pressed: completed, title: "암기 완료 표시" })
+    );
+    footer.append(open, actions);
+    card.append(header, heading, summary, tags, footer);
+    return card;
+  }
+  function filteredNews() {
+    const f = state.newsFilter;
+    const items = state.news.filter(item =>
+      (f.source === "all" || item.source === f.source) &&
+      (!f.query || normalize([item.title, item.summary, item.sourceName, ...item.keywords].join(" ")).includes(normalize(f.query)))
+    );
+    items.sort((a, b) => {
+      const diff = millis(a.publishedAt) - millis(b.publishedAt);
+      return (f.sort === "oldest" ? diff : -diff) || a.title.localeCompare(b.title, "ko");
+    });
+    return items;
+  }
+  function createNewsCard(item) {
+    const article = el("article", "news-card");
+    const content = el("div", "news-card-content");
+    const meta = el("div", "news-card-meta");
+    const source = el("span", "news-source", item.sourceName || SOURCE_LABELS[item.source] || "출처 미상");
+    source.dataset.source = item.source;
+    const date = el("time", "", formatDate(item.publishedAt));
+    if (item.publishedAt) date.dateTime = item.publishedAt;
+    meta.append(source, date);
+    const heading = el("h3", "news-card-title");
+    const anchor = el("a", "", item.title);
+    anchor.href = item.url;
+    anchor.target = "_blank";
+    anchor.rel = "noopener noreferrer";
+    heading.append(anchor);
+    content.append(meta, heading, el("p", "news-card-summary", item.summary));
+    const actions = el("div", "news-card-actions");
+    const saved = !!state.personal.scraps[item.id];
+    actions.append(makeButton(saved ? "★ 스크랩됨" : "☆ 스크랩", "scrap-btn" + (saved ? " active" : ""), () => toggleScrap(item), { pressed: saved }));
+    const link = el("a", "news-original-link", "원문 보기 ↗");
+    link.href = item.url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    actions.append(link);
+    article.append(content, actions);
+    return article;
+  }
+  function renderNews() {
+    if (!state.newsLoaded) return;
+    const items = filteredNews();
+    const fragment = document.createDocumentFragment();
+    items.forEach(item => fragment.append(createNewsCard(item)));
+    $("news-list").replaceChildren(fragment);
+    $("news-empty").hidden = items.length > 0;
+    $("news-result-count").textContent = `${items.length}개 기사 / 전체 ${state.news.length}개`;
+  }
+  function toggleScrap(item) {
+    if (persistChange(() => {
+      if (state.personal.scraps[item.id]) delete state.personal.scraps[item.id];
+      else state.personal.scraps[item.id] = {
+        id: item.id, title: item.title, summary: item.summary, url: item.url,
+        source: item.source, sourceName: item.sourceName, publishedAt: item.publishedAt,
+        savedAt: new Date().toISOString()
+      };
+    })) renderNews();
+  }
+
+  /* 4. Material detail, official sources, exam outlines, and memos. */
+  function appendTextSection(container, heading, content) {
+    if (!nonempty(content)) return;
+    container.append(el("h3", "", heading), el("p", "", content));
+  }
+  function appendListSection(container, heading, list) {
+    if (!Array.isArray(list) || !list.length) return;
+    container.append(el("h3", "", heading));
+    const ul = el("ul");
+    list.forEach(value => ul.append(el("li", "", value)));
+    container.append(ul);
+  }
+  function appendSources(container, sources) {
+    if (!sources.length) return;
+    container.append(el("h3", "", "근거 및 공식 출처"));
+    const list = el("ul");
+    sources.forEach(source => {
+      const href = safeUrl(source.url);
+      if (!href) return;
+      const li = el("li");
+      const a = el("a", "", source.label || href);
+      a.href = href;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      li.append(a);
+      list.append(li);
+    });
+    container.append(list);
+  }
+  function appendExamOutline(container, outline) {
+    if (!outline.length) return;
+    container.append(el("h3", "", "배점별 답안 목차"));
+    const table = el("table");
+    const head = el("thead");
+    const hr = el("tr");
+    ["목차", "배점", "내용"].forEach(label => hr.append(el("th", "", label)));
+    head.append(hr);
+    const body = el("tbody");
+    outline.forEach(entry => {
+      const tr = el("tr");
+      [entry.heading, entry.points ?? "-", entry.body].forEach(value => tr.append(el("td", "", value)));
+      body.append(tr);
+    });
+    table.append(head, body);
+    container.append(table);
+  }
+  function openMaterial(id) {
+    const item = state.archive.find(record => record.id === id);
+    if (!item) { toast("해당 자료를 찾을 수 없습니다.", "error"); return; }
+    state.activeMaterialId = id;
+    $("material-dialog-title").textContent = item.title;
+    $("material-dialog-category").textContent = `${item.subject} · ${TYPE_LABELS[item.type] || item.type}`;
+    const meta = $("material-dialog-meta");
+    meta.replaceChildren();
+    [item.year !== null ? `${item.year}년` : "", item.court || "", item.questionNumber || "", item.totalPoints != null ? `${item.totalPoints}점` : ""].filter(Boolean).forEach(value => meta.append(el("span", "", value)));
+    const area = $("material-dialog-content");
+    area.replaceChildren();
+    if (item.summary) appendTextSection(area, "개요", item.summary);
+    if (item.originalTitle) appendTextSection(area, "공식 사건명", item.originalTitle);
+    if (item.questionText) appendTextSection(area, "문제 원문", item.questionText);
+    if (item.content) appendTextSection(area, "상세 설명", item.content);
+    appendListSection(area, "핵심 쟁점", item.issues);
+    appendListSection(area, "판시 요지", item.holdings);
+    appendListSection(area, "법적 근거", item.legalBases);
+    appendListSection(area, "답안 작성 핵심 논점", item.examPoints);
+    appendExamOutline(area, item.answerOutline);
+    if (item.relatedIds.length) {
+      const related = item.relatedIds.map(x => state.archive.find(y => y.id === x)).filter(Boolean);
+      if (related.length) {
+        area.append(el("h3", "", "관련 학습 자료"));
+        related.forEach(record => area.append(makeButton(record.title, "secondary-button", () => openMaterial(record.id))));
+      }
+    }
+    appendSources(area, item.sources);
+    if (item.verified === false) area.append(el("p", "status-warning", "※ 이 자료는 공식 근거와의 대조가 완료되지 않았습니다."));
+    $("material-memo").value = state.personal.notes[id] || "";
+    $("memo-save-status").textContent = "";
+    refreshMaterialButtons();
+    openDialog("material-dialog");
+  }
+  function refreshMaterialButtons() {
+    const id = state.activeMaterialId;
+    if (!id) return;
+    const bookmark = !!state.personal.bookmarks[id];
+    const complete = !!state.personal.completed[id];
+    $("material-bookmark-btn").textContent = bookmark ? "★ 중요 자료 해제" : "☆ 중요 자료";
+    $("material-complete-btn").textContent = complete ? "✓ 암기 완료 해제" : "✓ 암기 완료";
+    $("material-bookmark-btn").setAttribute("aria-pressed", String(bookmark));
+    $("material-complete-btn").setAttribute("aria-pressed", String(complete));
+  }
+  function saveMemo() {
+    const id = state.activeMaterialId;
+    if (!id) return;
+    const memo = $("material-memo").value;
+    if (memo.length > MAX_NOTE_LENGTH) { toast(`메모는 최대 ${MAX_NOTE_LENGTH}자까지 저장할 수 있습니다.`, "error"); return; }
+    if (persistChange(() => {
+      if (memo.trim()) state.personal.notes[id] = memo;
+      else delete state.personal.notes[id];
+    })) {
+      $("memo-save-status").textContent = "저장되었습니다.";
+      toast("단권화 메모를 저장했습니다.");
+    }
+  }
+
+  /* 5. Personal study: supports old bookmarks and saved news snapshots. */
+  function switchPersonalTab(tab) {
+    if (!["bookmarks", "completed", "notes", "scraps"].includes(tab)) return;
+    state.personalTab = tab;
+    document.querySelectorAll("[data-personal-tab]").forEach(btn => {
+      const active = btn.dataset.personalTab === tab;
+      btn.classList.toggle("active", active);
+      btn.setAttribute("aria-pressed", String(active));
+    });
+    renderPersonal();
+  }
+  function renderPersonal() {
+    const parent = $("personal-content");
+    const tab = state.personalTab;
+    const fragment = document.createDocumentFragment();
+    let count = 0;
+    if (tab === "scraps") {
+      const records = Object.values(state.personal.scraps).sort((a, b) => millis(b.savedAt) - millis(a.savedAt));
+      records.forEach(item => fragment.append(createNewsCard(item)));
+      count = records.length;
+    } else {
+      const collection = tab === "bookmarks" ? state.personal.bookmarks : tab === "completed" ? state.personal.completed : state.personal.notes;
+      const ids = Object.keys(collection);
+      const grid = el("div", "archive-grid");
+      ids.forEach(id => {
+        const item = state.archive.find(record => record.id === id);
+        if (item) grid.append(createArchiveCard(item));
+        else {
+          const note = el("article", "personal-item");
+          note.append(el("h3", "", id), el("p", "", "현재 공개 아카이브에서 찾을 수 없는 자료입니다."));
+          if (tab === "notes") note.append(el("p", "", state.personal.notes[id]));
+          note.append(makeButton("이 기록 삭제", "secondary-button", () => {
+            confirmAction("공개 아카이브에서 찾을 수 없는 이 개인 기록을 삭제할까요?", () => {
+              if (persistChange(() => { delete state.personal[tab][id]; })) renderPersonal();
+            });
+          }));
+          grid.append(note);
+        }
+      });
+      fragment.append(grid);
+      count = ids.length;
+    }
+    parent.replaceChildren(fragment);
+    $("personal-empty").hidden = count > 0;
+    updateStats();
+  }
+
+  /* 6. Export/import and destructive reset (explicit confirmation). */
+  function downloadJson(payload, filename) {
+    const blob = new Blob([JSON.stringify(payload, null, 2) + "\n"], { type: "application/json;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = filename;
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+  function exportPersonal() {
+    const date = new Date().toISOString().slice(0, 10);
+    downloadJson({ ...state.personal, exportedAt: new Date().toISOString() }, `diplomat-study-backup-${date}.json`);
+    toast("학습 데이터 백업 파일을 만들었습니다.");
+  }
+  async function importPersonalFile(file) {
+    if (!file) return;
+    if (file.size > MAX_IMPORT_BYTES) { toast("백업 파일은 5MB 이하여야 합니다.", "error"); return; }
+    let incoming;
+    try {
+      incoming = cleanPersonal(JSON.parse(await file.text()));
+    } catch (err) {
+      toast("올바른 백업 JSON이 아닙니다: " + err.message, "error");
+      return;
+    }
+    confirmAction("가져온 백업으로 현재 기기의 학습 기록 전체를 대체합니다. 계속할까요?", () => {
+      const previous = state.personal;
+      state.personal = incoming;
+      if (!savePersonal()) { state.personal = previous; return; }
+      renderArchive(); renderNews(); renderPersonal(); updateStats(); refreshMaterialButtons();
+      toast("백업 데이터를 복원했습니다.");
+    });
+  }
+  function resetPersonal() {
+    confirmAction("이 브라우저의 모든 암기 기록, 북마크, 메모, 뉴스 스크랩을 삭제합니다. 삭제 전 백업을 권장합니다. 계속할까요?", () => {
+      const previous = state.personal;
+      state.personal = { version: STORAGE_VERSION, bookmarks: {}, completed: {}, notes: {}, scraps: {} };
+      if (!savePersonal()) { state.personal = previous; return; }
+      $("material-memo").value = "";
+      renderArchive(); renderNews(); renderPersonal(); updateStats(); refreshMaterialButtons();
+      closeDialog("settings-dialog");
+      toast("개인 학습 데이터를 초기화했습니다.");
+    });
+  }
+
+  /* 7. Local-only JSON generator. Never writes to archive.json. */
+  function value(id) { return $(id).value.trim(); }
+  function generateJson(event) {
+    event.preventDefault();
+    const type = value("gen-type");
+    const id = value("gen-id");
+    if (!/^[a-zA-Z0-9_-]+$/.test(id)) { toast("ID에는 영문, 숫자, 하이픈, 밑줄만 사용할 수 있습니다.", "error"); return; }
+    if (state.archive.some(item => item.id === id)) { toast("이미 사용 중인 ID입니다.", "error"); return; }
+    const rawYear = value("gen-year");
+    const year = rawYear ? Number(rawYear) : null;
+    const sourceName = value("gen-source-label");
+    const sourceAddress = value("gen-source-url");
+    if (sourceAddress && !safeUrl(sourceAddress)) { toast("출처 주소는 http 또는 https URL이어야 합니다.", "error"); return; }
+    const entry = {
+      id, type, subject: value("gen-subject"), title: value("gen-title"),
+      year, keywords: csv(value("gen-keywords")), summary: value("gen-summary"),
+      content: value("gen-content"), issues: lines(value("gen-issues")),
+      examPoints: lines(value("gen-exam-points")), relatedIds: csv(value("gen-related-ids")),
+      verified: $("gen-verified").checked,
+      sources: sourceAddress ? [{ label: sourceName || "원문 출처", url: sourceAddress }] : []
+    };
+    if (type === "case") {
+      entry.originalTitle = value("gen-original-title");
+      entry.court = value("gen-court");
+      entry.decisionDate = value("gen-decision-date") || null;
+      entry.holdings = lines(value("gen-holdings"));
+      entry.legalBases = lines(value("gen-legal-bases"));
+    }
+    if (type === "exam") {
+      const number = value("gen-total-points");
+      entry.examName = value("gen-exam-name");
+      entry.questionNumber = value("gen-question-number") || null;
+      entry.totalPoints = number ? Number(number) : null;
+      entry.questionText = value("gen-question-text");
+      entry.answerOutline = lines($("gen-answer-outline").value).map(row => {
+        const [heading = "", points = "", ...parts] = row.split("|").map(part => part.trim());
+        if (!heading) return null;
+        const numeric = points === "" ? null : Number(points);
+        return { heading, points: Number.isFinite(numeric) ? numeric : null, body: parts.join(" | ") };
+      }).filter(Boolean);
+      const allocations = entry.answerOutline.map(x => x.points).filter(x => x !== null);
+      if (entry.totalPoints !== null && allocations.length && allocations.length === entry.answerOutline.length) {
+        const sum = allocations.reduce((total, amount) => total + amount, 0);
+        if (Math.abs(sum - entry.totalPoints) > 0.001) {
+          toast(`목차 배점 합계(${sum})와 문항 배점(${entry.totalPoints})이 다릅니다.`, "warning");
+        }
+      }
+    }
+    $("generated-json").value = JSON.stringify(entry, null, 2);
+    $("generator-output-section").hidden = false;
+    $("generator-status").textContent = "JSON 객체가 생성되었습니다. archive.json의 items 배열에 추가하세요.";
+    $("generator-output-section").scrollIntoView({ behavior: "smooth", block: "nearest" });
+  }
+  function changeGeneratorType() {
+    const type = value("gen-type");
+    $("gen-case-fields").hidden = type !== "case";
+    $("gen-exam-fields").hidden = type !== "exam";
+  }
+  async function copyGeneratedJson() {
+    const generated = $("generated-json").value;
+    if (!generated) return;
+    try {
+      await navigator.clipboard.writeText(generated);
+      $("generator-status").textContent = "클립보드에 복사했습니다.";
+      toast("JSON 코드를 복사했습니다.");
+    } catch {
+      $("generated-json").focus();
+      $("generated-json").select();
+      toast("자동 복사가 제한되었습니다. 선택된 코드를 직접 복사하세요.", "warning");
+    }
+  }
+  function downloadGeneratedJson() {
+    try {
+      const entry = JSON.parse($("generated-json").value);
+      downloadJson(entry, `${entry.id || "archive-item"}.json`);
+    } catch { toast("먼저 JSON을 생성하세요.", "error"); }
+  }
+
+  /* 8. Wire all pre-existing index.html IDs and controls. */
+  function bindEvents() {
+    document.querySelectorAll("[data-view]").forEach(btn => {
+      btn.addEventListener("click", () => switchView(btn.dataset.view));
+    });
+    $("mobile-menu-btn").addEventListener("click", () => {
+      const nav = $("mobile-nav");
+      nav.hidden = !nav.hidden;
+      $("mobile-menu-btn").setAttribute("aria-expanded", String(!nav.hidden));
+    });
+    document.querySelector(".site-logo").addEventListener("click", event => {
+      event.preventDefault();
+      switchView("archive");
+    });
+    $("subject-tabs").addEventListener("click", event => {
+      const btn = event.target.closest("button[data-subject]");
+      if (!btn) return;
+      state.archiveFilter.subject = btn.dataset.subject;
+      setPressedWithin("subject-tabs", "data-subject", btn.dataset.subject);
+      renderArchive();
+    });
+    $("archive-search").addEventListener("input", debounce(event => {
+      state.archiveFilter.query = event.target.value;
+      renderArchive();
+    }));
+    for (const [id, key] of [["archive-type-filter", "type"], ["archive-year-filter", "year"], ["archive-sort", "sort"]]) {
+      $(id).addEventListener("change", event => { state.archiveFilter[key] = event.target.value; renderArchive(); });
+    }
+    $("archive-reset-btn").addEventListener("click", () => {
+      state.archiveFilter = { subject: "all", type: "all", year: "all", sort: "newest", query: "" };
+      $("archive-search").value = "";
+      $("archive-type-filter").value = "all";
+      $("archive-year-filter").value = "all";
+      $("archive-sort").value = "newest";
+      setPressedWithin("subject-tabs", "data-subject", "all");
+      renderArchive();
+    });
+    $("news-source-filters").addEventListener("click", event => {
+      const btn = event.target.closest("button[data-source]");
+      if (!btn) return;
+      state.newsFilter.source = btn.dataset.source;
+      setPressedWithin("news-source-filters", "data-source", btn.dataset.source);
+      renderNews();
+    });
+    $("news-search").addEventListener("input", debounce(event => {
+      state.newsFilter.query = event.target.value;
+      renderNews();
+    }));
+    $("news-sort").addEventListener("change", event => { state.newsFilter.sort = event.target.value; renderNews(); });
+    $("news-reset-btn").addEventListener("click", () => {
+      state.newsFilter = { source: "all", sort: "newest", query: "" };
+      $("news-search").value = "";
+      $("news-sort").value = "newest";
+      setPressedWithin("news-source-filters", "data-source", "all");
+      renderNews();
+    });
+    $("my-study-tabs").addEventListener("click", event => {
+      const btn = event.target.closest("button[data-personal-tab]");
+      if (btn) switchPersonalTab(btn.dataset.personalTab);
+    });
+    $("archive-retry-btn").addEventListener("click", loadArchive);
+    $("news-retry-btn").addEventListener("click", loadNews);
+    $("material-bookmark-btn").addEventListener("click", () => toggleBookmark(state.activeMaterialId));
+    $("material-complete-btn").addEventListener("click", () => toggleComplete(state.activeMaterialId));
+    $("save-memo-btn").addEventListener("click", saveMemo);
+    $("open-settings-btn").addEventListener("click", () => openDialog("settings-dialog"));
+    $("export-data-btn").addEventListener("click", exportPersonal);
+    $("settings-export-btn").addEventListener("click", exportPersonal);
+    $("import-data-btn").addEventListener("click", () => $("import-data-file").click());
+    $("import-data-file").addEventListener("change", async event => {
+      const file = event.target.files?.[0];
+      event.target.value = "";
+      await importPersonalFile(file);
+    });
+    $("clear-personal-data-btn").addEventListener("click", resetPersonal);
+    $("open-json-generator-btn").addEventListener("click", () => {
+      closeDialog("settings-dialog");
+      openDialog("json-generator-dialog");
+    });
+    $("gen-type").addEventListener("change", changeGeneratorType);
+    $("json-generator-form").addEventListener("submit", generateJson);
+    $("json-generator-form").addEventListener("reset", () => {
+      setTimeout(() => { changeGeneratorType(); $("generator-output-section").hidden = true; }, 0);
+    });
+    $("copy-json-btn").addEventListener("click", copyGeneratedJson);
+    $("download-json-btn").addEventListener("click", downloadGeneratedJson);
+    document.addEventListener("keydown", event => {
+      if ((event.ctrlKey || event.metaKey) && event.shiftKey && event.key.toLowerCase() === "j") {
+        event.preventDefault();
+        if (!$("material-dialog").open && !$("confirm-dialog").open) {
+          closeDialog("settings-dialog");
+          openDialog("json-generator-dialog");
+        }
+      }
+    });
+    resetDialog();
+  }
+  function init() {
+    loadPersonal();
+    bindEvents();
+    switchView("archive");
+    changeGeneratorType();
+    updateStats();
+    void Promise.all([loadArchive(), loadNews()]);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init, { once: true });
+  else init();
+})();
