@@ -1,0 +1,1727 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+  <meta
+    name="description"
+    content="외교관후보자 선발시험을 위한 국제정치학, 국제법, 경제학 학습 자료와 기출문제, 국제법 판례 및 최신 외교 이슈 아카이브"
+  >
+  <meta
+    name="keywords"
+    content="외교관후보자, 외무고시, 국제정치학, 국제법, 경제학, 기출문제, ICJ, 국제판례, 국립외교원"
+  >
+  <meta name="theme-color" content="#15263e">
+  <meta name="color-scheme" content="light">
+
+  <title>외교관 학습 아카이브 | Diplomat Study Archive</title>
+
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+
+<body>
+
+  <!-- 접근성: 본문으로 바로 이동 -->
+  <a class="skip-link" href="#main-content">
+    본문으로 바로 이동
+  </a>
+
+  <!-- =====================================================
+       상단 헤더
+  ====================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <a
+        class="site-logo"
+        href="#home"
+        aria-label="외교관 학습 아카이브 홈"
+      >
+        <span class="logo-symbol" aria-hidden="true">
+          D
+        </span>
+
+        <span class="logo-text">
+          <strong>외교관 학습 아카이브</strong>
+          <small>Diplomat Study Archive</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="주 메뉴">
+        <button
+          type="button"
+          class="nav-link active"
+          data-view="archive"
+          aria-current="page"
+        >
+          학습 아카이브
+        </button>
+
+        <button
+          type="button"
+          class="nav-link"
+          data-view="news"
+        >
+          최신 외교 이슈
+        </button>
+
+        <button
+          type="button"
+          class="nav-link"
+          data-view="my-study"
+        >
+          나의 학습
+        </button>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          id="open-settings-btn"
+          class="icon-button"
+          aria-label="설정 열기"
+          title="설정"
+        >
+          <span aria-hidden="true">⚙</span>
+        </button>
+
+        <button
+          type="button"
+          id="mobile-menu-btn"
+          class="icon-button mobile-menu-button"
+          aria-label="모바일 메뉴 열기"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+
+    </div>
+
+    <nav
+      id="mobile-nav"
+      class="mobile-nav"
+      aria-label="모바일 메뉴"
+      hidden
+    >
+      <button type="button" data-view="archive">
+        학습 아카이브
+      </button>
+      <button type="button" data-view="news">
+        최신 외교 이슈
+      </button>
+      <button type="button" data-view="my-study">
+        나의 학습
+      </button>
+    </nav>
+  </header>
+
+
+  <!-- =====================================================
+       메인 콘텐츠
+  ====================================================== -->
+  <main id="main-content">
+
+    <!-- ===================================================
+         홈 / 학습 아카이브 화면
+    ==================================================== -->
+    <section
+      id="archive-view"
+      class="page-view"
+      aria-labelledby="archive-heading"
+    >
+
+      <!-- 소개 영역 -->
+      <div class="hero-section">
+        <div class="container hero-inner">
+
+          <p class="eyebrow">
+            DIPLOMAT EXAMINATION STUDY LIBRARY
+          </p>
+
+          <h1 id="archive-heading">
+            외교관후보자시험<br>
+            학습 아카이브
+          </h1>
+
+          <p class="hero-description">
+            국제정치학 · 국제법 · 경제학의 핵심 이론,
+            역대 기출문제와 주요 판례를 체계적으로 정리합니다.
+            중요한 자료를 저장하고 나만의 단권화 노트를 만들어 보세요.
+          </p>
+
+          <!-- 전체 학습 현황 -->
+          <div
+            class="hero-stats"
+            aria-label="학습 자료 현황"
+          >
+
+            <div class="stat-item">
+              <span
+                class="stat-number"
+                id="total-materials-count"
+              >
+                0
+              </span>
+              <span class="stat-label">
+                등록된 자료
+              </span>
+            </div>
+
+            <div class="stat-item">
+              <span
+                class="stat-number"
+                id="completed-materials-count"
+              >
+                0
+              </span>
+              <span class="stat-label">
+                암기 완료
+              </span>
+            </div>
+
+            <div class="stat-item">
+              <span
+                class="stat-number"
+                id="bookmarked-materials-count"
+              >
+                0
+              </span>
+              <span class="stat-label">
+                중요 자료
+              </span>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+
+      <div class="container archive-container">
+
+        <!-- 과목별 탭 -->
+        <div class="subject-tabs-wrapper">
+          <div
+            id="subject-tabs"
+            class="subject-tabs"
+            role="group"
+            aria-label="과목별 자료 필터"
+          >
+            <button
+              type="button"
+              class="subject-tab active"
+              data-subject="all"
+              aria-pressed="true"
+            >
+              전체 자료
+            </button>
+
+            <button
+              type="button"
+              class="subject-tab"
+              data-subject="국제정치학"
+              aria-pressed="false"
+            >
+              국제정치학
+            </button>
+
+            <button
+              type="button"
+              class="subject-tab"
+              data-subject="국제법"
+              aria-pressed="false"
+            >
+              국제법
+            </button>
+
+            <button
+              type="button"
+              class="subject-tab"
+              data-subject="경제학"
+              aria-pressed="false"
+            >
+              경제학
+            </button>
+          </div>
+        </div>
+
+
+        <!-- 검색 및 필터 -->
+        <section
+          class="filter-section"
+          aria-label="학습 자료 검색 및 필터"
+        >
+          <div class="filter-toolbar">
+
+            <div class="search-box">
+              <label
+                for="archive-search"
+                class="sr-only"
+              >
+                학습 자료 검색
+              </label>
+
+              <span class="search-icon" aria-hidden="true">
+                ⌕
+              </span>
+
+              <input
+                type="search"
+                id="archive-search"
+                placeholder="판례, 이론, 학자, 기출문제 검색..."
+                autocomplete="off"
+              >
+            </div>
+
+            <div class="filter-controls">
+
+              <label
+                for="archive-type-filter"
+                class="sr-only"
+              >
+                자료 유형
+              </label>
+
+              <select id="archive-type-filter">
+                <option value="all">전체 유형</option>
+                <option value="concept">핵심 이론</option>
+                <option value="case">국제법 판례</option>
+                <option value="exam">기출문제</option>
+                <option value="note">학습 정리</option>
+              </select>
+
+              <label
+                for="archive-year-filter"
+                class="sr-only"
+              >
+                연도
+              </label>
+
+              <select id="archive-year-filter">
+                <option value="all">전체 연도</option>
+              </select>
+
+              <label
+                for="archive-sort"
+                class="sr-only"
+              >
+                정렬 기준
+              </label>
+
+              <select id="archive-sort">
+                <option value="newest">최신 연도순</option>
+                <option value="oldest">오래된 연도순</option>
+                <option value="title">제목순</option>
+              </select>
+
+            </div>
+          </div>
+
+          <div class="filter-bottom-row">
+            <span id="archive-result-count">
+              자료를 불러오는 중...
+            </span>
+
+            <button
+              type="button"
+              id="archive-reset-btn"
+              class="text-button"
+            >
+              필터 초기화
+            </button>
+          </div>
+
+        </section>
+
+
+        <!-- 자료 목록 -->
+        <section
+          class="archive-results"
+          aria-labelledby="archive-results-heading"
+        >
+
+          <h2
+            id="archive-results-heading"
+            class="section-heading"
+          >
+            학습 자료
+          </h2>
+
+          <div
+            id="archive-loading"
+            class="loading-state"
+            role="status"
+          >
+            학습 자료를 불러오는 중입니다.
+          </div>
+
+          <div
+            id="archive-error"
+            class="error-state"
+            role="alert"
+            hidden
+          >
+            <p>
+              학습 자료를 불러오지 못했습니다.
+            </p>
+            <button
+              type="button"
+              id="archive-retry-btn"
+              class="secondary-button"
+            >
+              다시 시도
+            </button>
+          </div>
+
+          <div
+            id="archive-list"
+            class="archive-grid"
+          ></div>
+
+          <div
+            id="archive-empty"
+            class="empty-state"
+            hidden
+          >
+            <h3>검색 결과가 없습니다.</h3>
+            <p>
+              검색어나 필터를 변경해 보세요.
+            </p>
+          </div>
+
+        </section>
+
+      </div>
+    </section>
+
+
+    <!-- ===================================================
+         최신 외교 이슈 화면
+    ==================================================== -->
+    <section
+      id="news-view"
+      class="page-view"
+      aria-labelledby="news-heading"
+      hidden
+    >
+
+      <div class="page-title-section">
+        <div class="container">
+
+          <p class="eyebrow">
+            INTERNATIONAL AFFAIRS MONITOR
+          </p>
+
+          <h1 id="news-heading">
+            최신 외교·국제정치 이슈
+          </h1>
+
+          <p class="page-description">
+            국립외교원, 외교부, Foreign Affairs,
+            Foreign Policy의 공개 자료를 모아 볼 수 있습니다.
+          </p>
+
+          <div class="news-update-info">
+            <span aria-hidden="true">↻</span>
+            최종 데이터 갱신:
+            <time id="news-updated-at">확인 중</time>
+          </div>
+
+        </div>
+      </div>
+
+
+      <div class="container">
+
+        <!-- 뉴스 기관 필터 -->
+        <div
+          id="news-source-filters"
+          class="news-source-filters"
+          role="group"
+          aria-label="뉴스 출처별 필터"
+        >
+
+          <button
+            type="button"
+            class="source-filter active"
+            data-source="all"
+            aria-pressed="true"
+          >
+            전체
+          </button>
+
+          <button
+            type="button"
+            class="source-filter"
+            data-source="ifans"
+            aria-pressed="false"
+          >
+            국립외교원
+          </button>
+
+          <button
+            type="button"
+            class="source-filter"
+            data-source="mofa"
+            aria-pressed="false"
+          >
+            외교부
+          </button>
+
+          <button
+            type="button"
+            class="source-filter"
+            data-source="foreign_affairs"
+            aria-pressed="false"
+          >
+            Foreign Affairs
+          </button>
+
+          <button
+            type="button"
+            class="source-filter"
+            data-source="foreign_policy"
+            aria-pressed="false"
+          >
+            Foreign Policy
+          </button>
+
+        </div>
+
+
+        <!-- 뉴스 검색 -->
+        <section
+          class="filter-section"
+          aria-label="뉴스 검색"
+        >
+
+          <div class="filter-toolbar">
+
+            <div class="search-box">
+              <label
+                for="news-search"
+                class="sr-only"
+              >
+                뉴스 검색
+              </label>
+
+              <span class="search-icon" aria-hidden="true">
+                ⌕
+              </span>
+
+              <input
+                type="search"
+                id="news-search"
+                placeholder="국가, 외교 현안, 국제정치 키워드 검색..."
+                autocomplete="off"
+              >
+            </div>
+
+            <div class="filter-controls">
+              <label
+                for="news-sort"
+                class="sr-only"
+              >
+                뉴스 정렬
+              </label>
+
+              <select id="news-sort">
+                <option value="newest">최신 기사순</option>
+                <option value="oldest">오래된 기사순</option>
+              </select>
+            </div>
+
+          </div>
+
+          <div class="filter-bottom-row">
+            <span id="news-result-count">
+              뉴스를 불러오는 중...
+            </span>
+
+            <button
+              type="button"
+              id="news-reset-btn"
+              class="text-button"
+            >
+              필터 초기화
+            </button>
+          </div>
+
+        </section>
+
+
+        <!-- 뉴스 자료 목록 -->
+        <section
+          class="news-results"
+          aria-labelledby="news-results-heading"
+        >
+
+          <h2
+            id="news-results-heading"
+            class="section-heading"
+          >
+            최근 외교 이슈
+          </h2>
+
+          <div
+            id="news-loading"
+            class="loading-state"
+            role="status"
+          >
+            최신 뉴스를 불러오는 중입니다.
+          </div>
+
+          <div
+            id="news-error"
+            class="error-state"
+            role="alert"
+            hidden
+          >
+            <p>
+              뉴스 데이터를 불러오지 못했습니다.
+            </p>
+
+            <button
+              type="button"
+              id="news-retry-btn"
+              class="secondary-button"
+            >
+              다시 시도
+            </button>
+          </div>
+
+          <div
+            id="news-list"
+            class="news-list"
+          ></div>
+
+          <div
+            id="news-empty"
+            class="empty-state"
+            hidden
+          >
+            <h3>해당하는 기사가 없습니다.</h3>
+            <p>
+              출처 또는 검색어를 변경해 보세요.
+            </p>
+          </div>
+
+        </section>
+
+
+        <!-- 뉴스 수집 안내 -->
+        <aside class="news-notice">
+          <h3>뉴스 수집 및 저작권 안내</h3>
+
+          <p>
+            본 사이트는 공개 RSS 및 공개 게시판의
+            제목, 요약, 발행일, 원문 링크를 제공합니다.
+            기사 전문은 원문 제공 사이트에서 확인할 수 있습니다.
+          </p>
+
+          <p>
+            뉴스의 저작권은 각 원저작자 및 발행 기관에 있으며,
+            본 사이트는 유료 콘텐츠를 우회하여 제공하지 않습니다.
+          </p>
+
+          <p>
+            자동 수집은 매일 한국 시간 오전 7시에
+            실행되도록 예약되어 있으나,
+            실행 지연이나 원본 사이트의 장애로
+            실제 반영 시점이 달라질 수 있습니다.
+          </p>
+        </aside>
+
+      </div>
+    </section>
+
+
+    <!-- ===================================================
+         나의 학습 화면
+    ==================================================== -->
+    <section
+      id="my-study-view"
+      class="page-view"
+      aria-labelledby="my-study-heading"
+      hidden
+    >
+
+      <div class="page-title-section">
+        <div class="container">
+
+          <p class="eyebrow">
+            PERSONAL STUDY SPACE
+          </p>
+
+          <h1 id="my-study-heading">
+            나의 학습
+          </h1>
+
+          <p class="page-description">
+            암기 완료한 자료, 중요 자료, 단권화 메모,
+            스크랩한 뉴스를 한곳에서 확인합니다.
+          </p>
+
+        </div>
+      </div>
+
+
+      <div class="container">
+
+        <!-- 개인 학습 통계 -->
+        <div class="study-dashboard">
+
+          <div class="dashboard-card">
+            <span class="dashboard-label">
+              암기 완료
+            </span>
+
+            <strong
+              class="dashboard-value"
+              id="my-completed-count"
+            >
+              0
+            </strong>
+          </div>
+
+          <div class="dashboard-card">
+            <span class="dashboard-label">
+              중요 자료
+            </span>
+
+            <strong
+              class="dashboard-value"
+              id="my-bookmarks-count"
+            >
+              0
+            </strong>
+          </div>
+
+          <div class="dashboard-card">
+            <span class="dashboard-label">
+              단권화 메모
+            </span>
+
+            <strong
+              class="dashboard-value"
+              id="my-notes-count"
+            >
+              0
+            </strong>
+          </div>
+
+          <div class="dashboard-card">
+            <span class="dashboard-label">
+              뉴스 스크랩
+            </span>
+
+            <strong
+              class="dashboard-value"
+              id="my-scraps-count"
+            >
+              0
+            </strong>
+          </div>
+
+        </div>
+
+
+        <!-- 개인 학습 탭 -->
+        <div
+          id="my-study-tabs"
+          class="personal-tabs"
+          role="group"
+          aria-label="개인 학습 자료 유형"
+        >
+
+          <button
+            type="button"
+            class="personal-tab active"
+            data-personal-tab="bookmarks"
+            aria-pressed="true"
+          >
+            중요 자료
+          </button>
+
+          <button
+            type="button"
+            class="personal-tab"
+            data-personal-tab="completed"
+            aria-pressed="false"
+          >
+            암기 완료
+          </button>
+
+          <button
+            type="button"
+            class="personal-tab"
+            data-personal-tab="notes"
+            aria-pressed="false"
+          >
+            단권화 메모
+          </button>
+
+          <button
+            type="button"
+            class="personal-tab"
+            data-personal-tab="scraps"
+            aria-pressed="false"
+          >
+            뉴스 스크랩
+          </button>
+
+        </div>
+
+
+        <div
+          id="personal-content"
+          class="personal-content"
+          aria-live="polite"
+        ></div>
+
+        <div
+          id="personal-empty"
+          class="empty-state"
+          hidden
+        >
+          <h3>저장된 학습 자료가 없습니다.</h3>
+          <p>
+            자료에서 별표나 암기 완료를 선택하면
+            이곳에서 확인할 수 있습니다.
+          </p>
+        </div>
+
+
+        <!-- 개인 데이터 백업 영역 -->
+        <section
+          class="backup-section"
+          aria-labelledby="backup-heading"
+        >
+
+          <h2 id="backup-heading">
+            개인 학습 데이터 백업
+          </h2>
+
+          <p>
+            개인 메모와 학습 기록은 현재 브라우저에
+            저장됩니다. 브라우저 데이터를 삭제하거나
+            다른 기기를 사용하면 기록이 유지되지 않을 수 있습니다.
+          </p>
+
+          <div class="backup-actions">
+
+            <button
+              type="button"
+              id="export-data-btn"
+              class="primary-button"
+            >
+              내 학습 데이터 내보내기
+            </button>
+
+            <button
+              type="button"
+              id="import-data-btn"
+              class="secondary-button"
+            >
+              백업 데이터 가져오기
+            </button>
+
+            <input
+              type="file"
+              id="import-data-file"
+              accept=".json,application/json"
+              hidden
+              aria-label="백업 JSON 파일 선택"
+            >
+
+          </div>
+
+          <p class="helper-text">
+            백업 파일에는 개인 메모가 포함될 수 있으므로
+            다른 사람에게 공유하지 않는 것이 좋습니다.
+          </p>
+
+        </section>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- =====================================================
+       학습 자료 상세 보기 모달
+  ====================================================== -->
+  <dialog
+    id="material-dialog"
+    class="modal material-modal"
+    aria-labelledby="material-dialog-title"
+  >
+
+    <div class="modal-header">
+
+      <div class="modal-heading-group">
+        <span
+          id="material-dialog-category"
+          class="material-category"
+        ></span>
+
+        <h2 id="material-dialog-title">
+          학습 자료 상세
+        </h2>
+      </div>
+
+      <button
+        type="button"
+        class="modal-close-button"
+        data-close-dialog="material-dialog"
+        aria-label="상세 보기 닫기"
+      >
+        ×
+      </button>
+
+    </div>
+
+
+    <div class="modal-body">
+
+      <div
+        id="material-dialog-meta"
+        class="material-meta"
+      ></div>
+
+      <div
+        id="material-dialog-content"
+        class="material-detail-content"
+      ></div>
+
+
+      <!-- 중요 표시 및 암기 완료 -->
+      <div class="material-study-actions">
+
+        <button
+          type="button"
+          id="material-bookmark-btn"
+          class="secondary-button"
+          aria-pressed="false"
+        >
+          ☆ 중요 자료
+        </button>
+
+        <button
+          type="button"
+          id="material-complete-btn"
+          class="secondary-button"
+          aria-pressed="false"
+        >
+          ✓ 암기 완료
+        </button>
+
+      </div>
+
+
+      <!-- 단권화 메모 -->
+      <section
+        class="memo-section"
+        aria-labelledby="memo-heading"
+      >
+
+        <h3 id="memo-heading">
+          나만의 단권화 메모
+        </h3>
+
+        <p class="helper-text">
+          아래 메모는 공유 아카이브가 아닌
+          현재 브라우저에만 저장됩니다.
+        </p>
+
+        <label
+          for="material-memo"
+          class="sr-only"
+        >
+          개인 단권화 메모 작성
+        </label>
+
+        <textarea
+          id="material-memo"
+          rows="8"
+          placeholder="암기할 논점, 관련 판례, 답안 목차, 비교 정리 등을 자유롭게 작성하세요."
+        ></textarea>
+
+        <div class="memo-footer">
+
+          <span
+            id="memo-save-status"
+            class="save-status"
+            role="status"
+            aria-live="polite"
+          ></span>
+
+          <button
+            type="button"
+            id="save-memo-btn"
+            class="primary-button"
+          >
+            메모 저장
+          </button>
+
+        </div>
+
+      </section>
+
+    </div>
+
+  </dialog>
+
+
+  <!-- =====================================================
+       설정 모달
+  ====================================================== -->
+  <dialog
+    id="settings-dialog"
+    class="modal settings-modal"
+    aria-labelledby="settings-dialog-title"
+  >
+
+    <div class="modal-header">
+
+      <h2 id="settings-dialog-title">
+        설정 및 관리
+      </h2>
+
+      <button
+        type="button"
+        class="modal-close-button"
+        data-close-dialog="settings-dialog"
+        aria-label="설정 닫기"
+      >
+        ×
+      </button>
+
+    </div>
+
+
+    <div class="modal-body">
+
+      <section class="settings-group">
+
+        <h3>학습 데이터 관리</h3>
+
+        <p>
+          개인 학습 기록은 브라우저에 저장되며,
+          다른 사용자와 공유되지 않습니다.
+        </p>
+
+        <button
+          type="button"
+          id="settings-export-btn"
+          class="secondary-button"
+        >
+          학습 데이터 백업
+        </button>
+
+        <button
+          type="button"
+          id="clear-personal-data-btn"
+          class="danger-button"
+        >
+          개인 학습 데이터 초기화
+        </button>
+
+      </section>
+
+
+      <section class="settings-group">
+
+        <h3>자료 관리자 도구</h3>
+
+        <p>
+          학습 자료를 추가하기 위한 JSON 데이터를
+          생성할 수 있습니다.
+        </p>
+
+        <button
+          type="button"
+          id="open-json-generator-btn"
+          class="secondary-button"
+        >
+          JSON 데이터 생성기 열기
+        </button>
+
+        <p class="helper-text">
+          이 도구는 JSON 코드만 생성하며,
+          공개 저장소를 직접 수정하지 않습니다.
+        </p>
+
+      </section>
+
+    </div>
+
+  </dialog>
+
+
+  <!-- =====================================================
+       JSON 데이터 생성기
+  ====================================================== -->
+  <dialog
+    id="json-generator-dialog"
+    class="modal generator-modal"
+    aria-labelledby="generator-heading"
+  >
+
+    <div class="modal-header">
+
+      <div class="modal-heading-group">
+
+        <span class="eyebrow">
+          ARCHIVE CONTENT EDITOR
+        </span>
+
+        <h2 id="generator-heading">
+          JSON 데이터 생성기
+        </h2>
+
+      </div>
+
+      <button
+        type="button"
+        class="modal-close-button"
+        data-close-dialog="json-generator-dialog"
+        aria-label="JSON 생성기 닫기"
+      >
+        ×
+      </button>
+
+    </div>
+
+
+    <div class="modal-body">
+
+      <p class="generator-description">
+        학습 자료를 입력하면 archive.json에 추가할 수 있는
+        JSON 객체를 생성합니다. 생성된 코드를 복사하여
+        GitHub의 archive.json 파일에 추가하세요.
+      </p>
+
+
+      <form id="json-generator-form">
+
+        <!-- 기본 정보 -->
+        <fieldset class="form-fieldset">
+
+          <legend>기본 정보</legend>
+
+          <div class="form-grid">
+
+            <div class="form-group">
+              <label for="gen-type">
+                자료 유형 *
+              </label>
+
+              <select id="gen-type" required>
+                <option value="">선택하세요</option>
+                <option value="concept">핵심 이론</option>
+                <option value="case">국제법 판례</option>
+                <option value="exam">기출문제</option>
+                <option value="note">학습 정리</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="gen-subject">
+                과목 *
+              </label>
+
+              <select id="gen-subject" required>
+                <option value="">선택하세요</option>
+                <option value="국제정치학">
+                  국제정치학
+                </option>
+                <option value="국제법">
+                  국제법
+                </option>
+                <option value="경제학">
+                  경제학
+                </option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="gen-id">
+                고유 ID *
+              </label>
+
+              <input
+                type="text"
+                id="gen-id"
+                placeholder="law-case-example-2026"
+                pattern="[a-zA-Z0-9_-]+"
+                required
+              >
+
+              <small>
+                영문, 숫자, 하이픈, 밑줄만 사용하세요.
+                기존 자료 ID와 중복되면 안 됩니다.
+              </small>
+            </div>
+
+            <div class="form-group">
+              <label for="gen-year">
+                연도
+              </label>
+
+              <input
+                type="number"
+                id="gen-year"
+                min="1800"
+                max="2100"
+                placeholder="2026"
+              >
+            </div>
+
+            <div class="form-group form-group-full">
+              <label for="gen-title">
+                자료 제목 *
+              </label>
+
+              <input
+                type="text"
+                id="gen-title"
+                placeholder="예: 니카라과 사건"
+                required
+              >
+            </div>
+
+            <div class="form-group form-group-full">
+              <label for="gen-keywords">
+                키워드
+              </label>
+
+              <input
+                type="text"
+                id="gen-keywords"
+                placeholder="무력사용금지, 자위권, 국제관습법"
+              >
+
+              <small>
+                쉼표(,)로 구분하여 입력하세요.
+              </small>
+            </div>
+
+            <div class="form-group form-group-full">
+              <label for="gen-summary">
+                요약
+              </label>
+
+              <textarea
+                id="gen-summary"
+                rows="3"
+                placeholder="목록에 표시될 핵심 요약"
+              ></textarea>
+            </div>
+
+          </div>
+
+        </fieldset>
+
+
+        <!-- 상세 학습 정보 -->
+        <fieldset class="form-fieldset">
+
+          <legend>상세 학습 내용</legend>
+
+          <div class="form-group">
+            <label for="gen-content">
+              본문
+            </label>
+
+            <textarea
+              id="gen-content"
+              rows="10"
+              placeholder="관련 이론, 조문, 판례 분석, 사안 적용 등을 입력하세요."
+            ></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="gen-issues">
+              핵심 쟁점
+            </label>
+
+            <textarea
+              id="gen-issues"
+              rows="5"
+              placeholder="한 줄에 하나씩 쟁점을 입력하세요."
+            ></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="gen-exam-points">
+              수험용 핵심 논점
+            </label>
+
+            <textarea
+              id="gen-exam-points"
+              rows="5"
+              placeholder="답안 작성 시 반드시 검토할 논점을 한 줄에 하나씩 입력하세요."
+            ></textarea>
+          </div>
+
+        </fieldset>
+
+
+        <!-- 판례 전용 입력 -->
+        <fieldset
+          id="gen-case-fields"
+          class="form-fieldset"
+          hidden
+        >
+
+          <legend>국제법 판례 정보</legend>
+
+          <div class="form-group">
+            <label for="gen-original-title">
+              공식 영문 사건명
+            </label>
+
+            <input
+              type="text"
+              id="gen-original-title"
+              placeholder="ICJ 공식 사건명"
+            >
+          </div>
+
+          <div class="form-grid">
+
+            <div class="form-group">
+              <label for="gen-court">
+                재판기관
+              </label>
+
+              <input
+                type="text"
+                id="gen-court"
+                placeholder="ICJ"
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="gen-decision-date">
+                판결일
+              </label>
+
+              <input
+                type="date"
+                id="gen-decision-date"
+              >
+            </div>
+
+          </div>
+
+          <div class="form-group">
+            <label for="gen-holdings">
+              주요 판시 내용
+            </label>
+
+            <textarea
+              id="gen-holdings"
+              rows="6"
+              placeholder="판시 내용을 한 줄에 하나씩 입력하세요."
+            ></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="gen-legal-bases">
+              관련 법적 근거
+            </label>
+
+            <textarea
+              id="gen-legal-bases"
+              rows="4"
+              placeholder="UN Charter Article 2(4)"
+            ></textarea>
+          </div>
+
+        </fieldset>
+
+
+        <!-- 기출문제 전용 입력 -->
+        <fieldset
+          id="gen-exam-fields"
+          class="form-fieldset"
+          hidden
+        >
+
+          <legend>기출문제 정보</legend>
+
+          <div class="form-group">
+            <label for="gen-exam-name">
+              시험명
+            </label>
+
+            <input
+              type="text"
+              id="gen-exam-name"
+              value="외교관후보자 선발시험 제2차"
+            >
+          </div>
+
+          <div class="form-grid">
+
+            <div class="form-group">
+              <label for="gen-question-number">
+                문항 번호
+              </label>
+
+              <input
+                type="text"
+                id="gen-question-number"
+                placeholder="제1문"
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="gen-total-points">
+                문항 배점
+              </label>
+
+              <input
+                type="number"
+                id="gen-total-points"
+                min="0"
+                step="0.5"
+                placeholder="30"
+              >
+            </div>
+
+          </div>
+
+          <div class="form-group">
+            <label for="gen-question-text">
+              문제 원문
+            </label>
+
+            <textarea
+              id="gen-question-text"
+              rows="8"
+              placeholder="공식 기출문제 원문을 입력하세요."
+            ></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="gen-answer-outline">
+              답안 목차
+            </label>
+
+            <textarea
+              id="gen-answer-outline"
+              rows="7"
+              placeholder="I. 문제의 소재 | 3 | 쟁점 정리
+II. 관련 법리 | 10 | 조문 및 판례
+III. 사안의 적용 | 14 | 사실관계 적용
+IV. 결론 | 3 | 최종 판단"
+            ></textarea>
+
+            <small>
+              각 줄은 '목차 | 배점 | 설명' 형식으로
+              입력하세요. 실제 배점에 맞추어 수정해야 합니다.
+            </small>
+          </div>
+
+        </fieldset>
+
+
+        <!-- 출처 -->
+        <fieldset class="form-fieldset">
+
+          <legend>출처 및 검증</legend>
+
+          <div class="form-group">
+            <label for="gen-source-label">
+              출처명
+            </label>
+
+            <input
+              type="text"
+              id="gen-source-label"
+              placeholder="예: ICJ Judgment, 1986"
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="gen-source-url">
+              공식 출처 URL
+            </label>
+
+            <input
+              type="url"
+              id="gen-source-url"
+              placeholder="https://..."
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="gen-related-ids">
+              연관 자료 ID
+            </label>
+
+            <input
+              type="text"
+              id="gen-related-ids"
+              placeholder="law-case-001, exam-2025-001"
+            >
+
+            <small>
+              자료별 ID를 쉼표로 구분하여 입력하세요.
+            </small>
+          </div>
+
+          <div class="form-group">
+            <label class="checkbox-label">
+              <input
+                type="checkbox"
+                id="gen-verified"
+              >
+              공식 근거로 사실관계 검증 완료
+            </label>
+          </div>
+
+        </fieldset>
+
+
+        <!-- JSON 생성 버튼 -->
+        <div class="generator-actions">
+
+          <button
+            type="submit"
+            id="generate-json-btn"
+            class="primary-button"
+          >
+            JSON 생성하기
+          </button>
+
+          <button
+            type="reset"
+            class="secondary-button"
+          >
+            입력 초기화
+          </button>
+
+        </div>
+
+      </form>
+
+
+      <!-- 생성된 JSON 출력 -->
+      <section
+        id="generator-output-section"
+        class="generator-output-section"
+        aria-labelledby="generator-output-heading"
+        hidden
+      >
+
+        <h3 id="generator-output-heading">
+          생성된 JSON
+        </h3>
+
+        <p class="helper-text">
+          다음 객체를 archive.json의 items 배열에
+          추가하세요. JSON 문법에 맞게 쉼표를 구분해야 합니다.
+        </p>
+
+        <label
+          for="generated-json"
+          class="sr-only"
+        >
+          생성된 JSON 코드
+        </label>
+
+        <textarea
+          id="generated-json"
+          rows="18"
+          readonly
+          spellcheck="false"
+        ></textarea>
+
+        <div class="generator-actions">
+
+          <button
+            type="button"
+            id="copy-json-btn"
+            class="primary-button"
+          >
+            JSON 코드 복사
+          </button>
+
+          <button
+            type="button"
+            id="download-json-btn"
+            class="secondary-button"
+          >
+            JSON 파일 저장
+          </button>
+
+        </div>
+
+        <p
+          id="generator-status"
+          class="save-status"
+          role="status"
+          aria-live="polite"
+        ></p>
+
+      </section>
+
+    </div>
+
+  </dialog>
+
+
+  <!-- =====================================================
+       확인 모달
+  ====================================================== -->
+  <dialog
+    id="confirm-dialog"
+    class="modal confirm-modal"
+    aria-labelledby="confirm-dialog-title"
+    aria-describedby="confirm-dialog-message"
+  >
+
+    <div class="modal-header">
+      <h2 id="confirm-dialog-title">
+        확인
+      </h2>
+    </div>
+
+    <div class="modal-body">
+
+      <p id="confirm-dialog-message"></p>
+
+      <div class="confirm-actions">
+
+        <button
+          type="button"
+          id="confirm-cancel-btn"
+          class="secondary-button"
+        >
+          취소
+        </button>
+
+        <button
+          type="button"
+          id="confirm-accept-btn"
+          class="danger-button"
+        >
+          확인
+        </button>
+
+      </div>
+
+    </div>
+
+  </dialog>
+
+
+  <!-- =====================================================
+       토스트 알림
+  ====================================================== -->
+  <div
+    id="toast-container"
+    class="toast-container"
+    aria-live="polite"
+    aria-atomic="true"
+  ></div>
+
+
+  <!-- =====================================================
+       푸터
+  ====================================================== -->
+  <footer class="site-footer">
+
+    <div class="container footer-inner">
+
+      <div class="footer-about">
+
+        <strong>
+          외교관 학습 아카이브
+        </strong>
+
+        <p>
+          외교관후보자 선발시험 수험생을 위한
+          비상업적 학습 및 국제 이슈 정리 공간
+        </p>
+
+      </div>
+
+
+      <div class="footer-links">
+
+        <a
+          href="https://www.mofa.go.kr/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          외교부
+        </a>
+
+        <a
+          href="https://www.knda.go.kr/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          국립외교원
+        </a>
+
+        <a
+          href="https://www.icj-cij.org/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          국제사법재판소
+        </a>
+
+        <a
+          href="https://www.un.org/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          국제연합
+        </a>
+
+      </div>
+
+      <div class="footer-bottom">
+
+        <p>
+          본 사이트는 대한민국 외교부, 국립외교원,
+          국가공무원 채용기관과 공식적으로 연계된
+          웹사이트가 아닙니다.
+        </p>
+
+        <p>
+          학습 자료는 반드시 공식 조문,
+          판결문 및 출제 자료와 대조하여 활용하세요.
+        </p>
+
+        <p>
+          개인 학습 기록은 사용자의 브라우저에
+          저장되며 별도의 서버로 전송되지 않습니다.
+        </p>
+
+        <small>
+          Diplomat Study Archive
+        </small>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+</body>
+</html>
