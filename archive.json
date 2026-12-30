@@ -1,0 +1,53 @@
+
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-31",
+  "items": [
+    {
+      "id": "law-case-nicaragua-1986",
+      "type": "case",
+      "subject": "국제법",
+      "title": "니카라과 사건",
+      "originalTitle": "Military and Paramilitary Activities in and against Nicaragua (Nicaragua v. United States of America)",
+      "year": 1986,
+      "court": "ICJ",
+      "decisionDate": "1986-06-27",
+      "keywords": [
+        "무력사용금지",
+        "불간섭원칙",
+        "집단적 자위권",
+        "국제관습법"
+      ],
+      "summary": "무력사용금지, 불간섭원칙 및 집단적 자위권의 요건에 관한 ICJ의 주요 판결.",
+      "issues": [
+        "무력사용금지원칙의 국제관습법적 성격",
+        "국내문제에 대한 강압적 간섭의 위법성",
+        "집단적 자위권의 발동 요건"
+      ],
+      "holdings": [
+        "조약규범과 국제관습법은 별개로 존재할 수 있다.",
+        "반군에 대한 훈련과 무장 등 지원은 불간섭원칙 위반이 될 수 있다.",
+        "미국이 주장한 집단적 자위권의 정당화는 인정되지 않았다."
+      ],
+      "legalBases": [
+        "UN Charter Article 2(4)",
+        "UN Charter Article 51",
+        "Customary International Law"
+      ],
+      "content": "ICJ는 미국의 니카라과에 대한 군사적·준군사적 활동에 관하여 무력사용금지, 불간섭원칙, 주권침해 및 집단적 자위권의 문제를 검토하였다.",
+      "examPoints": [
+        "무력사용과 무력공격의 구별",
+        "관습법과 조약법의 병존",
+        "불간섭원칙 위반의 판단"
+      ],
+      "relatedIds": [],
+      "verified": true,
+      "sources": [
+        {
+          "label": "ICJ Judgment, Merits, 27 June 1986",
+          "url": "https://www.icj-cij.org/case/70"
+        }
+      ]
+    }
+  ]
+}
