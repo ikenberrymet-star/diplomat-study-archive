@@ -2936,3 +2936,41 @@ dialog.modal[open] {
     text-decoration: none;
   }
 }
+
+/* News manual refresh controls */
+
+.news-manual-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.news-manual-controls .secondary-button {
+  background: transparent;
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.news-manual-controls .secondary-button:hover {
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+#news-refresh-status {
+  color: #e6d5b9;
+  font-size: 12px;
+}
+
+@media (max-width: 540px) {
+  .news-manual-controls {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .news-manual-controls .secondary-button {
+    width: 100%;
+  }
+}
