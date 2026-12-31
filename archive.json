@@ -14883,7 +14883,8 @@
       "relatedIds": [
         "ir-theory-waltz-1979",
         "ir-theory-walt-balance-threat",
-        "ir-history-china-1972"
+        "ir-history-china-1972",
+        "ir-theory-snyder-alliance-dilemma-1984"
       ],
       "verified": true,
       "verificationStatus": "첨부 원본 문제지 대문항·배점 대조 완료. 기존 수험용 해설·목차는 공식 채점기준 아님.",
@@ -16883,7 +16884,8 @@
         "ir-theory-waltz-1979",
         "ir-theory-walt-balance-threat",
         "ir-audience-cost-fearon-1994",
-        "ir-autocratic-audience-weeks-2008"
+        "ir-autocratic-audience-weeks-2008",
+        "ir-theory-snyder-alliance-dilemma-1984"
       ],
       "verified": true,
       "verificationStatus": "첨부 원본 문제지 대문항·배점 대조 완료. 기존 수험용 해설·목차는 공식 채점기준 아님.",
@@ -17323,7 +17325,8 @@
         "ir-theory-waltz-1979",
         "ir-theory-power-transition",
         "ir-theory-jervis-perception-1976",
-        "ir-audience-cost-fearon-1994"
+        "ir-audience-cost-fearon-1994",
+        "ir-theory-rose-neoclassical-1998"
       ],
       "sources": [
         {
@@ -17590,7 +17593,8 @@
       "year": 2022,
       "questionNumber": "제1문",
       "relatedIds": [
-        "ir-theory-walt-balance-threat"
+        "ir-theory-walt-balance-threat",
+        "ir-theory-snyder-alliance-dilemma-1984"
       ],
       "sources": [
         {
@@ -17863,7 +17867,8 @@
         "ir-order-coconstitution-tourinho-2021",
         "ir-history-helsinki-1975",
         "ir-history-ussr-dissolution-1991",
-        "ir-history-south-north-un-1991"
+        "ir-history-south-north-un-1991",
+        "ir-theory-ikenberry-liberalism-2009"
       ],
       "sources": [
         {
@@ -17959,7 +17964,8 @@
         "ir-theory-waltz-1979",
         "ir-theory-jervis-1978",
         "ir-history-salt1-1972",
-        "ir-history-inf-1987"
+        "ir-history-inf-1987",
+        "ir-theory-snyder-deterrence-1961"
       ],
       "sources": [
         {
@@ -25628,6 +25634,320 @@
         ],
         "notes": "사건명과 날짜를 검증한 자료만 인용. 각 국가의 비공개 동기는 추가 1차 사료 없이는 단정하지 않음."
       }
+    },
+    {
+      "id": "ir-theory-rose-neoclassical-1998",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "theoryArea": "신고전적 현실주의",
+      "title": "신고전적 현실주의: 체제압력과 국내변수의 매개",
+      "author": "Gideon Rose",
+      "year": 1998,
+      "originalTitle": "Neoclassical Realism and Theories of Foreign Policy",
+      "summary": "국제체제에서의 상대적 물질능력이 외교정책에 미치는 영향이 지도자의 인식과 국가의 구조에 의해 매개된다는 이론.",
+      "keywords": [
+        "Gideon Rose",
+        "신고전적 현실주의: 체제압력과 국내변수의 매개"
+      ],
+      "content": "[학술 원전·출판자료에서 확인된 사실]\nWorld Politics(1998)의 로즈 논문은 국가의 외교정책 범위와 야심에 대한 체제적 능력의 영향을 인정하면서도 국가단위 중개변수의 중요성을 강조한다.\n\n[인과기제: 수험적 재구성]\n국제적 능력·위협→결정자의 인식·국가구조→국내 동원 및 정책 선택의 차이를 단계별로 분석.\n\n[한계·반론]\n체제의 물질적 제약을 설명하는 월츠 이론과 개별 외교정책의 다양성을 설명하려는 신고전적 현실주의를 구별.\n\n[직접 원문 인용]\n확인되지 않은 본문 문장은 인용하지 않았습니다. 정확한 저자 표현은 연결한 원전을 참조하세요.\n\n[한국어 참고교재]\n국제정치학 기본서들의 학습 범위·목차에 맞추되 해당 장을 직접 발췌한 내용은 아닙니다.",
+      "examPoints": [
+        "2021년 세력전이·세력균형 문항에서는 체제적 조건과 국내 대응요인을 분리해 평가."
+      ],
+      "relatedIds": [
+        "ir-exam-2021-q1"
+      ],
+      "bookConnections": [
+        "왈츠 이후",
+        "현대국제관계이론과 한국",
+        "세계정치론"
+      ],
+      "verified": true,
+      "verificationStatus": "학술지 초록·공식 출판사 소개 확인, 개별 논문·도서 본문 전수 대조 미완료",
+      "sources": [
+        {
+          "label": "Gideon Rose, Neoclassical Realism and Theories of Foreign Policy",
+          "url": "https://www.cambridge.org/core/journals/world-politics/article/abs/neoclassical-realism-and-theories-of-foreign-policy/48B6DD61980E75A29672E8553D0F79E4"
+        }
+      ],
+      "answerGuide": {
+        "status": "기출 논술형 답안 구조(공식 채점기준 아님)",
+        "model": "핵심 개념 → 전제 → 인과기제 → 사례·비교 → 한계",
+        "steps": [
+          {
+            "heading": "Ⅰ. 이론 정의",
+            "body": "국제체제에서의 상대적 물질능력이 외교정책에 미치는 영향이 지도자의 인식과 국가의 구조에 의해 매개된다는 이론."
+          },
+          {
+            "heading": "Ⅱ. 원전의 근거와 기제",
+            "body": "국제적 능력·위협→결정자의 인식·국가구조→국내 동원 및 정책 선택의 차이를 단계별로 분석."
+          },
+          {
+            "heading": "Ⅲ. 기출 적용",
+            "body": "2021년 세력전이·세력균형 문항에서는 체제적 조건과 국내 대응요인을 분리해 평가."
+          },
+          {
+            "heading": "Ⅳ. 한계와 결론",
+            "body": "체제의 물질적 제약을 설명하는 월츠 이론과 개별 외교정책의 다양성을 설명하려는 신고전적 현실주의를 구별."
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "개념·학자 3점",
+              "핵심 기제 5점",
+              "적용과 결론 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "전제·비교기준 4점",
+              "이론별 핵심 논리 8점",
+              "사례 적용 6점",
+              "한계 2점"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ir-theory-snyder-alliance-dilemma-1984",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "theoryArea": "안보·분쟁",
+      "title": "동맹 안보딜레마: 연루와 방기",
+      "author": "Glenn H. Snyder",
+      "year": 1984,
+      "originalTitle": "The Security Dilemma in Alliance Politics",
+      "summary": "동맹국 지원 여부에 관한 갈등에서 방기(abandonment)와 연루(entrapment)의 두려움이 맞물린다.",
+      "keywords": [
+        "Glenn H. Snyder",
+        "동맹 안보딜레마: 연루와 방기"
+      ],
+      "content": "[학술 원전·출판자료에서 확인된 사실]\nWorld Politics의 해당 논문은 양극·다극 질서에서의 동맹 안보딜레마를 분석하고, 동맹국 지원·미지원 선택과 방기·연루의 긴장을 설명한다.\n\n[인과기제: 수험적 재구성]\n동맹의 신뢰성에 관한 우려→지원의 수준과 대외강경·유화정책의 조정→상대와 동맹국에 대한 신호의 상호작용.\n\n[한계·반론]\n동맹의 신뢰성을 무조건적인 모든 군사행동 지원으로 동일시하지 않는다.\n\n[직접 원문 인용]\n확인되지 않은 본문 문장은 인용하지 않았습니다. 정확한 저자 표현은 연결한 원전을 참조하세요.\n\n[한국어 참고교재]\n국제정치학 기본서들의 학습 범위·목차에 맞추되 해당 장을 직접 발췌한 내용은 아닙니다.",
+      "examPoints": [
+        "2020년 동맹의 신뢰성, 2022년 동맹의 내부·외부 게임, 2025년 동맹딜레마에 연결."
+      ],
+      "relatedIds": [
+        "ir-exam-2020-q1",
+        "ir-exam-2022-q1",
+        "ir-exam-2025-q2"
+      ],
+      "bookConnections": [
+        "왈츠 이후",
+        "현대국제관계이론과 한국",
+        "세계정치론"
+      ],
+      "verified": true,
+      "verificationStatus": "학술지 초록·공식 출판사 소개 확인, 개별 논문·도서 본문 전수 대조 미완료",
+      "sources": [
+        {
+          "label": "Glenn H. Snyder, The Security Dilemma in Alliance Politics",
+          "url": "https://www.cambridge.org/core/journals/world-politics/article/abs/security-dilemma-inalliance-politics/681B1AF11D96E61995028026205CE783"
+        }
+      ],
+      "answerGuide": {
+        "status": "기출 논술형 답안 구조(공식 채점기준 아님)",
+        "model": "핵심 개념 → 전제 → 인과기제 → 사례·비교 → 한계",
+        "steps": [
+          {
+            "heading": "Ⅰ. 이론 정의",
+            "body": "동맹국 지원 여부에 관한 갈등에서 방기(abandonment)와 연루(entrapment)의 두려움이 맞물린다."
+          },
+          {
+            "heading": "Ⅱ. 원전의 근거와 기제",
+            "body": "동맹의 신뢰성에 관한 우려→지원의 수준과 대외강경·유화정책의 조정→상대와 동맹국에 대한 신호의 상호작용."
+          },
+          {
+            "heading": "Ⅲ. 기출 적용",
+            "body": "2020년 동맹의 신뢰성, 2022년 동맹의 내부·외부 게임, 2025년 동맹딜레마에 연결."
+          },
+          {
+            "heading": "Ⅳ. 한계와 결론",
+            "body": "동맹의 신뢰성을 무조건적인 모든 군사행동 지원으로 동일시하지 않는다."
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "개념·학자 3점",
+              "핵심 기제 5점",
+              "적용과 결론 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "전제·비교기준 4점",
+              "이론별 핵심 논리 8점",
+              "사례 적용 6점",
+              "한계 2점"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ir-theory-snyder-deterrence-1961",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "theoryArea": "안보·분쟁",
+      "title": "억지와 방어의 구별 및 결합",
+      "author": "Glenn H. Snyder",
+      "year": 1961,
+      "originalTitle": "Deterrence and Defense: Toward a Theory of National Security",
+      "summary": "적대적 공격을 사전에 억제하는 전략과 공격이 실제로 발생했을 때의 방어 능력을 구별한다.",
+      "keywords": [
+        "Glenn H. Snyder",
+        "억지와 방어의 구별 및 결합"
+      ],
+      "content": "[학술 원전·출판자료에서 확인된 사실]\nPrinceton University Press는 스나이더의 1961년 저서가 억지(deterrence)와 방어(defense)를 하나의 안보전략 틀에서 체계적으로 연결한 연구라고 소개한다.\n\n[인과기제: 수험적 재구성]\n위협의 신뢰성과 보복 능력·전쟁 수행 능력을 구분한 뒤 그 결합이 공격자의 기대에 주는 영향을 논증한다.\n\n[한계·반론]\n억지의 성공을 사후 관찰된 전쟁 부재만으로 확증할 수는 없으며 방어 태세와 실제 억지 효과의 차이를 검토해야 한다.\n\n[직접 원문 인용]\n확인되지 않은 본문 문장은 인용하지 않았습니다. 정확한 저자 표현은 연결한 원전을 참조하세요.\n\n[한국어 참고교재]\n국제정치학 기본서들의 학습 범위·목차에 맞추되 해당 장을 직접 발췌한 내용은 아닙니다.",
+      "examPoints": [
+        "2024년 핵억지와 조직과정 모형의 비교에서 합리적 억지 전략의 전제·조직적 한계를 연결한다."
+      ],
+      "relatedIds": [
+        "ir-exam-2024-q2"
+      ],
+      "bookConnections": [
+        "왈츠 이후",
+        "현대국제관계이론과 한국",
+        "세계정치론"
+      ],
+      "verified": true,
+      "verificationStatus": "학술지 초록·공식 출판사 소개 확인, 개별 논문·도서 본문 전수 대조 미완료",
+      "sources": [
+        {
+          "label": "Glenn H. Snyder, Deterrence and Defense: Toward a Theory of National Security",
+          "url": "https://press.princeton.edu/books/paperback/9780691625683/deterrence-and-defense"
+        }
+      ],
+      "answerGuide": {
+        "status": "기출 논술형 답안 구조(공식 채점기준 아님)",
+        "model": "핵심 개념 → 전제 → 인과기제 → 사례·비교 → 한계",
+        "steps": [
+          {
+            "heading": "Ⅰ. 이론 정의",
+            "body": "적대적 공격을 사전에 억제하는 전략과 공격이 실제로 발생했을 때의 방어 능력을 구별한다."
+          },
+          {
+            "heading": "Ⅱ. 원전의 근거와 기제",
+            "body": "위협의 신뢰성과 보복 능력·전쟁 수행 능력을 구분한 뒤 그 결합이 공격자의 기대에 주는 영향을 논증한다."
+          },
+          {
+            "heading": "Ⅲ. 기출 적용",
+            "body": "2024년 핵억지와 조직과정 모형의 비교에서 합리적 억지 전략의 전제·조직적 한계를 연결한다."
+          },
+          {
+            "heading": "Ⅳ. 한계와 결론",
+            "body": "억지의 성공을 사후 관찰된 전쟁 부재만으로 확증할 수는 없으며 방어 태세와 실제 억지 효과의 차이를 검토해야 한다."
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "개념·학자 3점",
+              "핵심 기제 5점",
+              "적용과 결론 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "전제·비교기준 4점",
+              "이론별 핵심 논리 8점",
+              "사례 적용 6점",
+              "한계 2점"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ir-theory-ikenberry-liberalism-2009",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "theoryArea": "자유주의·국제제도",
+      "title": "아이켄베리: 자유주의 국제주의 1.0·2.0·3.0",
+      "author": "G. John Ikenberry",
+      "year": 2009,
+      "originalTitle": "Liberal Internationalism 3.0: America and the Dilemmas of Liberal World Order",
+      "summary": "자유주의 국제질서가 고정된 원칙이나 제도로 환원되지 않고 역사적 시기에 따라 다른 모습으로 발전했다는 관점.",
+      "keywords": [
+        "G. John Ikenberry",
+        "아이켄베리: 자유주의 국제주의 1.0·2.0·3.0"
+      ],
+      "content": "[학술 원전·출판자료에서 확인된 사실]\nPerspectives on Politics(2009)는 윌슨 시기의 1.0, 1945년 이후 냉전 자유주의의 2.0, 아직 충분히 완성되지 않은 탈패권적 3.0을 구분한다.\n\n[인과기제: 수험적 재구성]\n질서의 역사적 형성→패권국과 제도의 관계→회원국 협력과 개방·안보의 구성→질서 변화의 가능성을 조건부로 제시한다.\n\n[한계·반론]\n전후 자유주의 질서를 하나의 완결된 모형으로 취급하거나 3.0이 이미 실제로 실현되었다고 단정하지 않는다.\n\n[직접 원문 인용]\n확인되지 않은 본문 문장은 인용하지 않았습니다. 정확한 저자 표현은 연결한 원전을 참조하세요.\n\n[한국어 참고교재]\n국제정치학 기본서들의 학습 범위·목차에 맞추되 해당 장을 직접 발췌한 내용은 아닙니다.",
+      "examPoints": [
+        "2024년 아이켄베리의 자유주의 국제질서 원칙·국내외 도전 문항에 직접 연결할 수 있다."
+      ],
+      "relatedIds": [
+        "ir-exam-2024-q1"
+      ],
+      "bookConnections": [
+        "왈츠 이후",
+        "현대국제관계이론과 한국",
+        "세계정치론"
+      ],
+      "verified": true,
+      "verificationStatus": "학술지 초록·공식 출판사 소개 확인, 개별 논문·도서 본문 전수 대조 미완료",
+      "sources": [
+        {
+          "label": "G. John Ikenberry, Liberal Internationalism 3.0: America and the Dilemmas of Liberal World Order",
+          "url": "https://www.cambridge.org/core/journals/perspectives-on-politics/article/abs/liberal-internationalism-30-america-and-the-dilemmas-of-liberal-world-order/129F6B11B2E3A7AA8DDBCE18362D9163"
+        }
+      ],
+      "answerGuide": {
+        "status": "기출 논술형 답안 구조(공식 채점기준 아님)",
+        "model": "핵심 개념 → 전제 → 인과기제 → 사례·비교 → 한계",
+        "steps": [
+          {
+            "heading": "Ⅰ. 이론 정의",
+            "body": "자유주의 국제질서가 고정된 원칙이나 제도로 환원되지 않고 역사적 시기에 따라 다른 모습으로 발전했다는 관점."
+          },
+          {
+            "heading": "Ⅱ. 원전의 근거와 기제",
+            "body": "질서의 역사적 형성→패권국과 제도의 관계→회원국 협력과 개방·안보의 구성→질서 변화의 가능성을 조건부로 제시한다."
+          },
+          {
+            "heading": "Ⅲ. 기출 적용",
+            "body": "2024년 아이켄베리의 자유주의 국제질서 원칙·국내외 도전 문항에 직접 연결할 수 있다."
+          },
+          {
+            "heading": "Ⅳ. 한계와 결론",
+            "body": "전후 자유주의 질서를 하나의 완결된 모형으로 취급하거나 3.0이 이미 실제로 실현되었다고 단정하지 않는다."
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "개념·학자 3점",
+              "핵심 기제 5점",
+              "적용과 결론 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "전제·비교기준 4점",
+              "이론별 핵심 논리 8점",
+              "사례 적용 6점",
+              "한계 2점"
+            ]
+          }
+        ]
+      }
     }
   ],
   "theoryComparisons": [
@@ -26540,6 +26860,36 @@
       "theoryId": "ipe-domestic-system-chaudoin-2015",
       "examId": "ir-exam-2025-q1",
       "connection": "국제정치경제 기출 논점의 연구·사례 배경 연결(공식 정답 지정 아님)"
+    },
+    {
+      "theoryId": "ir-theory-rose-neoclassical-1998",
+      "examId": "ir-exam-2021-q1",
+      "connection": "학술논문 기반 이론의 출제 논점 연결; 공식 채점기준 아님"
+    },
+    {
+      "theoryId": "ir-theory-snyder-alliance-dilemma-1984",
+      "examId": "ir-exam-2020-q1",
+      "connection": "학술논문 기반 이론의 출제 논점 연결; 공식 채점기준 아님"
+    },
+    {
+      "theoryId": "ir-theory-snyder-alliance-dilemma-1984",
+      "examId": "ir-exam-2022-q1",
+      "connection": "학술논문 기반 이론의 출제 논점 연결; 공식 채점기준 아님"
+    },
+    {
+      "theoryId": "ir-theory-snyder-alliance-dilemma-1984",
+      "examId": "ir-exam-2025-q2",
+      "connection": "학술논문 기반 이론의 출제 논점 연결; 공식 채점기준 아님"
+    },
+    {
+      "theoryId": "ir-theory-snyder-deterrence-1961",
+      "examId": "ir-exam-2024-q2",
+      "connection": "학술논문 기반 이론의 출제 논점 연결; 공식 채점기준 아님"
+    },
+    {
+      "theoryId": "ir-theory-ikenberry-liberalism-2009",
+      "examId": "ir-exam-2024-q1",
+      "connection": "학술논문 기반 이론의 출제 논점 연결; 공식 채점기준 아님"
     }
   ],
   "studyIntegrity": {
