@@ -35,21 +35,17 @@ TIMEOUT = (8, 18)
 USER_AGENT = "DiplomatStudyArchive/1.0 (+public RSS and index metadata; no paywall access)"
 SOURCE_NAMES = {
     "ifans": "국립외교원",
-    "mofa": "외교부",
-    "foreign_affairs": "Foreign Affairs",
-    "foreign_policy": "Foreign Policy",
+    "asan": "아산정책연구원 이슈브리프",
+    "sejong": "세종연구소 정책브리프",
 }
-FEEDS = {
-    "foreign_affairs": "https://www.foreignaffairs.com/rss.xml",
-    "foreign_policy": "https://foreignpolicy.com/feed/",
-}
-MOFA_LIST = "https://www.mofa.go.kr/www/brd/m_4080/list.do"
+FEEDS = {}  # The three priority publishers are collected from their public publication lists.
+ASAN_LIST = "https://www.asaninst.org/bbs/board.php?bo_table=s1_1"
+SEJONG_LIST = "https://www.sejong.org/web/boad/1/egolist.php?bd=3"
 KNDA_HOME = "https://www.knda.go.kr/usr/main/main.do"
 ALLOWED_HOSTS = {
     "ifans": ("knda.go.kr", "ifans.go.kr"),
-    "mofa": ("mofa.go.kr",),
-    "foreign_affairs": ("foreignaffairs.com",),
-    "foreign_policy": ("foreignpolicy.com",),
+    "asan": ("asaninst.org",),
+    "sejong": ("sejong.org",),
 }
 DATE_PATTERN = re.compile(r"(?<!\d)(20\d{2})[.\-/]\s*(\d{1,2})[.\-/]\s*(\d{1,2})(?!\d)")
 LOG = logging.getLogger("archive.crawler")
@@ -182,46 +178,85 @@ def fetch_rss(session: requests.Session, source: str, collected_at: str) -> list
     return result
 
 
-def fetch_mofa(session: requests.Session, collected_at: str) -> list[dict]:
-    """Read the public press-release index, not PDF attachments or full texts."""
+
+# Only substantive research on examinable international-relations issues.
+CORE_TOPICS = (
+    "미중", "미·중", "한미", "한·미", "북핵", "북한", "핵억제", "확장억제",
+    "동맹", "외교", "안보", "국제질서", "강대국", "러시아", "우크라이나",
+    "대만", "인도태평양", "전략경쟁", "국제법", "유엔", "군비통제",
+    "핵무기", "군사", "분쟁", "지정학", "중국", "미국", "일본", "유럽",
+    "중동", "정상회담", "대북", "안보리", "무역", "공급망", "경제안보",
+    "다자주의", "국제기구", "국방", "비확산", "핵전력", "위기관리",
+)
+EXCLUDED_TOPICS = (
+    "모집", "채용", "인사", "행사 안내", "행사안내", "기념식",
+    "인터뷰", "언론칼럼", "언론보도", "보도자료", "학술행사",
+    "출판기념", "회원가입", "구독", "공지", "소식", "연구원 동정",
+    "축사", "부고", "세미나 개최", "워크숍 개최",
+)
+
+
+def eligible(title: str, source: str) -> bool:
+    title = clean_text(title, 240)
+    if len(title) < 10 or any(token in title for token in EXCLUDED_TOPICS):
+        return False
+    if source == "sejong" and "세종정책브리프" not in title:
+        return False
+    return any(token in title for token in CORE_TOPICS)
+
+
+def fetch_asan(session: requests.Session, collected_at: str) -> list[dict]:
+    """Asan Institute Issue Brief publication listing, not press releases."""
     result = []
-    for page in (1, 2, 3):
-        response = get_document(session, MOFA_LIST + f"?page={page}", "mofa")
+    seen = set()
+    for page in (1, 2):
+        response = get_document(session, ASAN_LIST + f"&page={page}", "asan")
         soup = BeautifulSoup(response.content, "html.parser")
-        found = 0
-        # Board list links usually use view.do and seq=; keep the link's context row.
-        for a in soup.select("a[href], a[onclick]"):
-            href = a.get("href", "")
-            onclick = a.get("onclick", "")
+        for a in soup.select('a[href*="wr_id="]'):
+            url = urljoin(response.url, a.get("href", ""))
+            if "bo_table=s1_1" not in url:
+                continue
             title = clean_text(a.get_text(" ", strip=True), 240)
-            if not title or len(title) < 6:
+            if not eligible(title, "asan"):
                 continue
-            if "view.do" not in href and "view.do" not in onclick:
+            container = a.find_parent(["li", "tr", "article"]) or a.parent
+            context = clean_text(container.get_text(" ", strip=True), 700) if container else ""
+            match = DATE_PATTERN.search(context)
+            # Reject unknown dates instead of assigning the collection date.
+            if not match:
                 continue
-            if "view.do" in href:
-                url = urljoin(response.url, href)
-            else:
-                # Avoid guessing arbitrary JavaScript event handlers.
-                match = re.search(r"(?:/www/brd/m_4080/)?view\.do\?[^'\"\s)]+", onclick)
-                if not match:
-                    continue
-                url = urljoin(MOFA_LIST, match.group(0))
-            parent = a.find_parent("tr") or a.find_parent("li") or a.parent
-            row_text = parent.get_text(" ", strip=True) if parent else ""
-            date_match = DATE_PATTERN.search(row_text)
-            # Some pages put date in separate cells while link is deeply nested.
-            if not date_match and parent and parent.parent:
-                date_match = DATE_PATTERN.search(parent.parent.get_text(" ", strip=True))
-            published = date_match.group(0) if date_match else None
-            item = make_item("mofa", title, "", url, published, collected_at)
-            if item:
+            item = make_item("asan", title, "", url, match.group(0), collected_at)
+            if item and item["id"] not in seen:
                 result.append(item)
-                found += 1
-        if not found:
-            if page == 1:
-                raise ValueError("MOFA board structure changed; no valid article links")
-            LOG.warning("MOFA board page %s yielded no matches", page)
-            break
+                seen.add(item["id"])
+    if not result:
+        raise ValueError("Asan Issue Brief index yielded no eligible dated records")
+    return result
+
+
+def fetch_sejong(session: requests.Session, collected_at: str) -> list[dict]:
+    """Sejong Policy Brief index. Ignore general news/columns/event boards."""
+    result = []
+    seen = set()
+    for page in (1, 2):
+        response = get_document(session, SEJONG_LIST + f"&pg={page}", "sejong")
+        soup = BeautifulSoup(response.content, "html.parser")
+        for a in soup.select('a[href*="egoread.php"]'):
+            title = clean_text(a.get_text(" ", strip=True), 240)
+            if not eligible(title, "sejong"):
+                continue
+            url = urljoin(response.url, a.get("href", ""))
+            container = a.find_parent(["li", "tr", "article"]) or a.parent
+            context = clean_text(container.get_text(" ", strip=True), 700) if container else ""
+            match = DATE_PATTERN.search(context)
+            if not match:
+                continue
+            item = make_item("sejong", title, "", url, match.group(0), collected_at)
+            if item and item["id"] not in seen:
+                result.append(item)
+                seen.add(item["id"])
+    if not result:
+        raise ValueError("Sejong Policy Brief index yielded no eligible dated records")
     return result
 
 
@@ -238,7 +273,7 @@ def fetch_ifans(session: requests.Session, collected_at: str) -> list[dict]:
     # Limit to public HTML anchors and research-publication context.
     for a in soup.select("a[href]"):
         title = clean_text(a.get_text(" ", strip=True), 240)
-        if len(title) < 12:
+        if len(title) < 12 or not eligible(title, "ifans"):
             continue
         context = []
         parent = a
@@ -304,7 +339,7 @@ def normalize_old(item: dict) -> dict | None:
 def merge_items(current: list[dict], previous: list[dict],
                 successful_sources: set[str]) -> list[dict]:
     merged: dict[str, dict] = {}
-    # Preserve older entries not returned due to RSS feed windows, and all
+    # Preserve older entries from the three approved research institutes, and all
     # items from failed sources. Refresh metadata when the URL reappears.
     for raw in previous:
         item = normalize_old(raw)
@@ -321,7 +356,7 @@ def merge_items(current: list[dict], previous: list[dict],
             # Collection time means first observed, not every refresh.
             item["collectedAt"] = old.get("collectedAt") or item["collectedAt"]
         merged[item["id"]] = item
-    # Dated articles first; unknown dates remain visible only if slots remain.
+    # Dated academic briefs first; unknown dates remain visible only if slots remain.
     return sorted(merged.values(), key=lambda item: (
         item.get("publishedAt") or "", item["id"]
     ), reverse=True)[:MAX_ITEMS]
@@ -364,8 +399,7 @@ def main() -> int:
     session = requests.Session()
     session.headers.update({"User-Agent": USER_AGENT})
     collectors = (
-        ("ifans", fetch_ifans), ("mofa", fetch_mofa),
-        ("foreign_affairs", fetch_rss), ("foreign_policy", fetch_rss),
+        ("ifans", fetch_ifans), ("asan", fetch_asan), ("sejong", fetch_sejong),
     )
     for source, collector in collectors:
         try:
