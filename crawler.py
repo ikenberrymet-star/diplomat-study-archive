@@ -43,7 +43,7 @@ ASAN_LIST = "https://www.asaninst.org/bbs/board.php?bo_table=s1_1"
 SEJONG_LIST = "https://www.sejong.org/web/boad/1/egolist.php?bd=3"
 KNDA_HOME = "https://www.knda.go.kr/usr/main/main.do"
 ALLOWED_HOSTS = {
-    "ifans": ("knda.go.kr", "ifans.go.kr"),
+    "ifans": ("knda.go.kr", "ifans.go.kr", "mofa.go.kr"),
     "asan": ("asaninst.org",),
     "sejong": ("sejong.org",),
 }
