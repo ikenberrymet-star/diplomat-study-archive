@@ -3066,3 +3066,20 @@ dialog.modal[open] {
 .exam-part-analysis ol{margin:7px 0 0;padding-left:22px}
 .exam-sample-answers h4{font-size:16px;margin:18px 0 10px}
 .exam-answer-sample p{line-height:1.85;margin:10px 0;white-space:pre-wrap}
+
+
+/* Source-checked essay frameworks and links to actual diploma examinations */
+.exam-writing-framework{margin:22px 0;padding:17px 19px;border-radius:6px;border:1px solid #d7e0e8;background:#fbfcfe}
+.exam-writing-framework h3{font-size:18px;margin:0 0 12px;color:#142d49}
+.exam-writing-rows{display:grid;grid-template-columns:minmax(105px,22%) 1fr;gap:0;margin:12px 0}
+.exam-writing-rows dt,.exam-writing-rows dd{border-bottom:1px solid #e0e7ee;padding:9px 11px;margin:0;font-size:13px;line-height:1.65}
+.exam-writing-rows dt{font-weight:700;background:#eef2f6;color:#24384d}
+.exam-writing-rows dd{color:#233246}
+.exam-original-quote{margin-top:14px}
+.exam-original-quote h4{margin:0 0 7px;font-size:15px}
+.exam-original-quote blockquote{border-left:3px solid #ad9163;padding:10px 14px;margin:8px 0;background:#fff;line-height:1.7;font-family:Georgia,serif}
+.exam-quote-provenance{font-size:12px;color:#617084}
+.exam-linked-count{color:#294d72;background:#eaf0f5;padding:4px 8px;border-radius:4px;font-size:11px}
+.related-study-button{display:inline-block;white-space:normal;text-align:left;margin:5px 6px 5px 0;max-width:100%;line-height:1.6}
+.exam-link-disclaimer{font-size:12px;color:#617084}
+@media(max-width:550px){.exam-writing-rows{grid-template-columns:1fr}.exam-writing-rows dt{border-bottom:0}.exam-writing-rows dd{padding-top:5px}}
