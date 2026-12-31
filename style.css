@@ -3087,3 +3087,17 @@ dialog.modal[open] {
 /* Official source link for written examination originals */
 .exam-official-index-link{display:inline-flex;align-items:center;margin:8px 0 12px;padding:10px 14px;border:1px solid #c4a876;border-radius:5px;color:#193a5e;background:#f8f5ed;font-weight:650;text-decoration:underline;font-size:14px}
 .exam-official-index-link:hover{background:#efe9dc}
+
+
+/* Verified 2020-2026 examination archive */
+.exam-original-confirmed{font-size:11px;background:#e7f3ec;color:#286447;padding:4px 8px;border-radius:4px}
+.exam-linked-count{font-size:11px;background:#eaf0fa;color:#285287;padding:4px 8px;border-radius:4px}
+.exam-analyses-panel{margin:20px 0;padding:18px 20px;border:1px solid #d8dfe7;border-radius:7px;background:#fff;color:#27394a}
+.exam-analyses-panel[hidden]{display:none}
+.exam-analyses-panel h3{font-size:18px;margin:0 0 10px;color:#142d49}
+.exam-analysis-scope{font-size:13px;color:#64748b;line-height:1.65}
+.exam-analysis-theme{margin:10px 0;padding:11px 13px;background:#f8fafc;border:1px solid #d8e2eb;border-radius:5px}
+.exam-analysis-theme summary{cursor:pointer;font-weight:650;font-size:14px}
+.exam-analysis-theme p,.exam-analysis-theme li{font-size:13px;line-height:1.7}
+.exam-link-disclaimer{font-size:12px;color:#64748b}
+.related-study-button{margin:4px;padding:7px 10px;text-align:left}
