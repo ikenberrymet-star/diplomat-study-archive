@@ -27,6 +27,8 @@
     archive: [],
     theoryComparisons: [],
     studyReferences: [],
+    examAnswerPatterns: [],
+    examCoverage: null,
     selectedTheories: [],
     irTopicFilter:"all",
     irBooksExpanded:false,
@@ -517,7 +519,11 @@
       yearLabel:text(item.yearLabel),
       answerOutline: Array.isArray(item.answerOutline)
         ? item.answerOutline.filter(isRecord)
-        : []
+        : [],
+      answerGuide:isRecord(item.answerGuide)?item.answerGuide:null,
+      examGuidance:isRecord(item.examGuidance)?item.examGuidance:null,
+      examParts:Array.isArray(item.examParts)?item.examParts.filter(isRecord):[],
+      sampleAnswers:Array.isArray(item.sampleAnswers)?item.sampleAnswers.filter(isRecord):[]
     };
   }
 
@@ -576,6 +582,8 @@
         });
 
       state.studyReferences = Array.isArray(payload.studyReferences) ? payload.studyReferences.filter(isRecord) : [];
+      state.examAnswerPatterns = Array.isArray(payload.examAnswerPatterns) ? payload.examAnswerPatterns.filter(isRecord) : [];
+      state.examCoverage = isRecord(payload.examCoverage) ? payload.examCoverage : null;
       state.theoryComparisons = Array.isArray(payload.theoryComparisons) ? payload.theoryComparisons.filter(record =>
         isRecord(record) && Array.isArray(record.ids) && record.ids.length === 2
       ) : [];
@@ -1028,6 +1036,7 @@
     parent.replaceChildren(fragment);
     renderTheoryComparisonPanel();
     renderStudyReferences();
+    renderExamMethodPanel();
 
     $("archive-empty").hidden = items.length > 0;
 
@@ -1057,7 +1066,7 @@
       );
     }
 
-    if(item.type==="case"&&item.verified===false)header.append(el("span","study-verify","검증 필요"));
+    if(item.verified===false)header.append(el("span","study-verify",item.type==="exam"?"원문 대조 필요":"검증 필요"));
     const heading = el(
       "h3",
       "archive-card-title"
@@ -1591,6 +1600,96 @@
     container.append(table);
   }
 
+
+  function renderExamMethodPanel(){
+    const list=$("archive-list");if(!list)return;
+    let panel=$("exam-method-panel");
+    if(!panel){panel=el("section","exam-method-panel");panel.id="exam-method-panel";list.parentNode.insertBefore(panel,list);}
+    panel.replaceChildren();
+    const p=state.studyPath;
+    const show=p.subject==="국제정치학" && p.section==="기출";
+    panel.hidden=!show;if(!show)return;
+    panel.append(el("h3","","국제정치학 논술형 기출 분석 기준"));
+    panel.append(el("p","exam-method-notice","공식 채점기준이 공개되지 않은 경우 배점별 목차와 서술 배분은 수험용 예시로만 제시합니다. 각 연도의 모든 문항을 검증한 것처럼 표시하지 않습니다."));
+    const templates=el("div","exam-pattern-list");
+    state.examAnswerPatterns.forEach(pattern=>{
+      const card=el("details","exam-pattern-card");
+      card.append(el("summary","",pattern.name+" · "+pattern.verb));
+      card.append(el("p","",pattern.method));
+      card.append(el("small","",pattern.typical));
+      templates.append(card);
+    });
+    panel.append(templates);
+    if(state.examCoverage){
+      const coverage=el("details","exam-coverage-status");
+      coverage.append(el("summary","","연도별 문제 확인·미확인 현황"));
+      [...(state.examCoverage.verified||[]),...(state.examCoverage.partial||[])]
+        .sort((a,b)=>b.year-a.year).forEach(record=>{
+          coverage.append(el("p","exam-coverage-row",record.year+"년 · "+record.status));
+        });
+      coverage.append(el("p","exam-coverage-unknown",state.examCoverage.notChecked||""));
+      panel.append(coverage);
+    }
+  }
+
+  function appendAnswerGuide(container, guide) {
+    if(!guide || !Array.isArray(guide.steps))return;
+    const panel=el("section","answer-writing-guide");
+    panel.append(el("h3","","논술형 답안에 쓰는 법"));
+    panel.append(el("p","answer-guide-caution",guide.status||"수험용 예시"));
+    if(guide.model)panel.append(el("p","",guide.model));
+    const ordered=el("ol","answer-guide-steps");
+    guide.steps.forEach(entry=>{
+      const li=el("li");
+      li.append(el("strong","",entry.heading||""),el("p","",entry.body||""));
+      ordered.append(li);
+    });
+    panel.append(ordered);
+    if(Array.isArray(guide.pointAllocationExamples)){
+      const box=el("details","answer-guide-points");
+      box.append(el("summary","","배점별 권장 서술 비중(예시)"));
+      guide.pointAllocationExamples.forEach(x=>{
+        const block=el("div","answer-points-block");
+        block.append(el("h4","",x.points+"점짜리 소문항"));
+        const ul=el("ul");(x.sections||[]).forEach(y=>ul.append(el("li","",y)));
+        block.append(ul);box.append(block);
+      });
+      panel.append(box);
+    }
+    if(guide.notes)panel.append(el("p","answer-guide-caution",guide.notes));
+    container.append(panel);
+  }
+
+  function appendExamGuidance(container,item){
+    if(!item.examGuidance && !item.sampleAnswers?.length)return;
+    const panel=el("section","exam-answer-guide");
+    panel.append(el("h3","","기출문제 요구 분석·서술 가이드"));
+    if(item.examGuidance?.editorNote)panel.append(el("p","answer-guide-caution",item.examGuidance.editorNote));
+    if(Array.isArray(item.examGuidance?.parts)){
+      item.examGuidance.parts.forEach((part,i)=>{
+        const div=el("div","exam-part-analysis");
+        div.append(el("h4","",(i+1)+") "+part.points+"점 · "+(part.pattern||"서술")));
+        div.append(el("p","",part.task||""));
+        const ul=el("ol");
+        (part.outline||[]).forEach(line=>ul.append(el("li","",line)));
+        div.append(ul);panel.append(div);
+      });
+    }
+    if(item.sampleAnswers?.length){
+      const samples=el("section","exam-sample-answers");
+      samples.append(el("h4","","답안지 문단 예시 (출제기관 정답 아님)"));
+      item.sampleAnswers.forEach(ans=>{
+        const details=el("details","exam-answer-sample");
+        details.append(el("summary","",ans.part+"번 소문항: "+ans.heading));
+        (ans.paragraphs||[]).forEach(par=>details.append(el("p","",par)));
+        if(ans.evidenceNote)details.append(el("p","answer-guide-caution",ans.evidenceNote));
+        samples.append(details);
+      });
+      panel.append(samples);
+    }
+    container.append(panel);
+  }
+
   function openMaterial(id) {
     const item = state.archive.find(
       record => record.id === id
@@ -1654,7 +1753,7 @@
     if (item.questionText) {
       appendTextSection(
         area,
-        "문제 원문",
+        item.subject==="국제정치학"?"문항 요구 요약(원문 직접 인용 아님)":"문제 원문",
         item.questionText
       );
     }
@@ -1698,6 +1797,10 @@
       area,
       item.answerOutline
     );
+    if(item.subject==="국제정치학"){
+      appendAnswerGuide(area,item.answerGuide);
+      if(item.type==="exam")appendExamGuidance(area,item);
+    }
 
     if (item.relatedIds.length) {
       const related = item.relatedIds
