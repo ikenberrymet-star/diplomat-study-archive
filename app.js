@@ -28,6 +28,7 @@
     theoryComparisons: [],
     studyReferences: [],
     irSyllabus: null,
+    irTheoryHierarchy: [],
     irSyllabusExpanded: true,
     examAnswerPatterns: [],
     examCoverage: null,
@@ -586,6 +587,7 @@
 
       state.studyReferences = Array.isArray(payload.studyReferences) ? payload.studyReferences.filter(isRecord) : [];
       state.irSyllabus = isRecord(payload.syllabus?.internationalPolitics) ? payload.syllabus.internationalPolitics : null;
+      state.irTheoryHierarchy = Array.isArray(payload.irTheoryHierarchy) ? payload.irTheoryHierarchy.filter(isRecord) : [];
       state.examAnswerPatterns = Array.isArray(payload.examAnswerPatterns) ? payload.examAnswerPatterns.filter(isRecord) : [];
       state.examCoverage = isRecord(payload.examCoverage) ? payload.examCoverage : null;
       state.examAnalyses = Array.isArray(payload.examAnalyses) ? payload.examAnalyses.filter(isRecord) : [];
@@ -599,6 +601,8 @@
       renderArchive();
       updateStats();
       renderPersonal();
+      const direct=window.location.hash.match(/^#theory=([^&]+)/);
+      if(direct){try{const id=decodeURIComponent(direct[1]);if(state.archive.some(x=>x.id===id))openMaterial(id);}catch{}}
 
     } catch (err) {
       console.error(
@@ -1033,11 +1037,15 @@
     const parent = $("archive-list");
     const fragment = document.createDocumentFragment();
 
-    let previousYear=null;
-    items.forEach(item => {
-      if((state.studyPath.section==="기출"||state.studyPath.subject==="학제통합논술")&&previousYear!==item.year){previousYear=item.year;fragment.append(el("h3","study-year-heading",item.year?item.year+"년도 기출문제":"연도 미상"));}
-      fragment.append(createArchiveCard(item));
-    });
+    const treeMode=state.studyPath.subject==="국제정치학" && state.studyPath.section==="자료" && state.studyPath.branch==="국제정치이론";
+    if(treeMode) fragment.append(renderIRTheoryTree(items));
+    else {
+      let previousYear=null;
+      items.forEach(item => {
+        if((state.studyPath.section==="기출"||state.studyPath.subject==="학제통합논술")&&previousYear!==item.year){previousYear=item.year;fragment.append(el("h3","study-year-heading",item.year?item.year+"년도 기출문제":"연도 미상"));}
+        fragment.append(createArchiveCard(item));
+      });
+    }
 
     parent.replaceChildren(fragment);
     renderTheoryComparisonPanel();
@@ -1050,6 +1058,89 @@
 
     $("archive-result-count").textContent =
       `${items.length}개 자료 / 전체 ${state.archive.length}개`;
+  }
+
+
+  function renderIRTheoryTree(items) {
+    const root=el("section","ir-theory-tree");
+    root.setAttribute("aria-label","국제정치이론 계층형 학습목차");
+    const header=el("div","ir-tree-header");
+    header.append(el("h2","","국제정치이론 · 학자별 전체 목차"));
+    header.append(el("p","","현실주의 · 자유주의 · 구성주의를 중심으로 분파 → 학자 → 원전 순서로 정리했습니다. 각 제목을 누르면 상세 설명으로 이동합니다. 외교정책결정과 범패러다임 연구는 별도로 분류했습니다."));
+    root.append(header);
+    const allowed=new Set(items.map(x=>x.id));
+    let hasItems=false;
+    (state.irTheoryHierarchy||[]).forEach(group=>{
+      const branches=(group.branches||[]).map(b=>({
+        name:b.name,
+        entries:(b.ids||[]).filter(id=>allowed.has(id)).map(id=>state.archive.find(x=>x.id===id)).filter(Boolean)
+      })).filter(b=>b.entries.length);
+      if(!branches.length)return;
+      hasItems=true;
+      const block=el("section","ir-tree-major");
+      const h=el("h3","ir-tree-major-name",group.name);
+      block.append(h);
+      const grid=el("div","ir-tree-branches");
+      branches.forEach(branch=>{
+        const holder=el("section","ir-tree-branch");
+        holder.append(el("h4","",branch.name));
+        const ul=el("ul","ir-tree-list");
+        branch.entries.forEach(item=>{
+          const li=el("li","ir-tree-entry");
+          const a=el("a","ir-tree-link",item.title+" ("+item.author+")");
+          a.href="#theory="+encodeURIComponent(item.id);
+          a.addEventListener("click",event=>{
+            event.preventDefault();
+            if(window.history?.replaceState)window.history.replaceState(null,"",a.href);
+            openMaterial(item.id);
+          });
+          li.append(a);
+          if(item.originalTitle){
+            const work=el("small","ir-tree-work",item.year+" · "+item.originalTitle);
+            li.append(work);
+          }
+          const buttons=el("div","ir-tree-actions");
+          const selected=state.selectedTheories.includes(item.id);
+          buttons.append(makeButton(selected?"☑ 비교 선택됨":"□ 비교 선택", "ir-tree-compare"+(selected?" active":""),()=>toggleTheoryComparison(item.id),{pressed:selected,title:"두 학설의 검증된 비교표 보기"}));
+          li.append(buttons);
+          ul.append(li);
+        });
+        holder.append(ul);grid.append(holder);
+      });
+      block.append(grid);root.append(block);
+    });
+    if(!hasItems)root.append(el("p","ir-tree-empty","현재 검색조건에 맞는 이론이 없습니다. 검색어·단원필터를 조정하세요."));
+    root.append(el("p","ir-tree-disclaimer","※ 계열 구분은 학습 편의를 위한 분류입니다. 한 연구가 복수 패러다임과 관련될 수 있으며, 각 저작의 학술적 위치와 인용 가능 범위는 상세 화면에서 확인하세요."));
+    return root;
+  }
+
+  function appendIRFullExplanation(container,item){
+    if(item.subject!=="국제정치학"||item.category!=="국제정치이론"||item.type!=="concept")return;
+    const intro=item.essayIntroduction;
+    if(isRecord(intro)&&intro.text){
+      const introBlock=el("section","ir-essay-intro");
+      introBlock.append(el("h3","",intro.title||"논술형 서론 작성 예시"));
+      introBlock.append(el("p","ir-essay-intro-text",intro.text));
+      introBlock.append(el("p","ir-essay-intro-disclaimer","※ 출처에 근거하여 작성한 수험용 서론 예시이며 학자 자신의 직접 인용이나 공식 모범답안은 아닙니다."));
+      if(intro.verifiedBasis){
+        const notes=el("details","ir-essay-intro-basis");
+        notes.append(el("summary","","원전 확인·서론 구성의 근거"));
+        notes.append(el("p","",intro.verifiedBasis));
+        introBlock.append(notes);
+      }
+      container.append(introBlock);
+    }
+    if(Array.isArray(item.detailSections)){
+      const section=el("section","ir-full-detail");
+      section.append(el("h3","","학설의 상세 설명"));
+      item.detailSections.forEach(part=>{
+        if(!part.heading||!part.text)return;
+        const subsection=el("section","ir-detail-section");
+        subsection.append(el("h4","",part.heading),el("p","",part.text));
+        section.append(subsection);
+      });
+      container.append(section);
+    }
   }
 
   function createArchiveCard(item) {
@@ -1898,8 +1989,8 @@
 
     state.activeMaterialId = id;
 
-    $("material-dialog-title").textContent =
-      item.title;
+    const isIRTheory=item.subject==="국제정치학" && item.category==="국제정치이론" && item.type==="concept";
+    $("material-dialog-title").textContent = isIRTheory ? item.title+" ("+item.author+")" : item.title;
 
     $("material-dialog-category").textContent =
       `${item.subject} · ${TYPE_LABELS[item.type] || item.type}`;
@@ -1927,18 +2018,19 @@
     const area = $("material-dialog-content");
     area.replaceChildren();
 
-    if (item.summary) {
+    if (item.summary && !isIRTheory) {
       appendTextSection(
         area,
         "개요",
         item.summary
       );
     }
+    if(isIRTheory)appendIRFullExplanation(area,item);
 
-    if (item.originalTitle) {
+    if (item.originalTitle && !isIRTheory) {
       appendTextSection(
         area,
-        "공식 사건명",
+        item.type==="case"?"공식 사건명":"원전·영문 자료명",
         item.originalTitle
       );
     }
@@ -1954,7 +2046,7 @@
     if (item.content) {
       appendTextSection(
         area,
-        "상세 설명",
+        isIRTheory?"원전 근거·학설과 학술적 한계":"상세 설명",
         item.content
       );
     }
