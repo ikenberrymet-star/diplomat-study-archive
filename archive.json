@@ -1,53 +1,5293 @@
-
 {
   "schemaVersion": 1,
   "updatedAt": "2026-12-31",
   "items": [
     {
+      "id": "case-001",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 1,
+      "chapterTitle": "국제법의 법원",
+      "chapterOrder": 1,
+      "title": "북해대륙붕 사건",
+      "originalTitle": "North Sea Continental Shelf (Federal Republic of Germany/Denmark; Federal Republic of Germany/Netherlands)",
+      "year": 1969,
+      "yearLabel": "1969",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "관습국제법",
+        "국가실행",
+        "법적 확신",
+        "등거리원칙",
+        "대륙붕"
+      ],
+      "summary": "1958년 대륙붕협약 제6조의 등거리원칙이 비당사국에 대해 관습국제법으로 적용되는지 · 관습국제법 형성에서 국가실행과 법적 확신의 관계",
+      "issues": [
+        "1958년 대륙붕협약 제6조의 등거리원칙이 비당사국에 대해 관습국제법으로 적용되는지",
+        "관습국제법 형성에서 국가실행과 법적 확신의 관계"
+      ],
+      "facts": "서독·덴마크·네덜란드는 북해 대륙붕 경계획정 방식에 이견이 있었다. 서독은 1958년 대륙붕협약의 당사국이 아니었고, 해안선 형태 때문에 등거리선을 적용하면 불리해질 수 있었다.",
+      "holdings": [
+        "등거리 방식은 당시 대륙붕 경계획정에 일반적으로 의무화된 관습국제법 규칙이 아니며, 서독에 대해 협약 제6조가 구속력을 갖지 않는다.",
+        "관습법 성립에는 일반적이고 사실상 일관된 국가실행과, 그 실행이 법적 의무에 따른다는 법적 확신(opinio juris)이 필요하다.",
+        "당사국들은 형평원칙과 관련 사정을 고려해 합의로 경계를 획정해야 한다."
+      ],
+      "examSignificance": "국가실행만으로 관습법 성립을 인정하지 말고 법적 확신을 별도로 논증한다. 조약규칙의 관습법화와 비당사국 구속 여부를 설명할 때 활용한다.",
+      "legalBases": [
+        "국제사법재판소 규정 제38조 제1항 (b)",
+        "1958년 대륙붕에 관한 협약 제6조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://api.icj-cij.org/sites/default/files/case-related/52/052-19690220-JUD-01-00-EN.pdf"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "핵심 판시 확인 / 상세 판결문 대조 지속",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-002",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 1,
+      "chapterTitle": "국제법의 법원",
+      "chapterOrder": 2,
+      "title": "인도령 통행권 사건",
+      "originalTitle": "Right of Passage over Indian Territory (Portugal v. India)",
+      "year": 1960,
+      "yearLabel": "1960",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "지역관습법",
+        "특별관습법",
+        "통행권",
+        "국가실행"
+      ],
+      "summary": "양국 간 반복된 관행으로 지역적 관습국제법이 성립할 수 있는지 · 민간 통행과 군대·무기 통행의 법적 지위를 달리 볼 수 있는지",
+      "issues": [
+        "양국 간 반복된 관행으로 지역적 관습국제법이 성립할 수 있는지",
+        "민간 통행과 군대·무기 통행의 법적 지위를 달리 볼 수 있는지"
+      ],
+      "facts": "포르투갈은 인도 영토에 둘러싸인 다드라와 나가르하벨리의 포르투갈 관할 지역과 해안의 다만 사이를 오갈 수 있는 통행권을 주장했다. 1954년 이후 통행 제한이 분쟁이 되었다.",
+      "holdings": [
+        "ICJ는 사인, 민간 관리와 일반 물품의 통행에 관해서는 장기간의 관행에 기초한 포르투갈의 통행권을 인정했다.",
+        "무장 병력·무장 경찰·무기와 탄약의 통행에 대해서는 같은 권리가 인정되지 않았다.",
+        "인도가 해당 사건에서 인정된 통행권에 관한 국제의무를 위반하였다고 보지는 않았다."
+      ],
+      "examSignificance": "양국 사이에서도 지역적·특별 관습법이 성립할 수 있다는 점을 논증하되, 구체적 통행의 종류별로 관행과 법적 지위를 구별한다.",
+      "legalBases": [
+        "국제사법재판소 규정 제38조 제1항 (b)"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://api.icj-cij.org/sites/default/files/case-related/32/032-19600412-JUD-01-00-EN.pdf"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "핵심 판시 확인 / 상세 판결문 대조 지속",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-003",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 1,
+      "chapterTitle": "국제법의 법원",
+      "chapterOrder": 3,
+      "title": "프랑스 핵실험 사건",
+      "originalTitle": "Nuclear Tests (Australia v. France); Nuclear Tests (New Zealand v. France)",
+      "year": 1974,
+      "yearLabel": "1974",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "일방적 선언",
+        "신의성실",
+        "국가의 일방행위",
+        "분쟁의 소멸"
+      ],
+      "summary": "국가의 일방적 선언이 국제법상 구속력 있는 의무를 창설하는지 · 선언으로 소송의 대상이 소멸할 수 있는지",
+      "issues": [
+        "국가의 일방적 선언이 국제법상 구속력 있는 의무를 창설하는지",
+        "선언으로 소송의 대상이 소멸할 수 있는지"
+      ],
+      "facts": "프랑스의 남태평양 대기권 핵실험에 대해 호주와 뉴질랜드가 각각 ICJ에 제소하였다. 소송 진행 중 프랑스 고위 당국자들이 대기권 핵실험의 종료를 공표했다.",
+      "holdings": [
+        "법적으로 구속되려는 의사를 가지고 공적으로 행한 국가의 일방적 선언은 그 자체로 국제법상 의무를 발생시킬 수 있다.",
+        "상대국의 수락이나 대가가 반드시 필요한 것은 아니며, 신의성실 원칙이 중요한 근거가 된다.",
+        "프랑스의 선언으로 대기권 핵실험 중단이라는 청구 목적이 달성되어 더 이상 본안판단의 대상이 없다고 보았다."
+      ],
+      "examSignificance": "일방행위의 구속력은 선언 주체·문언·맥락과 구속 의사를 중심으로 검토한다. ICJ가 핵무기 사용의 일반적 적법성을 판단한 사건으로 혼동하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://api.icj-cij.org/sites/default/files/case-related/59/059-19741220-JUD-01-00-EN.pdf"
+        },
+        {
+          "label": "참고 출처 2 (판결문 여부 확인)",
+          "url": "https://api.icj-cij.org/sites/default/files/case-related/58/6095.pdf"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "핵심 판시 확인 / 상세 판결문 대조 지속",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-004",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 1,
+      "chapterTitle": "국제법의 법원",
+      "chapterOrder": 4,
+      "title": "텍사코 석유 국유화 사건",
+      "originalTitle": "Texaco Overseas Petroleum Company and California Asiatic Oil Company v. Government of the Libyan Arab Republic",
+      "year": 1977,
+      "yearLabel": "1977",
+      "court": "임시 국제중재재판(ad hoc arbitration)",
+      "keywords": [
+        "국유화",
+        "양허계약",
+        "천연자원 영구주권",
+        "원상회복",
+        "국제중재"
+      ],
+      "summary": "외국 기업과 국가 간 석유개발 양허계약의 국제법상 성격 · 국유화와 계약상 의무 및 원상회복의 관계",
+      "issues": [
+        "외국 기업과 국가 간 석유개발 양허계약의 국제법상 성격",
+        "국유화와 계약상 의무 및 원상회복의 관계"
+      ],
+      "facts": "리비아 정부는 외국 석유기업들과 맺은 석유개발 양허계약과 관련된 권익을 1970년대 국유화하였다. 텍사코 등은 양허계약상 중재조항에 따라 리비아를 상대로 중재를 제기했다.",
+      "holdings": [
+        "중재인은 해당 양허계약에 적용되는 국제법 원칙을 검토하고, 국유화 조치가 계약상 의무에 위반된다고 판단했다.",
+        "중재판정은 계약상 의무의 이행 및 원상회복(restitutio in integrum)을 구제수단으로 인정했다.",
+        "유엔총회 결의의 법적 의미를 평가하면서 천연자원에 대한 영구주권만으로 특정 계약상 의무 위반이 정당화되는 것은 아니라고 판단했다."
+      ],
+      "examSignificance": "국가의 천연자원 영구주권, 외국인투자계약의 국제화, 국유화와 보상의 관계를 구분하여 쓰고, 이 판단이 ICJ 판결이 아닌 중재판정이라는 점을 명시한다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.arbitration-icca.org/texaco-overseas-petroleum-company-us-california-asiatic-oil-companyus-v-government-libyan-arab"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "핵심 판시 확인 / 상세 판결문 대조 지속",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-005",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 2,
+      "chapterTitle": "국제법과 국내법의 관계",
+      "chapterOrder": 5,
+      "title": "유엔 본부협정 해석에 관한 분쟁",
+      "originalTitle": "Applicability of the Obligation to Arbitrate under Section 21 of the United Nations Headquarters Agreement of 26 June 1947",
+      "year": 1988,
+      "yearLabel": "1988",
+      "court": "국제사법재판소(ICJ, 권고적 의견)",
+      "keywords": [
+        "본부협정에 따른 중재의무",
+        "국내법과 조약상 국제의무 충돌"
+      ],
+      "summary": "본부협정에 따른 중재의무 · 국내법과 조약상 국제의무 충돌",
+      "issues": [
+        "본부협정에 따른 중재의무",
+        "국내법과 조약상 국제의무 충돌"
+      ],
+      "facts": "미국은 뉴욕 소재 팔레스타인해방기구(PLO) 대표부의 폐쇄를 추진했고, 유엔은 본부협정상 분쟁해결 의무를 주장했다.",
+      "holdings": [
+        "ICJ는 미국과 유엔 사이 본부협정의 해석·적용에 관한 분쟁이 존재한다고 보았다.",
+        "미국은 국내법상의 조치와 무관하게 본부협정 제21조에 따른 중재절차에 응할 의무가 있다고 판단했다."
+      ],
+      "examSignificance": "본부협정에 따른 중재의무 / 국내법과 조약상 국제의무 충돌의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "1947년 유엔 본부협정 제21조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/77"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-006",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 2,
+      "chapterTitle": "국제법과 국내법의 관계",
+      "chapterOrder": 6,
+      "title": "아마두 사디오 디알로 사건",
+      "originalTitle": "Ahmadou Sadio Diallo (Republic of Guinea v. Democratic Republic of the Congo)",
+      "year": 2010,
+      "yearLabel": "2010",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "외국인 개인의 인권 보호",
+        "주주의 직접적 권리와 회사 권리의 구별"
+      ],
+      "summary": "외국인 개인의 인권 보호 · 주주의 직접적 권리와 회사 권리의 구별",
+      "issues": [
+        "외국인 개인의 인권 보호",
+        "주주의 직접적 권리와 회사 권리의 구별"
+      ],
+      "facts": "기니 국적의 기업인 디알로가 콩고민주공화국에서 구금·추방되었고, 기니가 외교적 보호를 행사했다.",
+      "holdings": [
+        "ICJ는 자의적 구금·추방 및 영사통지 문제에서 콩고의 국제인권·영사관계 의무 위반을 인정했다.",
+        "회사 자체의 권리와 주주 개인의 직접적 권리는 구분해야 하며 모든 회사 손해를 주주 본국이 청구할 수 있는 것은 아니다."
+      ],
+      "examSignificance": "외국인 개인의 인권 보호 / 주주의 직접적 권리와 회사 권리의 구별의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "시민적 및 정치적 권리에 관한 국제규약 제9조 제1항",
+        "동 규약 제13조",
+        "영사관계에 관한 비엔나협약 제36조 제1항 (b)"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/103"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "2010 본안판결과 2012 배상판결 구별",
+      "relatedIds": []
+    },
+    {
+      "id": "case-007",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 2,
+      "chapterTitle": "국제법과 국내법의 관계",
+      "chapterOrder": 7,
+      "title": "빠께뜨 아바나 사건",
+      "originalTitle": "The Paquete Habana",
+      "year": 1900,
+      "yearLabel": "1900",
+      "court": "미국 연방대법원",
+      "keywords": [
+        "관습국제법의 국내법 수용",
+        "전시 민간 어선의 보호"
+      ],
+      "summary": "관습국제법의 국내법 수용 · 전시 민간 어선의 보호",
+      "issues": [
+        "관습국제법의 국내법 수용",
+        "전시 민간 어선의 보호"
+      ],
+      "facts": "미국·스페인 전쟁 중 미 해군이 쿠바 연안의 연안어선을 나포했다.",
+      "holdings": [
+        "미국 대법원은 관습국제법이 국내 법령 등에 의해 달리 정해지지 않는 한 미국법의 일부라고 설시했다.",
+        "평화적 연안어선은 전시에 포획에서 면제되는 관습을 인정하고 나포를 위법하다고 보았다."
+      ],
+      "examSignificance": "관습국제법의 국내법 수용 / 전시 민간 어선의 보호의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://supreme.justia.com/cases/federal/us/175/677/"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "미국 국내판결",
+      "relatedIds": []
+    },
+    {
+      "id": "case-008",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 2,
+      "chapterTitle": "국제법과 국내법의 관계",
+      "chapterOrder": 8,
+      "title": "세이 후지이 사건",
+      "originalTitle": "Sei Fujii v. State of California",
+      "year": 1952,
+      "yearLabel": "1952",
+      "court": "미국 캘리포니아주 대법원",
+      "keywords": [
+        "비자기집행적 조약규정",
+        "국제인권규범의 국내 직접적용"
+      ],
+      "summary": "비자기집행적 조약규정 · 국제인권규범의 국내 직접적용",
+      "issues": [
+        "비자기집행적 조약규정",
+        "국제인권규범의 국내 직접적용"
+      ],
+      "facts": "일본 국적자가 외국인의 토지소유를 제한한 캘리포니아주 법률의 효력을 다투었다.",
+      "holdings": [
+        "유엔헌장의 인권 관련 일반 규정만으로 사인이 국내법원에서 직접 원용할 수 있는 자기집행적 권리를 창설한다고 보지 않았다.",
+        "주법의 차별적 토지소유 제한은 미국 헌법상 평등보호원칙에 반한다고 판단했다."
+      ],
+      "examSignificance": "비자기집행적 조약규정 / 국제인권규범의 국내 직접적용의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "유엔헌장 제55조·제56조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://law.justia.com/cases/california/supreme-court/2d/38/718.html"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "미국 국내판결",
+      "relatedIds": []
+    },
+    {
+      "id": "case-009",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 2,
+      "chapterTitle": "국제법과 국내법의 관계",
+      "chapterOrder": 9,
+      "title": "트렌드텍스 무역회사 사건",
+      "originalTitle": "Trendtex Trading Corporation v. Central Bank of Nigeria",
+      "year": 1977,
+      "yearLabel": "1977",
+      "court": "영국 항소법원",
+      "keywords": [
+        "관습국제법의 영국법 편입",
+        "상업적 행위의 국가면제"
+      ],
+      "summary": "관습국제법의 영국법 편입 · 상업적 행위의 국가면제",
+      "issues": [
+        "관습국제법의 영국법 편입",
+        "상업적 행위의 국가면제"
+      ],
+      "facts": "나이지리아 중앙은행이 신용장 대금 지급을 둘러싸고 영국에서 제소당하며 국가면제를 주장했다.",
+      "holdings": [
+        "영국 항소법원은 관습국제법이 영국 보통법에 편입된다고 보았다.",
+        "상업적 거래에 제한적 국가면제 원칙을 적용하고 중앙은행의 포괄적 면제 주장을 배척했다."
+      ],
+      "examSignificance": "관습국제법의 영국법 편입 / 상업적 행위의 국가면제의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.bailii.org/"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "판결문 개별 공식 URL 추가 확인 필요",
+      "relatedIds": []
+    },
+    {
+      "id": "case-010",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 2,
+      "chapterTitle": "국제법과 국내법의 관계",
+      "chapterOrder": 10,
+      "title": "조약을 근거로 한 형사처벌의 가중",
+      "originalTitle": "",
+      "year": 1998,
+      "yearLabel": "1998",
+      "court": "대한민국 국내법원(사건 특정 필요)",
+      "keywords": [
+        "조약의 국내적 효력",
+        "죄형법정주의와 형벌가중"
+      ],
+      "summary": "조약의 국내적 효력 · 죄형법정주의와 형벌가중",
+      "issues": [
+        "조약의 국내적 효력",
+        "죄형법정주의와 형벌가중"
+      ],
+      "facts": "조약에 근거해 형사처벌을 가중한 국내 형사사건으로 제시된 항목이다. 해당 판결의 사건번호와 사실관계는 정확히 확인되지 않습니다.",
+      "holdings": [
+        "해당 정보는 정확히 확인되지 않습니다. 원판결 확인 전에는 조약이 직접 가중처벌 근거가 된다고 단정할 수 없다.",
+        "형벌법규 명확성 및 죄형법정주의와 조약의 국내 효력의 관계를 검토하는 논점이다(학습용 쟁점, 판시 아님)."
+      ],
+      "examSignificance": "【판시 미확인·일반론】 조약의 국내적 효력 / 죄형법정주의와 형벌가중의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "대한민국 헌법 제6조 제1항",
+        "대한민국 헌법 제12조 제1항"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://glaw.scourt.go.kr/"
+        },
+        {
+          "label": "참고 출처 2 (판결문 여부 확인)",
+          "url": "https://search.ccourt.go.kr/"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "사건 특정·주문 검증 필요",
+      "verificationNote": "사건번호·법원·판시 검증 필요 / 표시된 링크는 개별 사건 판결문이 아닌 공식 검색사이트입니다.",
+      "relatedIds": []
+    },
+    {
+      "id": "case-011",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 2,
+      "chapterTitle": "국제법과 국내법의 관계",
+      "chapterOrder": 11,
+      "title": "관습국제법의 국내적 적용",
+      "originalTitle": "",
+      "year": 2013,
+      "yearLabel": "2013",
+      "court": "대한민국 국내법원(사건 특정 필요)",
+      "keywords": [
+        "관습국제법의 국내 효력",
+        "관습국제법과 국내법 충돌"
+      ],
+      "summary": "관습국제법의 국내 효력 · 관습국제법과 국내법 충돌",
+      "issues": [
+        "관습국제법의 국내 효력",
+        "관습국제법과 국내법 충돌"
+      ],
+      "facts": "관습국제법의 국내적 적용에 관한 2013년 국내판결을 가리키는 것으로 보이나 해당 사건번호는 정확히 확인되지 않습니다.",
+      "holdings": [
+        "해당 정보는 정확히 확인되지 않습니다. 국내 적용 여부에 관한 구체적 판시는 원판결 확인이 필요하다.",
+        "국제관습법의 편입과 국내 법률과의 관계를 구분해야 한다(학습용 쟁점, 판시 아님)."
+      ],
+      "examSignificance": "【판시 미확인·일반론】 관습국제법의 국내 효력 / 관습국제법과 국내법 충돌의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "대한민국 헌법 제6조 제1항"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://glaw.scourt.go.kr/"
+        },
+        {
+          "label": "참고 출처 2 (판결문 여부 확인)",
+          "url": "https://search.ccourt.go.kr/"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "사건 특정·주문 검증 필요",
+      "verificationNote": "사건번호·법원·판시 검증 필요 / 표시된 링크는 개별 사건 판결문이 아닌 공식 검색사이트입니다.",
+      "relatedIds": []
+    },
+    {
+      "id": "case-012",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 3,
+      "chapterTitle": "국가의 독립과 승인",
+      "chapterOrder": 12,
+      "title": "코소보 독립선언의 합법성",
+      "originalTitle": "Accordance with International Law of the Unilateral Declaration of Independence in Respect of Kosovo",
+      "year": 2010,
+      "yearLabel": "2010",
+      "court": "국제사법재판소(ICJ, 권고적 의견)",
+      "keywords": [
+        "독립선언의 금지 여부",
+        "영토보전 원칙의 적용 범위"
+      ],
+      "summary": "독립선언의 금지 여부 · 영토보전 원칙의 적용 범위",
+      "issues": [
+        "독립선언의 금지 여부",
+        "영토보전 원칙의 적용 범위"
+      ],
+      "facts": "코소보 임시자치기구 관련 인사들의 2008년 독립선언에 대해 유엔 총회가 국제법상 적법성 여부를 질문했다.",
+      "holdings": [
+        "ICJ는 일반국제법에는 독립선언 자체를 일률적으로 금지하는 규칙이 없다고 판단했다.",
+        "독립선언이 유엔 안보리 결의 1244호나 관련 헌정체계를 위반하지 않았다고 판단했으나 국가성·승인 의무·일반적인 분리독립권을 인정한 것은 아니다."
+      ],
+      "examSignificance": "독립선언의 금지 여부 / 영토보전 원칙의 적용 범위의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "유엔헌장 제2조 제4항",
+        "유엔 안보리 결의 1244(1999)"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/141"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-013",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 3,
+      "chapterTitle": "국가의 독립과 승인",
+      "chapterOrder": 13,
+      "title": "퀘벡주 분리 독립",
+      "originalTitle": "Reference re Secession of Quebec",
+      "year": 1998,
+      "yearLabel": "1998",
+      "court": "캐나다 연방대법원",
+      "keywords": [
+        "국내 헌법상 분리와 국제법상 자결",
+        "교섭의무"
+      ],
+      "summary": "국내 헌법상 분리와 국제법상 자결 · 교섭의무",
+      "issues": [
+        "국내 헌법상 분리와 국제법상 자결",
+        "교섭의무"
+      ],
+      "facts": "퀘벡주의 일방적 캐나다 분리독립 가능성이 헌법과 국제법상 문제 되었다.",
+      "holdings": [
+        "캐나다 헌법은 퀘벡주의 일방적 분리를 허용하지 않으며 명확한 국민적 의사표시는 협상 의무를 낳을 수 있다.",
+        "국제법상 외적 자결권은 식민지 지배 등 특별한 맥락에서 문제 되며 퀘벡에는 일방 분리권이 인정되지 않는다고 보았다."
+      ],
+      "examSignificance": "국내 헌법상 분리와 국제법상 자결 / 교섭의무의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://scc-csc.lexum.com/scc-csc/scc-csc/en/item/1643/index.do"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "캐나다 국내판결",
+      "relatedIds": []
+    },
+    {
+      "id": "case-014",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 3,
+      "chapterTitle": "국가의 독립과 승인",
+      "chapterOrder": 14,
+      "title": "티노코 사건",
+      "originalTitle": "Tinoco Arbitration (Great Britain v. Costa Rica)",
+      "year": 1923,
+      "yearLabel": "1923",
+      "court": "국제중재(중재인 William H. Taft)",
+      "keywords": [
+        "정부의 실효성·승인",
+        "정권교체와 국가의 계속성"
+      ],
+      "summary": "정부의 실효성·승인 · 정권교체와 국가의 계속성",
+      "issues": [
+        "정부의 실효성·승인",
+        "정권교체와 국가의 계속성"
+      ],
+      "facts": "코스타리카의 티노코 정권이 무너진 후 새 정부는 티노코 정권의 채무와 행위에 대한 효력을 다투었다.",
+      "holdings": [
+        "중재인은 외국의 승인 유무만으로 정부의 존재와 행위 효력을 결정할 수 없다고 보았다.",
+        "실효적 정부가 체결한 일부 의무의 귀속 가능성을 인정하면서 개별 거래의 공적 목적과 정당성을 별도로 심사했다."
+      ],
+      "examSignificance": "정부의 실효성·승인 / 정권교체와 국가의 계속성의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://legal.un.org/riaa/cases/vol_I/369-399.pdf"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-015",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 3,
+      "chapterTitle": "국가의 독립과 승인",
+      "chapterOrder": 15,
+      "title": "소말리아 대 우드하우스 드레이크 카레이 사건",
+      "originalTitle": "Somalia v. Woodhouse Drake & Carey (Suisse) SA",
+      "year": 1993,
+      "yearLabel": "1993",
+      "court": "영국 법원(판결 상세 확인 필요)",
+      "keywords": [
+        "정부 승인과 대표권",
+        "국가의 계속성"
+      ],
+      "summary": "정부 승인과 대표권 · 국가의 계속성",
+      "issues": [
+        "정부 승인과 대표권",
+        "국가의 계속성"
+      ],
+      "facts": "소말리아 정부의 지위와 관련된 자산·계약 분쟁에서 누가 국가를 대표할 수 있는지가 문제 된 것으로 알려져 있다.",
+      "holdings": [
+        "해당 정보는 정확히 확인되지 않습니다. 1993년 사건의 정확한 법원·주문·판시를 원문 대조하기 전 확정하지 않는다.",
+        "학습 논점은 정권의 승인과 국가대표권 및 국유재산 처분권의 구분이다(추론)."
+      ],
+      "examSignificance": "【판시 미확인·일반론】 정부 승인과 대표권 / 국가의 계속성의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "사건 특정·주문 검증 필요",
+      "verificationNote": "원문 판시 확인 필요",
+      "relatedIds": []
+    },
+    {
+      "id": "case-016",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 3,
+      "chapterTitle": "국가의 독립과 승인",
+      "chapterOrder": 16,
+      "title": "셀라시에 망명정부의 지위",
+      "originalTitle": "",
+      "year": 1939,
+      "yearLabel": "1939",
+      "court": "영국 법원 등(사건 특정 필요)",
+      "keywords": [
+        "망명정부의 법적 지위",
+        "정부승인과 실효성"
+      ],
+      "summary": "망명정부의 법적 지위 · 정부승인과 실효성",
+      "issues": [
+        "망명정부의 법적 지위",
+        "정부승인과 실효성"
+      ],
+      "facts": "이탈리아 침공 이후 에티오피아 황제 하일레 셀라시에의 망명정부 지위와 관련된 1939년 판례를 가리키는 것으로 보인다.",
+      "holdings": [
+        "해당 정보는 정확히 확인되지 않습니다. 구체적 판결명과 판시를 확인해야 한다.",
+        "망명정부의 승인·국가의 계속성·실효적 지배의 관계가 학습 쟁점이다(추론)."
+      ],
+      "examSignificance": "【판시 미확인·일반론】 망명정부의 법적 지위 / 정부승인과 실효성의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "사건 특정·주문 검증 필요",
+      "verificationNote": "원문 판례명 확인 필요",
+      "relatedIds": []
+    },
+    {
+      "id": "case-017",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 3,
+      "chapterTitle": "국가의 독립과 승인",
+      "chapterOrder": 17,
+      "title": "남북한의 유엔 가입과 상호 국가승인 여부",
+      "originalTitle": "",
+      "year": 1997,
+      "yearLabel": "1997",
+      "court": "대한민국 국내법원(사건 특정 필요)",
+      "keywords": [
+        "국가승인과 국제기구 가입",
+        "남북한 특수관계"
+      ],
+      "summary": "국가승인과 국제기구 가입 · 남북한 특수관계",
+      "issues": [
+        "국가승인과 국제기구 가입",
+        "남북한 특수관계"
+      ],
+      "facts": "1991년 남북한 유엔 동시가입 이후 상호 국가승인 여부가 1997년 국내 분쟁에서 문제 된 항목이다.",
+      "holdings": [
+        "해당 정보는 정확히 확인되지 않습니다. 유엔 동시가입만으로 남북 간 상호 국가승인이 발생했다고 일반화할 수 없다.",
+        "유엔 회원국 자격과 대한민국 헌법상 북한의 특수지위를 구분한다(학습용 쟁점)."
+      ],
+      "examSignificance": "【판시 미확인·일반론】 국가승인과 국제기구 가입 / 남북한 특수관계의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "유엔헌장 제4조",
+        "대한민국 헌법 제3조·제4조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://glaw.scourt.go.kr/"
+        },
+        {
+          "label": "참고 출처 2 (판결문 여부 확인)",
+          "url": "https://search.ccourt.go.kr/"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "사건 특정·주문 검증 필요",
+      "verificationNote": "국내판결 사건번호 확인 필요 / 표시된 링크는 개별 사건 판결문이 아닌 공식 검색사이트입니다.",
+      "relatedIds": []
+    },
+    {
+      "id": "case-018",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 4,
+      "chapterTitle": "국가의 관할권의 행사",
+      "chapterOrder": 18,
+      "title": "로터스호 사건",
+      "originalTitle": "S.S. Lotus (France v. Turkey)",
+      "year": 1927,
+      "yearLabel": "1927",
+      "court": "상설국제사법재판소(PCIJ)",
+      "keywords": [
+        "형사관할권의 국제법상 한계",
+        "속지주의와 공해상 충돌"
+      ],
+      "summary": "형사관할권의 국제법상 한계 · 속지주의와 공해상 충돌",
+      "issues": [
+        "형사관할권의 국제법상 한계",
+        "속지주의와 공해상 충돌"
+      ],
+      "facts": "공해상에서 프랑스 선박과 터키 선박의 충돌로 터키인이 사망한 뒤 터키가 프랑스 당직장교를 형사기소했다.",
+      "holdings": [
+        "PCIJ 다수의견은 당시 국제법상 터키의 관할권 행사를 금지하는 규칙이 입증되지 않았다고 보았다.",
+        "국가관할권의 제한에 관한 명제는 후일 UNCLOS의 충돌사건 관할규칙으로 수정된 영역임을 구분해야 한다."
+      ],
+      "examSignificance": "형사관할권의 국제법상 한계 / 속지주의와 공해상 충돌의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "유엔해양법협약 제97조(현행 비교규정)"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/pcij-series-a"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-019",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 4,
+      "chapterTitle": "국가의 관할권의 행사",
+      "chapterOrder": 19,
+      "title": "아이히만 사건",
+      "originalTitle": "Attorney-General of Israel v. Adolf Eichmann",
+      "year": 1961,
+      "yearLabel": "1961",
+      "court": "이스라엘 법원(지방법원·대법원)",
+      "keywords": [
+        "보편적 관할권",
+        "납치와 재판권"
+      ],
+      "summary": "보편적 관할권 · 납치와 재판권",
+      "issues": [
+        "보편적 관할권",
+        "납치와 재판권"
+      ],
+      "facts": "나치 관료 아이히만이 아르헨티나에서 납치되어 이스라엘에서 전쟁범죄·반인도범죄 등으로 기소되었다.",
+      "holdings": [
+        "이스라엘 법원은 국제범죄에 대한 보편적 관할의 논거 등을 들어 재판권을 인정했다.",
+        "피고인 납치 과정의 국제법상 문제와 형사재판권 행사의 문제를 구별하여 검토했다."
+      ],
+      "examSignificance": "보편적 관할권 / 납치와 재판권의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "공식 판결문 링크 확인 필요",
+      "relatedIds": []
+    },
+    {
+      "id": "case-020",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 4,
+      "chapterTitle": "국가의 관할권의 행사",
+      "chapterOrder": 20,
+      "title": "Yunis 사건",
+      "originalTitle": "United States v. Yunis",
+      "year": 1988,
+      "yearLabel": "1988",
+      "court": "미국 연방 법원",
+      "keywords": [
+        "수동적 속인주의",
+        "보편주의와 항공테러"
+      ],
+      "summary": "수동적 속인주의 · 보편주의와 항공테러",
+      "issues": [
+        "수동적 속인주의",
+        "보편주의와 항공테러"
+      ],
+      "facts": "미국인 탑승객이 있었던 외국 항공기 납치 사건의 피고인이 미국에서 기소되었다.",
+      "holdings": [
+        "미 법원은 인질·항공기 납치 범죄에 대한 보편주의와 수동적 속인주의 등 관할 근거를 검토했다.",
+        "미국 국내 형사법상 역외적용과 국제법상 관할 연결점의 관계를 다룬다."
+      ],
+      "examSignificance": "수동적 속인주의 / 보편주의와 항공테러의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "공식 판결문 링크 확인 필요",
+      "relatedIds": []
+    },
+    {
+      "id": "case-021",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 4,
+      "chapterTitle": "국가의 관할권의 행사",
+      "chapterOrder": 21,
+      "title": "납치한 범죄인에 대한 재판권 행사",
+      "originalTitle": "",
+      "year": 1991,
+      "yearLabel": "1991",
+      "court": "대한민국 국내법원(사건 특정 필요)",
+      "keywords": [
+        "불법납치와 재판권",
+        "송환절차 하자"
+      ],
+      "summary": "불법납치와 재판권 · 송환절차 하자",
+      "issues": [
+        "불법납치와 재판권",
+        "송환절차 하자"
+      ],
+      "facts": "해외에서 납치·송환된 범죄피고인에 대한 국내 형사재판권이 문제 된 1991년 국내판례를 가리킨다.",
+      "holdings": [
+        "해당 정보는 정확히 확인되지 않습니다. 구체적 적법절차 위반의 효과에 관한 국내 판시는 원문 확인이 필요하다.",
+        "국제법상 불법적 체포·송환과 수소국 형사재판권의 관계는 별개 논점이다(일반론)."
+      ],
+      "examSignificance": "【판시 미확인·일반론】 불법납치와 재판권 / 송환절차 하자의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://glaw.scourt.go.kr/"
+        },
+        {
+          "label": "참고 출처 2 (판결문 여부 확인)",
+          "url": "https://search.ccourt.go.kr/"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "사건 특정·주문 검증 필요",
+      "verificationNote": "사건번호 확인 필요 / 표시된 링크는 개별 사건 판결문이 아닌 공식 검색사이트입니다.",
+      "relatedIds": []
+    },
+    {
+      "id": "case-022",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 4,
+      "chapterTitle": "국가의 관할권의 행사",
+      "chapterOrder": 22,
+      "title": "전직 대통령에 대한 고문방지협약의 적용",
+      "originalTitle": "Questions relating to the Obligation to Prosecute or Extradite (Belgium v. Senegal)",
+      "year": 2012,
+      "yearLabel": "2012",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "기소하거나 인도할 의무",
+        "조약 당사국의 공통이익"
+      ],
+      "summary": "기소하거나 인도할 의무 · 조약 당사국의 공통이익",
+      "issues": [
+        "기소하거나 인도할 의무",
+        "조약 당사국의 공통이익"
+      ],
+      "facts": "차드 전 대통령 이센 아브레가 세네갈에 체류하자 벨기에는 세네갈에 고문 혐의 기소 또는 인도를 요구했다.",
+      "holdings": [
+        "ICJ는 세네갈이 고문방지협약상 예비조사와 관할당국에 회부할 의무 이행을 지체해 협약을 위반했다고 판단했다.",
+        "고문방지협약 당사국인 벨기에는 공통이익 의무의 준수를 문제 삼을 자격을 가진다고 보았다."
+      ],
+      "examSignificance": "기소하거나 인도할 의무 / 조약 당사국의 공통이익의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "고문방지협약 제6조 제2항",
+        "동 협약 제7조 제1항"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/144"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-023",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 4,
+      "chapterTitle": "국가의 관할권의 행사",
+      "chapterOrder": 23,
+      "title": "정치범 불인도",
+      "originalTitle": "",
+      "year": 2013,
+      "yearLabel": "2013",
+      "court": "대한민국 국내법원(사건 특정 필요)",
+      "keywords": [
+        "정치범 불인도",
+        "범죄인인도 심사"
+      ],
+      "summary": "정치범 불인도 · 범죄인인도 심사",
+      "issues": [
+        "정치범 불인도",
+        "범죄인인도 심사"
+      ],
+      "facts": "2013년 정치범 불인도 원칙이 문제 된 국내 범죄인인도 관련 판결로 제시되어 있다.",
+      "holdings": [
+        "해당 정보는 정확히 확인되지 않습니다. 해당 인도요청 범죄가 정치범에 해당하는지 원문 확인 전 단정할 수 없다.",
+        "정치범 불인도 예외와 중대한 국제범죄에 대한 예외를 구분해야 한다(학습용 쟁점)."
+      ],
+      "examSignificance": "【판시 미확인·일반론】 정치범 불인도 / 범죄인인도 심사의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://glaw.scourt.go.kr/"
+        },
+        {
+          "label": "참고 출처 2 (판결문 여부 확인)",
+          "url": "https://search.ccourt.go.kr/"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "사건 특정·주문 검증 필요",
+      "verificationNote": "사건번호·관련 인도조약 확인 필요 / 표시된 링크는 개별 사건 판결문이 아닌 공식 검색사이트입니다.",
+      "relatedIds": []
+    },
+    {
+      "id": "case-024",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 5,
+      "chapterTitle": "주권면제",
+      "chapterOrder": 24,
+      "title": "스쿠너 익스체인지 사건",
+      "originalTitle": "The Schooner Exchange v. McFaddon",
+      "year": 1812,
+      "yearLabel": "1812",
+      "court": "미국 연방대법원",
+      "keywords": [
+        "군함 면제",
+        "국가면제의 기초"
+      ],
+      "summary": "군함 면제 · 국가면제의 기초",
+      "issues": [
+        "군함 면제",
+        "국가면제의 기초"
+      ],
+      "facts": "미국인의 선박이 프랑스 공함으로 편입되어 미국 항구에 입항하자 소유권 소송이 제기되었다.",
+      "holdings": [
+        "대법원은 우호국 군함의 입항에는 영토국의 묵시적 면제가 인정된다고 판단했다.",
+        "주권의 평등과 국가의 관할면제에 관한 고전적 판례이다."
+      ],
+      "examSignificance": "군함 면제 / 국가면제의 기초의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://supreme.justia.com/cases/federal/us/11/116/"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-025",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 5,
+      "chapterTitle": "주권면제",
+      "chapterOrder": 25,
+      "title": "I Congreso호 사건",
+      "originalTitle": "I Congreso del Partido",
+      "year": 1981,
+      "yearLabel": "1981",
+      "court": "영국 상원",
+      "keywords": [
+        "주권행위·상업행위 구별",
+        "제한적 면제"
+      ],
+      "summary": "주권행위·상업행위 구별 · 제한적 면제",
+      "issues": [
+        "주권행위·상업행위 구별",
+        "제한적 면제"
+      ],
+      "facts": "쿠바 국영 선박 운항과 물품계약 이행을 둘러싸고 영국 재판소에서 국가면제가 다투어졌다.",
+      "holdings": [
+        "영국 상원은 관련 행위가 사법적 상업행위인지 주권행위인지 그 성질과 맥락을 평가해야 한다고 보았다.",
+        "상업적 행위에는 제한적 국가면제 원칙에 따라 면제가 부인될 수 있다."
+      ],
+      "examSignificance": "주권행위·상업행위 구별 / 제한적 면제의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.bailii.org/uk/cases/UKHL/1981/"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-026",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 5,
+      "chapterTitle": "주권면제",
+      "chapterOrder": 26,
+      "title": "제한적 주권면제의 적용",
+      "originalTitle": "",
+      "year": 1998,
+      "yearLabel": "1998",
+      "court": "대한민국 국내법원(사건 특정 필요)",
+      "keywords": [
+        "제한적 주권면제",
+        "국가의 상업적 행위"
+      ],
+      "summary": "제한적 주권면제 · 국가의 상업적 행위",
+      "issues": [
+        "제한적 주권면제",
+        "국가의 상업적 행위"
+      ],
+      "facts": "1998년 국내재판소에서 제한적 국가면제 원칙의 적용 여부가 문제 된 사건으로 수록되어 있다.",
+      "holdings": [
+        "해당 정보는 정확히 확인되지 않습니다. 구체적 판시와 당사국을 추정하지 않는다.",
+        "주권행위와 사법적 행위의 구별은 국가면제 적용에 관한 핵심 논점이다(일반론)."
+      ],
+      "examSignificance": "【판시 미확인·일반론】 제한적 주권면제 / 국가의 상업적 행위의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://glaw.scourt.go.kr/"
+        },
+        {
+          "label": "참고 출처 2 (판결문 여부 확인)",
+          "url": "https://search.ccourt.go.kr/"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "사건 특정·주문 검증 필요",
+      "verificationNote": "국내판례 사건번호 확인 필요 / 표시된 링크는 개별 사건 판결문이 아닌 공식 검색사이트입니다.",
+      "relatedIds": []
+    },
+    {
+      "id": "case-027",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 5,
+      "chapterTitle": "주권면제",
+      "chapterOrder": 27,
+      "title": "피노체트 사건",
+      "originalTitle": "R v. Bow Street Metropolitan Stipendiary Magistrate, ex parte Pinochet Ugarte (No. 3)",
+      "year": 1999,
+      "yearLabel": "1999",
+      "court": "영국 상원",
+      "keywords": [
+        "전직 국가원수의 면제",
+        "고문죄와 공적 행위"
+      ],
+      "summary": "전직 국가원수의 면제 · 고문죄와 공적 행위",
+      "issues": [
+        "전직 국가원수의 면제",
+        "고문죄와 공적 행위"
+      ],
+      "facts": "칠레 전 대통령 피노체트에 대한 스페인의 인도요청과 고문 혐의에 대한 전직 국가원수의 면제가 문제 되었다.",
+      "holdings": [
+        "영국 상원은 고문방지협약 관련 국내법상 범죄화 이후 일정한 고문행위에 대해 전직 국가원수의 공적 행위 면제를 주장할 수 없다고 판단했다.",
+        "재직 중 인적 면제와 퇴직 후 직무상 면제, 그리고 범죄의 시점을 구별해야 한다."
+      ],
+      "examSignificance": "전직 국가원수의 면제 / 고문죄와 공적 행위의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "고문방지협약 제1조·제5조·제7조"
+      ],
+      "sources": [],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "공식 영국 판결 원문 링크 확인 필요",
+      "relatedIds": []
+    },
+    {
+      "id": "case-028",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 5,
+      "chapterTitle": "주권면제",
+      "chapterOrder": 28,
+      "title": "페리니 사건",
+      "originalTitle": "Jurisdictional Immunities of the State (Germany v. Italy: Greece intervening)",
+      "year": 2012,
+      "yearLabel": "2012",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "중대한 인권침해와 국가면제",
+        "강행규범과 절차적 면제"
+      ],
+      "summary": "중대한 인권침해와 국가면제 · 강행규범과 절차적 면제",
+      "issues": [
+        "중대한 인권침해와 국가면제",
+        "강행규범과 절차적 면제"
+      ],
+      "facts": "이탈리아 법원이 제2차대전 독일의 중대한 국제인도법 위반에 대한 민사청구를 허용하자 독일이 국가면제 침해를 제소했다.",
+      "holdings": [
+        "ICJ는 행위의 중대성 또는 강행규범 위반 주장만으로 국가면제의 절차적 규칙이 배제되지 않는다고 보았다.",
+        "이탈리아가 독일의 재판면제를 존중하지 않아 국제의무를 위반했다고 판단했다."
+      ],
+      "examSignificance": "중대한 인권침해와 국가면제 / 강행규범과 절차적 면제의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/143"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "책의 페리니 사건은 이 ICJ 사건의 이탈리아 국내소송 맥락에 해당",
+      "relatedIds": []
+    },
+    {
+      "id": "case-029",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 6,
+      "chapterTitle": "국가책임",
+      "chapterOrder": 29,
+      "title": "호르죠 공장 사건",
+      "originalTitle": "Factory at Chorzów (Germany v. Poland) (Merits)",
+      "year": 1928,
+      "yearLabel": "1928",
+      "court": "상설국제사법재판소(PCIJ)",
+      "keywords": [
+        "완전배상 원칙",
+        "원상회복과 금전배상"
+      ],
+      "summary": "완전배상 원칙 · 원상회복과 금전배상",
+      "issues": [
+        "완전배상 원칙",
+        "원상회복과 금전배상"
+      ],
+      "facts": "폴란드가 상부 실레지아 소재 독일 관련 공장 재산을 수용한 뒤 배상의 범위가 문제 되었다.",
+      "holdings": [
+        "국제위법행위에 대한 배상은 가능한 한 위법행위가 없었더라면 존재할 상태를 회복해야 한다.",
+        "원상회복이 원칙이고 불가능하면 금전배상 등이 문제 된다."
+      ],
+      "examSignificance": "완전배상 원칙 / 원상회복과 금전배상의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/pcij-series-a"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-030",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 6,
+      "chapterTitle": "국가책임",
+      "chapterOrder": 30,
+      "title": "바르셀로나 전력회사 사건",
+      "originalTitle": "Barcelona Traction, Light and Power Company, Limited (Belgium v. Spain)",
+      "year": 1970,
+      "yearLabel": "1970",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "회사와 주주의 외교적 보호",
+        "대세적 의무"
+      ],
+      "summary": "회사와 주주의 외교적 보호 · 대세적 의무",
+      "issues": [
+        "회사와 주주의 외교적 보호",
+        "대세적 의무"
+      ],
+      "facts": "캐나다 법인 바르셀로나 트랙션의 벨기에인 주주들이 스페인의 조치로 손해를 입었다고 주장했다.",
+      "holdings": [
+        "ICJ는 원칙적으로 회사에 대한 외교적 보호는 설립국인 캐나다가 행사할 수 있고, 벨기에가 주주의 간접손해를 청구할 수 없다고 판단했다.",
+        "국제공동체 전체에 대한 의무(erga omnes)와 외교적 보호의 구별을 설시했다."
+      ],
+      "examSignificance": "회사와 주주의 외교적 보호 / 대세적 의무의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/50"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-031",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 6,
+      "chapterTitle": "국가책임",
+      "chapterOrder": 31,
+      "title": "레인보우 워리어호 사건",
+      "originalTitle": "Rainbow Warrior (New Zealand v. France)",
+      "year": 1990,
+      "yearLabel": "1990",
+      "court": "국제중재(유엔 사무총장 중재 관련 후속 중재)",
+      "keywords": [
+        "위법성조각사유",
+        "원상회복·만족 등 배상"
+      ],
+      "summary": "위법성조각사유 · 원상회복·만족 등 배상",
+      "issues": [
+        "위법성조각사유",
+        "원상회복·만족 등 배상"
+      ],
+      "facts": "프랑스 요원들이 뉴질랜드에서 그린피스 선박을 폭파하고, 이후 프랑스가 관련 요원의 격리 의무를 이행하지 않아 분쟁이 발생했다.",
+      "holdings": [
+        "중재판정부는 불가항력과 위난 등을 엄격히 구별해 일부 귀환 사유를 평가했다.",
+        "약정 위반에 대한 만족 및 선언적 구제와 국가책임의 범위를 논했다."
+      ],
+      "examSignificance": "위법성조각사유 / 원상회복·만족 등 배상의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://legal.un.org/riaa/"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-032",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 6,
+      "chapterTitle": "국가책임",
+      "chapterOrder": 32,
+      "title": "이란ㆍ미국간 책임의 귀속에 관한 분쟁",
+      "originalTitle": "Kenneth P. Yeager v. Islamic Republic of Iran",
+      "year": 1987,
+      "yearLabel": "1987",
+      "court": "이란·미국 청구권재판소(Iran–United States Claims Tribunal)",
+      "keywords": [
+        "혁명운동 및 비공식 국가기관의 행위귀속",
+        "국내법상 기관 지위와 국제법상 귀속의 구분"
+      ],
+      "summary": "혁명운동 및 비공식 국가기관의 행위귀속 · 국내법상 기관 지위와 국제법상 귀속의 구분",
+      "issues": [
+        "혁명운동 및 비공식 국가기관의 행위귀속",
+        "국내법상 기관 지위와 국제법상 귀속의 구분"
+      ],
+      "facts": "이란 혁명 이후 미국인 예거가 혁명수비대의 조치로 이란을 떠나고 재산을 잃었다며 국가책임을 청구했다. 혁명집단·사실상 정부기관의 행위가 이란 국가에 귀속되는지 문제 되었다.",
+      "holdings": [
+        "혁명운동이 새로운 정부가 된 경우 지도부의 일정한 행위는 국가에 귀속될 수 있다고 판단했다.",
+        "국내법상 정식기관으로 등록되지 않았다는 이유만으로 국가귀속이 부정되는 것은 아니며, 실질적으로 국가권한을 행사했는지 살펴야 한다."
+      ],
+      "examSignificance": "혁명운동 및 비공식 국가기관의 행위귀속 / 국내법상 기관 지위와 국제법상 귀속의 구분을 구체적 사실관계와 판시를 연결해 설명한다.",
+      "legalBases": [
+        "국제위법행위에 대한 국가책임초안 제4조·제9조·제10조(후대 성문화 비교)"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://iusct.com/cases/partial-award-no-324-2-november-1987/"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "공식 1차 판정자료로 사건 특정 및 핵심 취지 확인",
+      "verificationNote": "1987년 예거(Yeager) 판정으로 식별. 1980년 테헤란 인질사건과 별개이다.",
+      "relatedIds": []
+    },
+    {
+      "id": "case-033",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 6,
+      "chapterTitle": "국가책임",
+      "chapterOrder": 33,
+      "title": "갑치코보-나지마로스 사건",
+      "originalTitle": "Gabčíkovo-Nagymaros Project (Hungary/Slovakia)",
+      "year": 1997,
+      "yearLabel": "1997",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "긴급피난·사정변경",
+        "대응조치·조약의 계속성"
+      ],
+      "summary": "긴급피난·사정변경 · 대응조치·조약의 계속성",
+      "issues": [
+        "긴급피난·사정변경",
+        "대응조치·조약의 계속성"
+      ],
+      "facts": "헝가리와 체코슬로바키아 사이 다뉴브강 공동댐 건설 조약 이행을 둘러싸고 헝가리의 공사 중단과 슬로바키아 측 일방적 우회 수로가 다투어졌다.",
+      "holdings": [
+        "ICJ는 헝가리의 긴급피난 및 사정변경 주장을 받아들이지 않았고, 양측의 조약 위반 문제를 구분하여 판단했다.",
+        "조약은 여전히 효력이 있으며 당사국들이 환경보호를 고려하여 협상·이행해야 한다고 보았다."
+      ],
+      "examSignificance": "긴급피난·사정변경 / 대응조치·조약의 계속성의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "조약법에 관한 비엔나협약 제61조·제62조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/92"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-034",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 6,
+      "chapterTitle": "국가책임",
+      "chapterOrder": 34,
+      "title": "일제 징용 피해자의 대일 청구권",
+      "originalTitle": "",
+      "year": 2012,
+      "yearLabel": "2012 및 2018",
+      "court": "대한민국 대법원·헌법재판소 등(판결별 구분)",
+      "keywords": [
+        "청구권협정의 해석",
+        "개인청구권과 국가 간 합의"
+      ],
+      "summary": "청구권협정의 해석 · 개인청구권과 국가 간 합의",
+      "issues": [
+        "청구권협정의 해석",
+        "개인청구권과 국가 간 합의"
+      ],
+      "facts": "일제 강제동원 피해자들이 일본 기업을 상대로 손해배상을 청구하고 1965년 청구권협정의 효력이 문제 되었다.",
+      "holdings": [
+        "2012년 대법원 파기환송 판결과 2018년 대법원 전원합의체 판결은 강제동원 위자료청구권이 청구권협정의 적용대상에 포함되지 않는다는 판단을 제시했다.",
+        "국내 법원 판시와 국제법상 국가책임·조약해석에 관한 별도 논쟁을 구분해야 한다."
+      ],
+      "examSignificance": "청구권협정의 해석 / 개인청구권과 국가 간 합의의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "1965년 한일 청구권협정 제2조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://glaw.scourt.go.kr/"
+        },
+        {
+          "label": "참고 출처 2 (판결문 여부 확인)",
+          "url": "https://search.ccourt.go.kr/"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "사건 특정·주문 검증 필요",
+      "verificationNote": "판결별 사건번호·원문 추가 확인 필요 / 표시된 링크는 개별 사건 판결문이 아닌 공식 검색사이트입니다.",
+      "relatedIds": []
+    },
+    {
+      "id": "case-035",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 7,
+      "chapterTitle": "조약법",
+      "chapterOrder": 35,
+      "title": "카타르ㆍ바레인간 해양경계 및 영토분쟁",
+      "originalTitle": "Maritime Delimitation and Territorial Questions between Qatar and Bahrain (Qatar v. Bahrain) (Jurisdiction and Admissibility)",
+      "year": 1994,
+      "yearLabel": "1994",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "조약의 성립형식",
+        "회의록의 구속력"
+      ],
+      "summary": "조약의 성립형식 · 회의록의 구속력",
+      "issues": [
+        "조약의 성립형식",
+        "회의록의 구속력"
+      ],
+      "facts": "카타르와 바레인 사이 교환된 회의록·서한 등의 법적 구속력이 재판관할과 관련해 다투어졌다.",
+      "holdings": [
+        "ICJ는 일정한 회의록이 국제법상 권리·의무를 창설하는 합의에 해당할 수 있다고 판단했다.",
+        "문서의 명칭보다 문언·내용·당사자의 의사를 기준으로 조약적 성격을 검토했다."
+      ],
+      "examSignificance": "조약의 성립형식 / 회의록의 구속력의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "조약법에 관한 비엔나협약 제2조 제1항 (a)"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/87"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-036",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 7,
+      "chapterTitle": "조약법",
+      "chapterOrder": 36,
+      "title": "제노사이드 방지협약과 유보",
+      "originalTitle": "Reservations to the Convention on the Prevention and Punishment of the Crime of Genocide",
+      "year": 1951,
+      "yearLabel": "1951",
+      "court": "국제사법재판소(ICJ, 권고적 의견)",
+      "keywords": [
+        "조약 유보의 허용성",
+        "대상과 목적 기준"
+      ],
+      "summary": "조약 유보의 허용성 · 대상과 목적 기준",
+      "issues": [
+        "조약 유보의 허용성",
+        "대상과 목적 기준"
+      ],
+      "facts": "제노사이드 방지협약의 유보에 일부 당사국이 이의를 제기할 때 유보국의 조약당사국 지위가 문제 되었다.",
+      "holdings": [
+        "ICJ는 유보의 허용성을 협약의 대상과 목적에 대한 양립가능성 기준으로 판단해야 한다고 보았다.",
+        "유보에 대한 개별국의 수락·반대가 당사국 사이 조약관계에 미치는 효과를 설명했다."
+      ],
+      "examSignificance": "조약 유보의 허용성 / 대상과 목적 기준의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "조약법에 관한 비엔나협약 제19조 (c)(후대 성문화)"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/12"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-037",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 7,
+      "chapterTitle": "조약법",
+      "chapterOrder": 37,
+      "title": "Belilos 사건",
+      "originalTitle": "Belilos v. Switzerland",
+      "year": 1988,
+      "yearLabel": "1988",
+      "court": "유럽인권재판소(ECtHR)",
+      "keywords": [
+        "해석선언과 유보의 구별",
+        "유보의 유효성"
+      ],
+      "summary": "해석선언과 유보의 구별 · 유보의 유효성",
+      "issues": [
+        "해석선언과 유보의 구별",
+        "유보의 유효성"
+      ],
+      "facts": "스위스가 유럽인권협약 가입 당시 행한 '해석선언'의 법적 성격과 효력이 문제 되었다.",
+      "holdings": [
+        "재판소는 명칭이 해석선언이어도 실제로 조약상 의무를 배제·변경하면 유보로 볼 수 있다고 판단했다.",
+        "유보 요건을 충족하지 못한 해당 선언의 효력을 부인했다."
+      ],
+      "examSignificance": "해석선언과 유보의 구별 / 유보의 유효성의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "유럽인권협약 제64조(당시 조문; 현행 제57조)"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://hudoc.echr.coe.int/eng?i=001-57434"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-038",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 7,
+      "chapterTitle": "조약법",
+      "chapterOrder": 38,
+      "title": "산 후앙 강 항행에 관한 권리 분쟁",
+      "originalTitle": "Dispute regarding Navigational and Related Rights (Costa Rica v. Nicaragua)",
+      "year": 2009,
+      "yearLabel": "2009",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "진화적 조약해석",
+        "항행권의 범위"
+      ],
+      "summary": "진화적 조약해석 · 항행권의 범위",
+      "issues": [
+        "진화적 조약해석",
+        "항행권의 범위"
+      ],
+      "facts": "코스타리카가 산후안강에서 상업적 항행·여객운송 권리를 주장하고 니카라과가 제한을 가한 사건이다.",
+      "holdings": [
+        "ICJ는 1858년 조약상 상업 목적 항행의 의미에 당시와 다른 현대적 형태의 관광객 운송도 포함할 수 있다고 판단했다.",
+        "조약문언과 목적 및 이후의 변화에 대한 진화적 해석을 논했다."
+      ],
+      "examSignificance": "진화적 조약해석 / 항행권의 범위의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "조약법에 관한 비엔나협약 제31조(해석 일반원칙)"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/133"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-039",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 7,
+      "chapterTitle": "조약법",
+      "chapterOrder": 39,
+      "title": "프레비히어 사원 사건",
+      "originalTitle": "Temple of Preah Vihear (Cambodia v. Thailand)",
+      "year": 1962,
+      "yearLabel": "1962",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "묵인과 금반언",
+        "지도와 경계합의"
+      ],
+      "summary": "묵인과 금반언 · 지도와 경계합의",
+      "issues": [
+        "묵인과 금반언",
+        "지도와 경계합의"
+      ],
+      "facts": "캄보디아와 태국 국경의 프레아비히어 사원 주변에서 경계지도에 대한 태국의 장기간 반응이 문제 되었다.",
+      "holdings": [
+        "ICJ는 지도에 대한 태국 측 수락 및 장기간의 태도를 고려해 사원이 캄보디아 영토에 속한다고 판단했다.",
+        "금반언·묵인·승인의 법리와 사실관계가 연결된다."
+      ],
+      "examSignificance": "묵인과 금반언 / 지도와 경계합의의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/45"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-040",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 7,
+      "chapterTitle": "조약법",
+      "chapterOrder": 40,
+      "title": "카메룬-나이지리아 경계획정 사건",
+      "originalTitle": "Land and Maritime Boundary between Cameroon and Nigeria (Cameroon v. Nigeria: Equatorial Guinea intervening)",
+      "year": 2002,
+      "yearLabel": "2002",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "조약상 권원과 실효적 지배",
+        "국경획정"
+      ],
+      "summary": "조약상 권원과 실효적 지배 · 국경획정",
+      "issues": [
+        "조약상 권원과 실효적 지배",
+        "국경획정"
+      ],
+      "facts": "카메룬과 나이지리아 사이 바카시 반도 등 육상·해상 경계가 다투어졌다.",
+      "holdings": [
+        "ICJ는 관련 조약적 권원을 중시해 바카시 반도에 대한 카메룬의 주권을 인정했다.",
+        "실효적 지배는 유효한 조약상 권원에 당연히 우선하지 않는다고 보았다."
+      ],
+      "examSignificance": "조약상 권원과 실효적 지배 / 국경획정의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "1913년 영국·독일 관련 경계협정"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/94"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "개별 조약 조항 대조 필요",
+      "relatedIds": []
+    },
+    {
+      "id": "case-041",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 7,
+      "chapterTitle": "조약법",
+      "chapterOrder": 41,
+      "title": "나미비아 사건",
+      "originalTitle": "Legal Consequences for States of the Continued Presence of South Africa in Namibia (South West Africa) notwithstanding Security Council Resolution 276 (1970)",
+      "year": 1971,
+      "yearLabel": "1971",
+      "court": "국제사법재판소(ICJ, 권고적 의견)",
+      "keywords": [
+        "안보리 결의의 구속력",
+        "위법한 상황의 불승인"
+      ],
+      "summary": "안보리 결의의 구속력 · 위법한 상황의 불승인",
+      "issues": [
+        "안보리 결의의 구속력",
+        "위법한 상황의 불승인"
+      ],
+      "facts": "남아공의 나미비아 통치 계속과 안보리 결의의 법적 효과가 문제 되었다.",
+      "holdings": [
+        "ICJ는 남아공의 나미비아 주둔이 위법하며 회원국들은 위법한 지위를 승인하지 않을 의무가 있다고 보았다.",
+        "안보리 결의의 문언·맥락과 유엔헌장 체계에 따라 법적 구속력을 검토했다."
+      ],
+      "examSignificance": "안보리 결의의 구속력 / 위법한 상황의 불승인의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "유엔헌장 제25조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/53"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-042",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 7,
+      "chapterTitle": "조약법",
+      "chapterOrder": 42,
+      "title": "영국ㆍ아이슬란드간 어로관할권 사건",
+      "originalTitle": "Fisheries Jurisdiction (United Kingdom v. Iceland) (Jurisdiction)",
+      "year": 1973,
+      "yearLabel": "1973",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "분쟁해결조항의 구속력",
+        "관할권 합의"
+      ],
+      "summary": "분쟁해결조항의 구속력 · 관할권 합의",
+      "issues": [
+        "분쟁해결조항의 구속력",
+        "관할권 합의"
+      ],
+      "facts": "아이슬란드가 어업관할권을 일방 확대하자 영국은 종전 교환공문에 근거한 ICJ 관할을 주장했다.",
+      "holdings": [
+        "ICJ는 일정한 어업분쟁의 사법적 해결을 정한 양국의 합의가 재판관할의 근거가 된다고 판단했다.",
+        "어업관할권의 본안(1974)과 1973년 관할권 판결을 구별해야 한다."
+      ],
+      "examSignificance": "분쟁해결조항의 구속력 / 관할권 합의의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "국제사법재판소 규정 제36조 제1항"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/55"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-043",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 8,
+      "chapterTitle": "국가의 대외기관",
+      "chapterOrder": 43,
+      "title": "비호권 사건",
+      "originalTitle": "Asylum (Colombia v. Peru)",
+      "year": 1950,
+      "yearLabel": "1950",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "외교적 비호권",
+        "지역관습법의 입증"
+      ],
+      "summary": "외교적 비호권 · 지역관습법의 입증",
+      "issues": [
+        "외교적 비호권",
+        "지역관습법의 입증"
+      ],
+      "facts": "콜롬비아가 페루 주재 자국 대사관에 페루 정치인 아야데라토레에게 외교적 비호를 제공하고 그 법적 효력을 주장했다.",
+      "holdings": [
+        "ICJ는 비호국이 범죄의 정치적 성격을 일방적으로 결정하여 영토국을 구속한다는 지역관습법을 인정하지 않았다.",
+        "관습의 일관된 실천과 법적 확신을 주장국이 입증해야 한다."
+      ],
+      "examSignificance": "외교적 비호권 / 지역관습법의 입증의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/7"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-044",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 8,
+      "chapterTitle": "국가의 대외기관",
+      "chapterOrder": 44,
+      "title": "테헤란 주재 미 외교관 인질 사건",
+      "originalTitle": "United States Diplomatic and Consular Staff in Tehran (United States of America v. Iran)",
+      "year": 1980,
+      "yearLabel": "1980",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "외교공관 보호의무",
+        "국가책임 귀속"
+      ],
+      "summary": "외교공관 보호의무 · 국가책임 귀속",
+      "issues": [
+        "외교공관 보호의무",
+        "국가책임 귀속"
+      ],
+      "facts": "이란 혁명 당시 미국 대사관·영사관이 점거되고 외교관들이 인질로 억류되었다.",
+      "holdings": [
+        "ICJ는 이란이 공관과 외교관을 보호할 의무에 위반했다고 판단했다.",
+        "국가당국의 사후 승인 이후 인질 억류는 이란 국가에 귀속된다고 보았다."
+      ],
+      "examSignificance": "외교공관 보호의무 / 국가책임 귀속의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "외교관계에 관한 비엔나협약 제22조·제29조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/64"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-045",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 8,
+      "chapterTitle": "국가의 대외기관",
+      "chapterOrder": 45,
+      "title": "콩고 외교장관 체포영장 발부",
+      "originalTitle": "Arrest Warrant of 11 April 2000 (Democratic Republic of the Congo v. Belgium)",
+      "year": 2000,
+      "yearLabel": "2000",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "현직 외교장관 인적 면제",
+        "보편적 관할권과 면제"
+      ],
+      "summary": "현직 외교장관 인적 면제 · 보편적 관할권과 면제",
+      "issues": [
+        "현직 외교장관 인적 면제",
+        "보편적 관할권과 면제"
+      ],
+      "facts": "벨기에가 콩고민주공화국 현직 외무장관에 대해 국제체포영장을 발부했다.",
+      "holdings": [
+        "ICJ는 현직 외무장관이 외국 국내형사재판권에 대해 전면적인 인적 면제를 향유한다고 보았다.",
+        "면제는 형사책임의 면제가 아니며, 퇴임 후·자국 재판·국제형사법원 등 가능한 경로를 구분했다."
+      ],
+      "examSignificance": "현직 외교장관 인적 면제 / 보편적 관할권과 면제의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/121"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "목차의 2000은 영장 발부일, ICJ 본안판결은 2002",
+      "relatedIds": []
+    },
+    {
+      "id": "case-046",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 8,
+      "chapterTitle": "국가의 대외기관",
+      "chapterOrder": 46,
+      "title": "Avena 사건",
+      "originalTitle": "Avena and Other Mexican Nationals (Mexico v. United States of America)",
+      "year": 2004,
+      "yearLabel": "2004",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "영사통지권과 개인의 권리",
+        "국내 형사절차의 재심사"
+      ],
+      "summary": "영사통지권과 개인의 권리 · 국내 형사절차의 재심사",
+      "issues": [
+        "영사통지권과 개인의 권리",
+        "국내 형사절차의 재심사"
+      ],
+      "facts": "미국에서 사형선고를 받은 멕시코인들에게 체포 당시 영사통지권을 알리지 않은 것이 문제 되었다.",
+      "holdings": [
+        "ICJ는 미국이 다수의 멕시코인에 대해 영사관계협약상 통지 의무를 위반했다고 판단했다.",
+        "관련 유죄·형벌에 대한 실효적인 재심사와 재고(review and reconsideration)가 필요하다고 보았다."
+      ],
+      "examSignificance": "영사통지권과 개인의 권리 / 국내 형사절차의 재심사의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "영사관계에 관한 비엔나협약 제36조 제1항 (b)"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/128"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-047",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 9,
+      "chapterTitle": "국제기구",
+      "chapterOrder": 47,
+      "title": "유엔 가입조건",
+      "originalTitle": "Conditions of Admission of a State to Membership in the United Nations (Article 4 of the Charter)",
+      "year": 1948,
+      "yearLabel": "1948",
+      "court": "국제사법재판소(ICJ, 권고적 의견)",
+      "keywords": [
+        "국제기구 가입요건",
+        "헌장문언의 구속력"
+      ],
+      "summary": "국제기구 가입요건 · 헌장문언의 구속력",
+      "issues": [
+        "국제기구 가입요건",
+        "헌장문언의 구속력"
+      ],
+      "facts": "유엔 가입 심사에 헌장 제4조 이외의 정치적 조건을 부가할 수 있는지가 문제 되었다.",
+      "holdings": [
+        "ICJ는 헌장 제4조의 가입요건이 법적 기준이며 임의로 다른 요건을 부과할 수 없다고 보았다.",
+        "각 기관의 정치적 판단도 헌장상 법적 틀 안에서 이루어져야 한다."
+      ],
+      "examSignificance": "국제기구 가입요건 / 헌장문언의 구속력의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "유엔헌장 제4조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/3"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-048",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 9,
+      "chapterTitle": "국제기구",
+      "chapterOrder": 48,
+      "title": "유엔 직원에 대한 손해배상 사건",
+      "originalTitle": "Reparation for Injuries Suffered in the Service of the United Nations",
+      "year": 1949,
+      "yearLabel": "1949",
+      "court": "국제사법재판소(ICJ, 권고적 의견)",
+      "keywords": [
+        "국제기구의 국제법인격",
+        "묵시적 권한"
+      ],
+      "summary": "국제기구의 국제법인격 · 묵시적 권한",
+      "issues": [
+        "국제기구의 국제법인격",
+        "묵시적 권한"
+      ],
+      "facts": "유엔 중재관 베르나도트 암살 등 유엔 직원이 직무 수행 중 피해를 입은 경우 유엔의 국제청구 능력이 문제 되었다.",
+      "holdings": [
+        "ICJ는 유엔이 국제법인격을 가지며 직무상 피해에 대해 국제청구를 할 능력이 있다고 판단했다.",
+        "국제기구 법인격은 설립목적·기능에 비추어 인정될 수 있다."
+      ],
+      "examSignificance": "국제기구의 국제법인격 / 묵시적 권한의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "유엔헌장 제104조·제105조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/4"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-049",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 9,
+      "chapterTitle": "국제기구",
+      "chapterOrder": 49,
+      "title": "유엔 가입에 관한 총회의 권한",
+      "originalTitle": "Competence of the General Assembly for the Admission of a State to the United Nations",
+      "year": 1950,
+      "yearLabel": "1950",
+      "court": "국제사법재판소(ICJ, 권고적 의견)",
+      "keywords": [
+        "총회와 안보리 권한배분",
+        "국제기구 기관 권한"
+      ],
+      "summary": "총회와 안보리 권한배분 · 국제기구 기관 권한",
+      "issues": [
+        "총회와 안보리 권한배분",
+        "국제기구 기관 권한"
+      ],
+      "facts": "안보리의 가입 추천이 없는 경우 총회가 단독으로 국가 가입을 결정할 수 있는지 문제 되었다.",
+      "holdings": [
+        "ICJ는 헌장상 안보리의 추천은 총회 가입결정의 선행요건이라고 판단했다.",
+        "총회는 추천 없이 단독 가입 결정을 내릴 수 없다."
+      ],
+      "examSignificance": "총회와 안보리 권한배분 / 국제기구 기관 권한의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "유엔헌장 제4조 제2항"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/9"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-050",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 9,
+      "chapterTitle": "국제기구",
+      "chapterOrder": 50,
+      "title": "아랍통화기금 사건",
+      "originalTitle": "Arab Monetary Fund v. Hashim",
+      "year": 1991,
+      "yearLabel": "1991",
+      "court": "영국 상원",
+      "keywords": [
+        "국제기구 법인격의 국내 효력",
+        "국제기구의 소송능력"
+      ],
+      "summary": "국제기구 법인격의 국내 효력 · 국제기구의 소송능력",
+      "issues": [
+        "국제기구 법인격의 국내 효력",
+        "국제기구의 소송능력"
+      ],
+      "facts": "아랍통화기금이 영국 법원에서 소송을 제기할 국제법·국내법상 법인격을 보유하는지가 다투어졌다.",
+      "holdings": [
+        "영국 상원은 관련 외국법과 국내법상 법인격을 검토하여 기금의 소송능력을 인정했다.",
+        "국제기구의 국제법인격과 특정 국내법체계에서의 소송능력은 구별된다."
+      ],
+      "examSignificance": "국제기구 법인격의 국내 효력 / 국제기구의 소송능력의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "영국 국내판결 원문 링크 확인 필요",
+      "relatedIds": []
+    },
+    {
+      "id": "case-051",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 9,
+      "chapterTitle": "국제기구",
+      "chapterOrder": 51,
+      "title": "인권위원회 특별보고관의 면제에 관한 사건",
+      "originalTitle": "Difference Relating to Immunity from Legal Process of a Special Rapporteur of the Commission on Human Rights",
+      "year": 1999,
+      "yearLabel": "1999",
+      "court": "국제사법재판소(ICJ, 권고적 의견)",
+      "keywords": [
+        "유엔 전문가의 면제",
+        "직무상 면제"
+      ],
+      "summary": "유엔 전문가의 면제 · 직무상 면제",
+      "issues": [
+        "유엔 전문가의 면제",
+        "직무상 면제"
+      ],
+      "facts": "유엔 인권위 특별보고관이 임무 관련 발언 때문에 말레이시아에서 민사소송을 당했다.",
+      "holdings": [
+        "ICJ는 특별보고관이 임무 수행 중 발언에 대해 유엔 특권면제협약상 전문가 면제를 향유한다고 판단했다.",
+        "유엔 사무총장이 면제 적용에 대해 확인한 판단에 국내 법원이 적절한 비중을 주어야 한다고 보았다."
+      ],
+      "examSignificance": "유엔 전문가의 면제 / 직무상 면제의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "유엔 특권면제협약 제VI조 제22절"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/100"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-052",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 10,
+      "chapterTitle": "국가영역",
+      "chapterOrder": 52,
+      "title": "팔마스 섬 사건",
+      "originalTitle": "Island of Palmas (Netherlands v. United States)",
+      "year": 1928,
+      "yearLabel": "1928",
+      "court": "국제중재(상설중재재판소 관련 중재)",
+      "keywords": [
+        "영토주권의 실효적 행사",
+        "발견과 할양권원"
+      ],
+      "summary": "영토주권의 실효적 행사 · 발견과 할양권원",
+      "issues": [
+        "영토주권의 실효적 행사",
+        "발견과 할양권원"
+      ],
+      "facts": "미국은 스페인으로부터의 할양을 근거로, 네덜란드는 지속적인 행정권 행사로 팔마스섬의 영유권을 주장했다.",
+      "holdings": [
+        "중재인은 발견이나 불완전한 권원보다 평화롭고 지속적인 국가권능의 행사를 중시했다.",
+        "할양국은 자신이 가지지 않은 권원 이상을 양도할 수 없다고 보았다."
+      ],
+      "examSignificance": "영토주권의 실효적 행사 / 발견과 할양권원의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://legal.un.org/riaa/cases/vol_II/829-871.pdf"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-053",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 10,
+      "chapterTitle": "국가영역",
+      "chapterOrder": 53,
+      "title": "동부 그린란드 사건",
+      "originalTitle": "Legal Status of Eastern Greenland (Denmark v. Norway)",
+      "year": 1933,
+      "yearLabel": "1933",
+      "court": "상설국제사법재판소(PCIJ)",
+      "keywords": [
+        "일방적 선언과 영토주권",
+        "실효성의 상대적 평가"
+      ],
+      "summary": "일방적 선언과 영토주권 · 실효성의 상대적 평가",
+      "issues": [
+        "일방적 선언과 영토주권",
+        "실효성의 상대적 평가"
+      ],
+      "facts": "노르웨이가 동부 그린란드 일부를 점유하자 덴마크는 기존 주권과 노르웨이 외무장관의 선언을 주장했다.",
+      "holdings": [
+        "PCIJ는 덴마크의 주권을 인정하고 노르웨이 측 이흘렌 선언의 법적 의미를 고려했다.",
+        "인구·지리적 조건에 따라 상대적으로 제한적 실효적 지배로도 영토권원이 인정될 수 있다."
+      ],
+      "examSignificance": "일방적 선언과 영토주권 / 실효성의 상대적 평가의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/pcij-series-a-b"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-054",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 10,
+      "chapterTitle": "국가영역",
+      "chapterOrder": 54,
+      "title": "멩끼에ㆍ에크레오 섬 사건",
+      "originalTitle": "Minquiers and Ecrehos (France/United Kingdom)",
+      "year": 1953,
+      "yearLabel": "1953",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "실효적 지배의 증거",
+        "역사적 권원"
+      ],
+      "summary": "실효적 지배의 증거 · 역사적 권원",
+      "issues": [
+        "실효적 지배의 증거",
+        "역사적 권원"
+      ],
+      "facts": "영국과 프랑스가 영국 해협의 멩키에·에크레오 도서의 영유권을 다투었다.",
+      "holdings": [
+        "ICJ는 중세의 역사적 주장보다 구체적 사법·행정 활동 등 실효적 국가권능의 증거를 중시했다.",
+        "두 도서군의 주권은 영국에 귀속된다고 판단했다."
+      ],
+      "examSignificance": "실효적 지배의 증거 / 역사적 권원의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/17"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-055",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 10,
+      "chapterTitle": "국가영역",
+      "chapterOrder": 55,
+      "title": "리기탄 및 시파단 섬 영유권 분쟁",
+      "originalTitle": "Sovereignty over Pulau Ligitan and Pulau Sipadan (Indonesia/Malaysia)",
+      "year": 2002,
+      "yearLabel": "2002",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "식민지 조약의 해석",
+        "실효적 지배"
+      ],
+      "summary": "식민지 조약의 해석 · 실효적 지배",
+      "issues": [
+        "식민지 조약의 해석",
+        "실효적 지배"
+      ],
+      "facts": "인도네시아와 말레이시아가 보르네오 인근 두 섬의 영유권을 다투었다.",
+      "holdings": [
+        "ICJ는 식민지 시대 조약에서 확정적 권원을 찾지 못한 뒤 관련 행정활동 등의 실효성을 평가했다.",
+        "두 섬에 대한 주권을 말레이시아에 인정했다."
+      ],
+      "examSignificance": "식민지 조약의 해석 / 실효적 지배의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/102"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-056",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 10,
+      "chapterTitle": "국가영역",
+      "chapterOrder": 56,
+      "title": "서부 사하라의 법적 지위",
+      "originalTitle": "Western Sahara",
+      "year": 1975,
+      "yearLabel": "1975",
+      "court": "국제사법재판소(ICJ, 권고적 의견)",
+      "keywords": [
+        "무주지 여부",
+        "민족자결권"
+      ],
+      "summary": "무주지 여부 · 민족자결권",
+      "issues": [
+        "무주지 여부",
+        "민족자결권"
+      ],
+      "facts": "스페인령 서부사하라의 탈식민화 과정에서 모로코·모리타니와의 역사적 법률관계가 문제 되었다.",
+      "holdings": [
+        "ICJ는 서부사하라가 식민지화 당시 무주지가 아니었다고 보았다.",
+        "역사적 충성·관계가 주민의 자결권 행사를 배제하는 영토주권 관계를 입증하지 못한다고 판단했다."
+      ],
+      "examSignificance": "무주지 여부 / 민족자결권의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/61"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-057",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 10,
+      "chapterTitle": "국가영역",
+      "chapterOrder": 57,
+      "title": "부르키나 파소ㆍ말리간 국경분쟁",
+      "originalTitle": "Frontier Dispute (Burkina Faso/Republic of Mali)",
+      "year": 1986,
+      "yearLabel": "1986",
+      "court": "국제사법재판소(ICJ, 재판부)",
+      "keywords": [
+        "현상유지원칙(uti possidetis)",
+        "법적 권원과 실효성"
+      ],
+      "summary": "현상유지원칙(uti possidetis) · 법적 권원과 실효성",
+      "issues": [
+        "현상유지원칙(uti possidetis)",
+        "법적 권원과 실효성"
+      ],
+      "facts": "부르키나파소와 말리가 탈식민화 후 국경선을 두고 분쟁했다.",
+      "holdings": [
+        "ICJ는 식민지 시대 행정경계를 독립 후 국제국경으로 유지하는 uti possidetis juris 원칙을 적용했다.",
+        "법적 권원과 실효적 행정행위의 증거력을 구별했다."
+      ],
+      "examSignificance": "현상유지원칙(uti possidetis) / 법적 권원과 실효성의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/69"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-058",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 10,
+      "chapterTitle": "국가영역",
+      "chapterOrder": 58,
+      "title": "페드라 브랑카 섬 영유권 사건",
+      "originalTitle": "Sovereignty over Pedra Branca/Pulau Batu Puteh, Middle Rocks and South Ledge (Malaysia/Singapore)",
+      "year": 2008,
+      "yearLabel": "2008",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "주권의 이전과 묵인",
+        "해양지형의 법적 지위"
+      ],
+      "summary": "주권의 이전과 묵인 · 해양지형의 법적 지위",
+      "issues": [
+        "주권의 이전과 묵인",
+        "해양지형의 법적 지위"
+      ],
+      "facts": "말레이시아와 싱가포르가 페드라 브랑카와 인근 해양지형의 주권을 다투었다.",
+      "holdings": [
+        "ICJ는 당사국의 문서·행정행위·침묵 등을 검토해 페드라 브랑카를 싱가포르, 미들록스를 말레이시아에 귀속시켰다.",
+        "사우스레지의 귀속은 그것이 위치한 영해의 경계에 따라 결정된다고 판단했다."
+      ],
+      "examSignificance": "주권의 이전과 묵인 / 해양지형의 법적 지위의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/130"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-059",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 11,
+      "chapterTitle": "국가승계",
+      "chapterOrder": 59,
+      "title": "제노사이드 방지협약의 적용",
+      "originalTitle": "Application of the Convention on the Prevention and Punishment of the Crime of Genocide (Bosnia and Herzegovina v. Yugoslavia) (Preliminary Objections)",
+      "year": 1996,
+      "yearLabel": "1996",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "조약의 국가승계",
+        "조약상 재판관할"
+      ],
+      "summary": "조약의 국가승계 · 조약상 재판관할",
+      "issues": [
+        "조약의 국가승계",
+        "조약상 재판관할"
+      ],
+      "facts": "유고슬라비아 해체 이후 제노사이드 방지협약이 신생국에 적용되는지와 ICJ 관할권이 문제 되었다.",
+      "holdings": [
+        "ICJ는 1996년 선결적 항변 판결에서 협약상 분쟁조항을 근거로 관할을 인정했다.",
+        "국가승계와 조약상 지위 문제는 1996 관할 판단 및 후속 판결 시점을 구별해야 한다."
+      ],
+      "examSignificance": "조약의 국가승계 / 조약상 재판관할의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "제노사이드 방지협약 제9조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/91"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-060",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 11,
+      "chapterTitle": "국가승계",
+      "chapterOrder": 60,
+      "title": "리비아ㆍ차드간 국경분쟁",
+      "originalTitle": "Territorial Dispute (Libyan Arab Jamahiriya/Chad)",
+      "year": 1994,
+      "yearLabel": "1994",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "국경조약의 안정성",
+        "승계와 경계의 존속"
+      ],
+      "summary": "국경조약의 안정성 · 승계와 경계의 존속",
+      "issues": [
+        "국경조약의 안정성",
+        "승계와 경계의 존속"
+      ],
+      "facts": "리비아와 차드가 아우주 지구의 국경선을 다투며 1955년 프랑스·리비아 조약을 둘러싸고 이견을 보였다.",
+      "holdings": [
+        "ICJ는 조약에 의해 국경이 확정되었다고 보아 차드 측 주장을 인정했다.",
+        "국경을 설정한 조약의 효력과 안정성은 일반적인 조약 종료 문제와 구별된다."
+      ],
+      "examSignificance": "국경조약의 안정성 / 승계와 경계의 존속의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "조약법에 관한 비엔나협약 제62조 제2항 (a)"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/83"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-061",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 11,
+      "chapterTitle": "국가승계",
+      "chapterOrder": 61,
+      "title": "구 유고연방의 해외재산 분배",
+      "originalTitle": "",
+      "year": 1996,
+      "yearLabel": "1996",
+      "court": "국가 간 중재 또는 국내재판(사건 특정 필요)",
+      "keywords": [
+        "국가재산 승계",
+        "연방해체와 해외재산"
+      ],
+      "summary": "국가재산 승계 · 연방해체와 해외재산",
+      "issues": [
+        "국가재산 승계",
+        "연방해체와 해외재산"
+      ],
+      "facts": "구 유고슬라비아 사회주의연방공화국 해체 후 해외 재산의 승계·분배가 문제 된 1996년 사례이다.",
+      "holdings": [
+        "해당 정보는 정확히 확인되지 않습니다. 당사자와 재판기관 및 분배방식의 구체적 판시는 원문 확인이 필요하다.",
+        "국가승계 시 국유재산의 귀속과 국가 간 형평적 배분이 일반 쟁점이다(학습용 논점)."
+      ],
+      "examSignificance": "【판시 미확인·일반론】 국가재산 승계 / 연방해체와 해외재산의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "사건 특정·주문 검증 필요",
+      "verificationNote": "사건 특정 필요",
+      "relatedIds": []
+    },
+    {
+      "id": "case-062",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 11,
+      "chapterTitle": "국가승계",
+      "chapterOrder": 62,
+      "title": "일제와 대한민국간의 국유재산 승계",
+      "originalTitle": "",
+      "year": 1966,
+      "yearLabel": "1966",
+      "court": "대한민국 국내법원(사건 특정 필요)",
+      "keywords": [
+        "국유재산의 승계",
+        "전후 재산처리"
+      ],
+      "summary": "국유재산의 승계 · 전후 재산처리",
+      "issues": [
+        "국유재산의 승계",
+        "전후 재산처리"
+      ],
+      "facts": "대한민국 정부 수립·독립을 전후로 한 일본 국가재산의 승계가 1966년 국내재판에서 문제 된 항목이다.",
+      "holdings": [
+        "해당 정보는 정확히 확인되지 않습니다. 구체적 부동산·당사자·판시는 원문 확인이 필요하다.",
+        "조약상 재산처리와 국가승계의 효력을 구분하는 학습 논점이다."
+      ],
+      "examSignificance": "【판시 미확인·일반론】 국유재산의 승계 / 전후 재산처리의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://glaw.scourt.go.kr/"
+        },
+        {
+          "label": "참고 출처 2 (판결문 여부 확인)",
+          "url": "https://search.ccourt.go.kr/"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "사건 특정·주문 검증 필요",
+      "verificationNote": "국내판결 원문 확인 필요 / 표시된 링크는 개별 사건 판결문이 아닌 공식 검색사이트입니다.",
+      "relatedIds": []
+    },
+    {
+      "id": "case-063",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 11,
+      "chapterTitle": "국가승계",
+      "chapterOrder": 63,
+      "title": "광복 이후 일제 법령의 효력",
+      "originalTitle": "",
+      "year": 1960,
+      "yearLabel": "1960",
+      "court": "대한민국 국내법원(사건 특정 필요)",
+      "keywords": [
+        "법령의 경과적 효력",
+        "국가승계와 국내법"
+      ],
+      "summary": "법령의 경과적 효력 · 국가승계와 국내법",
+      "issues": [
+        "법령의 경과적 효력",
+        "국가승계와 국내법"
+      ],
+      "facts": "1945년 광복 후 식민통치기에 제정된 법령의 계속적 효력이 1960년 국내판결에서 다투어진 항목이다.",
+      "holdings": [
+        "해당 정보는 정확히 확인되지 않습니다. 구체적 폐지·유지 법리의 판시는 원문 확인이 필요하다.",
+        "법질서의 연속성과 새로운 헌정질서의 상위규범을 구분한다(학습용 논점)."
+      ],
+      "examSignificance": "【판시 미확인·일반론】 법령의 경과적 효력 / 국가승계와 국내법의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://glaw.scourt.go.kr/"
+        },
+        {
+          "label": "참고 출처 2 (판결문 여부 확인)",
+          "url": "https://search.ccourt.go.kr/"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "사건 특정·주문 검증 필요",
+      "verificationNote": "국내판결 특정 필요 / 표시된 링크는 개별 사건 판결문이 아닌 공식 검색사이트입니다.",
+      "relatedIds": []
+    },
+    {
+      "id": "case-064",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 12,
+      "chapterTitle": "해양법",
+      "chapterOrder": 64,
+      "title": "코르푸해협 사건",
+      "originalTitle": "Corfu Channel (United Kingdom v. Albania)",
+      "year": 1949,
+      "yearLabel": "1949",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "해협통항과 연안국 의무",
+        "영토주권과 자력구제"
+      ],
+      "summary": "해협통항과 연안국 의무 · 영토주권과 자력구제",
+      "issues": [
+        "해협통항과 연안국 의무",
+        "영토주권과 자력구제"
+      ],
+      "facts": "영국 군함이 알바니아 영해 코르푸해협의 기뢰에 피해를 입고, 영국이 사후 기뢰 제거작업을 실시했다.",
+      "holdings": [
+        "ICJ는 알바니아가 영해의 위험을 경고하지 않은 책임을 인정했다.",
+        "영국의 일방적인 기뢰 제거작업은 알바니아 주권을 침해했다고 보았다."
+      ],
+      "examSignificance": "해협통항과 연안국 의무 / 영토주권과 자력구제의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/1"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-065",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 12,
+      "chapterTitle": "해양법",
+      "chapterOrder": 65,
+      "title": "영국ㆍ노르웨이 어업 사건",
+      "originalTitle": "Fisheries (United Kingdom v. Norway)",
+      "year": 1951,
+      "yearLabel": "1951",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "직선기선 제도",
+        "특별한 지리적 조건"
+      ],
+      "summary": "직선기선 제도 · 특별한 지리적 조건",
+      "issues": [
+        "직선기선 제도",
+        "특별한 지리적 조건"
+      ],
+      "facts": "노르웨이의 복잡한 해안과 도서에 적용한 직선기선 설정 방식에 대해 영국이 이의를 제기했다.",
+      "holdings": [
+        "ICJ는 노르웨이의 직선기선 설정 방식이 해안의 지리적 특성과 오랜 관행에 비추어 국제법에 위반되지 않는다고 판단했다.",
+        "기선 설정에 필요한 해안선과의 밀접한 관련 및 경제적 이익 등을 고려했다."
+      ],
+      "examSignificance": "직선기선 제도 / 특별한 지리적 조건의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "유엔해양법협약 제7조(후대 성문화)"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/5"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-066",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 12,
+      "chapterTitle": "해양법",
+      "chapterOrder": 66,
+      "title": "리비아ㆍ몰타 대륙붕 사건",
+      "originalTitle": "Continental Shelf (Libyan Arab Jamahiriya/Malta)",
+      "year": 1985,
+      "yearLabel": "1985",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "대륙붕 권원과 경계획정",
+        "형평적 해결"
+      ],
+      "summary": "대륙붕 권원과 경계획정 · 형평적 해결",
+      "issues": [
+        "대륙붕 권원과 경계획정",
+        "형평적 해결"
+      ],
+      "facts": "리비아와 몰타의 대륙붕 경계획정에서 해안 길이 차이와 형평적 결과가 문제 되었다.",
+      "holdings": [
+        "ICJ는 200해리 이내의 대륙붕 권원이 거리기준과 밀접히 관련된다고 보았다.",
+        "등거리선과 관련 사정에 의한 조정을 통해 형평적 경계획정을 모색했다."
+      ],
+      "examSignificance": "대륙붕 권원과 경계획정 / 형평적 해결의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "유엔해양법협약 제83조(비교규정)"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/68"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-067",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 12,
+      "chapterTitle": "해양법",
+      "chapterOrder": 67,
+      "title": "M/V Saiga호 사건",
+      "originalTitle": "The M/V Saiga (No. 2) (Saint Vincent and the Grenadines v. Guinea)",
+      "year": 1999,
+      "yearLabel": "1999",
+      "court": "국제해양법재판소(ITLOS)",
+      "keywords": [
+        "EEZ 집행관할권",
+        "추적권과 무력사용"
+      ],
+      "summary": "EEZ 집행관할권 · 추적권과 무력사용",
+      "issues": [
+        "EEZ 집행관할권",
+        "추적권과 무력사용"
+      ],
+      "facts": "기니가 외국 국적 유조선 사이가호를 밀수 관련 혐의로 추적·나포했고 기국 세인트빈센트그레나딘이 제소했다.",
+      "holdings": [
+        "ITLOS는 배타적경제수역에서의 세관법 집행과 추적권 행사에 관한 한계를 검토하고 기니의 위반을 인정했다.",
+        "법집행 시 무력사용은 합리적이고 필요한 한도 내에서 이루어져야 한다고 보았다."
+      ],
+      "examSignificance": "EEZ 집행관할권 / 추적권과 무력사용의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "유엔해양법협약 제56조·제111조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.itlos.org/en/main/cases/list-of-cases/case-no-2/"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-068",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 12,
+      "chapterTitle": "해양법",
+      "chapterOrder": 68,
+      "title": "가이아나-수리남 중재판정",
+      "originalTitle": "Guyana v. Suriname",
+      "year": 2007,
+      "yearLabel": "2007",
+      "court": "상설중재재판소(PCA) 중재재판부(UNCLOS 부속서 VII)",
+      "keywords": [
+        "해양경계획정",
+        "무력위협과 잠정적 협력"
+      ],
+      "summary": "해양경계획정 · 무력위협과 잠정적 협력",
+      "issues": [
+        "해양경계획정",
+        "무력위협과 잠정적 협력"
+      ],
+      "facts": "가이아나가 해상 시추활동을 하자 수리남 군함이 시추선에 퇴거를 요구했고 양국의 해양경계가 다투어졌다.",
+      "holdings": [
+        "중재재판부는 위협적인 군사적 퇴거요구가 유엔헌장상 무력위협 금지원칙에 반한다고 판단했다.",
+        "해양경계를 획정하고 최종 합의까지의 자제·협력 의무를 논했다."
+      ],
+      "examSignificance": "해양경계획정 / 무력위협과 잠정적 협력의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "유엔헌장 제2조 제4항",
+        "유엔해양법협약 제74조 제3항·제83조 제3항"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://pca-cpa.org/en/cases/9/"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-069",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 12,
+      "chapterTitle": "해양법",
+      "chapterOrder": 69,
+      "title": "흑해 해양경계 획정 사건",
+      "originalTitle": "Maritime Delimitation in the Black Sea (Romania v. Ukraine)",
+      "year": 2009,
+      "yearLabel": "2009",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "3단계 경계획정",
+        "섬의 경계효과"
+      ],
+      "summary": "3단계 경계획정 · 섬의 경계효과",
+      "issues": [
+        "3단계 경계획정",
+        "섬의 경계효과"
+      ],
+      "facts": "루마니아와 우크라이나가 흑해의 대륙붕·배타적경제수역 경계를 다투고 뱀섬의 효과가 문제 되었다.",
+      "holdings": [
+        "ICJ는 잠정 등거리선, 관련 사정에 따른 조정, 불균형 검증의 3단계 접근을 체계화했다.",
+        "뱀섬이 특정 경계획정에 과도한 왜곡을 낳지 않도록 고려했다."
+      ],
+      "examSignificance": "3단계 경계획정 / 섬의 경계효과의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "유엔해양법협약 제74조·제83조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/132"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-070",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 12,
+      "chapterTitle": "해양법",
+      "chapterOrder": 70,
+      "title": "벵골만 해양경계 획정",
+      "originalTitle": "Dispute concerning Delimitation of the Maritime Boundary between Bangladesh and Myanmar in the Bay of Bengal",
+      "year": 2012,
+      "yearLabel": "2012",
+      "court": "국제해양법재판소(ITLOS)",
+      "keywords": [
+        "200해리 이원 대륙붕",
+        "형평적 경계획정"
+      ],
+      "summary": "200해리 이원 대륙붕 · 형평적 경계획정",
+      "issues": [
+        "200해리 이원 대륙붕",
+        "형평적 경계획정"
+      ],
+      "facts": "방글라데시와 미얀마가 벵골만의 영해·EEZ·대륙붕, 특히 200해리 이원 대륙붕 경계를 다투었다.",
+      "holdings": [
+        "ITLOS는 200해리 바깥 대륙붕의 경계획정에 대해서도 관할권을 행사했다.",
+        "등거리선과 관련 사정의 형평적 결과를 고려하고 자연적 연장 논거를 제한적으로 평가했다."
+      ],
+      "examSignificance": "200해리 이원 대륙붕 / 형평적 경계획정의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "유엔해양법협약 제76조·제83조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.itlos.org/en/main/cases/list-of-cases/case-no-16/"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-071",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 12,
+      "chapterTitle": "해양법",
+      "chapterOrder": 71,
+      "title": "남중국해 중재재판",
+      "originalTitle": "The South China Sea Arbitration (Philippines v. China)",
+      "year": 2016,
+      "yearLabel": "2016",
+      "court": "상설중재재판소(PCA) 중재재판부(UNCLOS 부속서 VII)",
+      "keywords": [
+        "역사적 권리와 UNCLOS",
+        "섬·암석·간조노출지"
+      ],
+      "summary": "역사적 권리와 UNCLOS · 섬·암석·간조노출지",
+      "issues": [
+        "역사적 권리와 UNCLOS",
+        "섬·암석·간조노출지"
+      ],
+      "facts": "필리핀이 중국의 구단선 주장, 해양지형의 법적 지위, 환경훼손 등을 제소했다.",
+      "holdings": [
+        "중재판정부는 UNCLOS를 넘어서는 중국의 역사적 권리 주장에 법적 근거가 없다고 판단했다.",
+        "스프래틀리 군도의 관련 지형은 UNCLOS상 독자적인 EEZ를 발생시키는 섬으로 인정되지 않으며 일부 환경보호·필리핀 권리 침해를 판단했다."
+      ],
+      "examSignificance": "역사적 권리와 UNCLOS / 섬·암석·간조노출지의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "유엔해양법협약 제13조·제121조·제192조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://pca-cpa.org/en/cases/7/"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-072",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 13,
+      "chapterTitle": "국제환경법",
+      "chapterOrder": 72,
+      "title": "트레일 제련소 사건",
+      "originalTitle": "Trail Smelter Arbitration (United States v. Canada)",
+      "year": 1941,
+      "yearLabel": "1941",
+      "court": "국제중재",
+      "keywords": [
+        "월경환경피해 금지",
+        "상당한 주의의무"
+      ],
+      "summary": "월경환경피해 금지 · 상당한 주의의무",
+      "issues": [
+        "월경환경피해 금지",
+        "상당한 주의의무"
+      ],
+      "facts": "캐나다의 제련소에서 발생한 아황산가스가 미국 워싱턴주에 손해를 초래해 양국이 중재에 회부했다.",
+      "holdings": [
+        "중재판정부는 중대한 월경오염 피해에 대해 증거가 명백한 경우 국가가 자국 영토를 이용해 타국 영토에 손해를 주도록 해서는 안 된다고 보았다.",
+        "손해배상과 오염 방지 조치가 문제 되었다."
+      ],
+      "examSignificance": "월경환경피해 금지 / 상당한 주의의무의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://legal.un.org/riaa/cases/vol_III/1905-1982.pdf"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-073",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 13,
+      "chapterTitle": "국제환경법",
+      "chapterOrder": 73,
+      "title": "멕시코산 참치 수입제한",
+      "originalTitle": "United States — Measures Concerning the Importation, Marketing and Sale of Tuna and Tuna Products (DS381)",
+      "year": 2012,
+      "yearLabel": "2012",
+      "court": "WTO 패널·상소기구",
+      "keywords": [
+        "TBT 비차별의무",
+        "환경표시 규제"
+      ],
+      "summary": "TBT 비차별의무 · 환경표시 규제",
+      "issues": [
+        "TBT 비차별의무",
+        "환경표시 규제"
+      ],
+      "facts": "미국의 돌고래 안전(dolphin-safe) 참치 라벨 제도를 멕시코가 차별적 기술규정이라고 문제 삼았다.",
+      "holdings": [
+        "WTO는 기술규정의 설계·적용이 멕시코산 제품에 불리한 대우를 주는지 검토했다.",
+        "환경목적의 정당성과 원산지별 불리한 경쟁조건을 별도로 심사했다."
+      ],
+      "examSignificance": "TBT 비차별의무 / 환경표시 규제의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "TBT 협정 제2.1조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds381_e.htm"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "2012 상소보고서·후속 이행판정 구별",
+      "relatedIds": []
+    },
+    {
+      "id": "case-074",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 13,
+      "chapterTitle": "국제환경법",
+      "chapterOrder": 74,
+      "title": "일본 포경 사건",
+      "originalTitle": "Whaling in the Antarctic (Australia v. Japan: New Zealand intervening)",
+      "year": 2014,
+      "yearLabel": "2014",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "과학연구 예외",
+        "환경조약의 해석"
+      ],
+      "summary": "과학연구 예외 · 환경조약의 해석",
+      "issues": [
+        "과학연구 예외",
+        "환경조약의 해석"
+      ],
+      "facts": "일본의 남극해 고래 포획사업 JARPA II가 국제포경규제협약상 과학연구 허가의 범위에 포함되는지 다투어졌다.",
+      "holdings": [
+        "ICJ는 일본의 포획사업이 과학연구 목적 요건을 충족하지 못한다고 판단했다.",
+        "연구 설계·표본 규모·실제 실행의 합리성과 목적의 관련성을 객관적으로 심사했다."
+      ],
+      "examSignificance": "과학연구 예외 / 환경조약의 해석의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "국제포경규제협약 제8조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/148"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-075",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 13,
+      "chapterTitle": "국제환경법",
+      "chapterOrder": 75,
+      "title": "니카라과 국경지역 활동 및 코스타리카 도로건설",
+      "originalTitle": "Certain Activities Carried Out by Nicaragua in the Border Area (Costa Rica v. Nicaragua); Construction of a Road in Costa Rica along the San Juan River (Nicaragua v. Costa Rica)",
+      "year": 2015,
+      "yearLabel": "2015 및 2018",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "환경영향평가 의무",
+        "환경손해배상"
+      ],
+      "summary": "환경영향평가 의무 · 환경손해배상",
+      "issues": [
+        "환경영향평가 의무",
+        "환경손해배상"
+      ],
+      "facts": "니카라과의 국경 습지 준설활동 및 코스타리카의 국경도로 건설에 따른 환경영향이 교차 제소되었다.",
+      "holdings": [
+        "ICJ는 중대한 월경환경피해 위험이 있는 사업에 대한 환경영향평가의 관습국제법상 의무를 재확인했다.",
+        "니카라과의 영토주권 침해와 코스타리카의 환경영향평가 의무 위반 등을 구분했다."
+      ],
+      "examSignificance": "환경영향평가 의무 / 환경손해배상의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "국제사법재판소 규정 제38조 제1항 (b)"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/150"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "2015 본안·2018 배상 구별",
+      "relatedIds": []
+    },
+    {
+      "id": "case-076",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 14,
+      "chapterTitle": "국적과 국민ㆍ해외동포",
+      "chapterOrder": 76,
+      "title": "튀니지와 모로코에서의 프랑스 국적령 사건",
+      "originalTitle": "Nationality Decrees Issued in Tunis and Morocco",
+      "year": 1923,
+      "yearLabel": "1923",
+      "court": "상설국제사법재판소(PCIJ, 권고적 의견)",
+      "keywords": [
+        "국내관할사항의 상대성",
+        "국적과 국제적 의무"
+      ],
+      "summary": "국내관할사항의 상대성 · 국적과 국제적 의무",
+      "issues": [
+        "국내관할사항의 상대성",
+        "국적과 국제적 의무"
+      ],
+      "facts": "프랑스의 튀니지·모로코 국적법령과 영국과의 조약상 이해관계가 국제문제가 되는지 다투어졌다.",
+      "holdings": [
+        "PCIJ는 국적이 전적으로 국내관할 사항인지 여부는 당시 국제법상 의무의 발달에 따라 달라질 수 있다고 보았다.",
+        "유보된 국내관할의 범위는 고정적이지 않음을 제시했다."
+      ],
+      "examSignificance": "국내관할사항의 상대성 / 국적과 국제적 의무의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/pcij-series-b"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-077",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 14,
+      "chapterTitle": "국적과 국민ㆍ해외동포",
+      "chapterOrder": 77,
+      "title": "노테봄 사건",
+      "originalTitle": "Nottebohm (Liechtenstein v. Guatemala)",
+      "year": 1955,
+      "yearLabel": "1955",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "국적의 대항력",
+        "진정한 연결"
+      ],
+      "summary": "국적의 대항력 · 진정한 연결",
+      "issues": [
+        "국적의 대항력",
+        "진정한 연결"
+      ],
+      "facts": "독일 출생의 노테봄이 리히텐슈타인 국적을 취득하자 리히텐슈타인이 과테말라에 대해 외교적 보호를 청구했다.",
+      "holdings": [
+        "ICJ는 해당 사안에서 리히텐슈타인 국적이 과테말라에 대해 외교적 보호의 근거로 대항될 수 없다고 보았다.",
+        "진정한 연결을 강조했지만 모든 국적취득의 일반적 유효요건으로 확대해서는 안 된다."
+      ],
+      "examSignificance": "국적의 대항력 / 진정한 연결의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "국제사법재판소 규정 제38조 제1항"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/18"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-078",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 14,
+      "chapterTitle": "국적과 국민ㆍ해외동포",
+      "chapterOrder": 78,
+      "title": "이란ㆍ미국 이중국적자의 지위",
+      "originalTitle": "Case No. A/18 (Iran–United States Claims Tribunal)",
+      "year": 1984,
+      "yearLabel": "1984",
+      "court": "이란·미국 청구권재판소",
+      "keywords": [
+        "이중국적자의 국제청구",
+        "우세·실효국적"
+      ],
+      "summary": "이중국적자의 국제청구 · 우세·실효국적",
+      "issues": [
+        "이중국적자의 국제청구",
+        "우세·실효국적"
+      ],
+      "facts": "이란·미국 이중국적자가 청구권재판소에 청구할 자격이 있는지 문제 되었다.",
+      "holdings": [
+        "재판소는 관련 기간의 지배적·실효적 국적(dominant and effective nationality)을 기준으로 청구적격을 판단했다.",
+        "형식적 이중국적만으로 일률적 배제를 택하지 않았다."
+      ],
+      "examSignificance": "이중국적자의 국제청구 / 우세·실효국적의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://iusct.com/"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "정확한 판정문 링크 확인 필요",
+      "relatedIds": []
+    },
+    {
+      "id": "case-079",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 14,
+      "chapterTitle": "국적과 국민ㆍ해외동포",
+      "chapterOrder": 79,
+      "title": "중국적 재중동포의 국적",
+      "originalTitle": "",
+      "year": 2006,
+      "yearLabel": "2006",
+      "court": "대한민국 국내법원(사건 특정 필요)",
+      "keywords": [
+        "국적법 적용",
+        "해외동포의 법적 지위"
+      ],
+      "summary": "국적법 적용 · 해외동포의 법적 지위",
+      "issues": [
+        "국적법 적용",
+        "해외동포의 법적 지위"
+      ],
+      "facts": "중국 국적을 가진 재중동포의 대한민국 국적 취득 또는 보유 여부가 문제 된 2006년 국내판결로 제시되어 있다.",
+      "holdings": [
+        "해당 정보는 정확히 확인되지 않습니다. 구체적 국적 판단과 법원 사건번호는 원문 확인이 필요하다.",
+        "민족적 혈통과 법률상 국적의 구분이 학습 논점이다."
+      ],
+      "examSignificance": "【판시 미확인·일반론】 국적법 적용 / 해외동포의 법적 지위의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://glaw.scourt.go.kr/"
+        },
+        {
+          "label": "참고 출처 2 (판결문 여부 확인)",
+          "url": "https://search.ccourt.go.kr/"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "사건 특정·주문 검증 필요",
+      "verificationNote": "국내판결 특정 필요 / 표시된 링크는 개별 사건 판결문이 아닌 공식 검색사이트입니다.",
+      "relatedIds": []
+    },
+    {
+      "id": "case-080",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 14,
+      "chapterTitle": "국적과 국민ㆍ해외동포",
+      "chapterOrder": 80,
+      "title": "사할린 한인의 대한민국 국적",
+      "originalTitle": "",
+      "year": 2014,
+      "yearLabel": "2014",
+      "court": "대한민국 국내법원(사건 특정 필요)",
+      "keywords": [
+        "국적의 계속성",
+        "재외한인의 신분"
+      ],
+      "summary": "국적의 계속성 · 재외한인의 신분",
+      "issues": [
+        "국적의 계속성",
+        "재외한인의 신분"
+      ],
+      "facts": "사할린 한인의 대한민국 국적 지위가 문제 된 2014년 국내판례이다.",
+      "holdings": [
+        "해당 정보는 정확히 확인되지 않습니다. 출생 시점·호적·국적승계에 관한 구체 판시는 원문 확인이 필요하다.",
+        "역사적 강제이주와 국내 국적법상 신분 판단을 구별한다(학습용 논점)."
+      ],
+      "examSignificance": "【판시 미확인·일반론】 국적의 계속성 / 재외한인의 신분의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://glaw.scourt.go.kr/"
+        },
+        {
+          "label": "참고 출처 2 (판결문 여부 확인)",
+          "url": "https://search.ccourt.go.kr/"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "사건 특정·주문 검증 필요",
+      "verificationNote": "국내판결 특정 필요 / 표시된 링크는 개별 사건 판결문이 아닌 공식 검색사이트입니다.",
+      "relatedIds": []
+    },
+    {
+      "id": "case-081",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 14,
+      "chapterTitle": "국적과 국민ㆍ해외동포",
+      "chapterOrder": 81,
+      "title": "재외동포법의 적용대상 차별",
+      "originalTitle": "",
+      "year": 2001,
+      "yearLabel": "2001",
+      "court": "대한민국 헌법재판소",
+      "keywords": [
+        "재외동포 사이의 평등",
+        "재외동포 개념"
+      ],
+      "summary": "재외동포 사이의 평등 · 재외동포 개념",
+      "issues": [
+        "재외동포 사이의 평등",
+        "재외동포 개념"
+      ],
+      "facts": "재외동포의 출신 지역 또는 국적취득 경위에 따라 재외동포법의 혜택을 달리한 제도가 심사되었다.",
+      "holdings": [
+        "헌법재판소는 중국·구소련 지역 동포를 불리하게 취급한 관련 정의규정이 평등원칙에 어긋난다고 판단했다.",
+        "법령의 인적 적용범위 차별은 합리적 이유의 유무를 중심으로 심사한다."
+      ],
+      "examSignificance": "재외동포 사이의 평등 / 재외동포 개념의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "대한민국 헌법 제11조 제1항"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://glaw.scourt.go.kr/"
+        },
+        {
+          "label": "참고 출처 2 (판결문 여부 확인)",
+          "url": "https://search.ccourt.go.kr/"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "사건 특정·주문 검증 필요",
+      "verificationNote": "결정 사건번호 공식 원문 확인 필요 / 표시된 링크는 개별 사건 판결문이 아닌 공식 검색사이트입니다.",
+      "relatedIds": []
+    },
+    {
+      "id": "case-082",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 15,
+      "chapterTitle": "국제인권법",
+      "chapterOrder": 82,
+      "title": "쇠링(Soering) 사건",
+      "originalTitle": "Soering v. United Kingdom",
+      "year": 1989,
+      "yearLabel": "1989",
+      "court": "유럽인권재판소(ECtHR)",
+      "keywords": [
+        "송환·인도와 비인도적 처우",
+        "사형수 현상"
+      ],
+      "summary": "송환·인도와 비인도적 처우 · 사형수 현상",
+      "issues": [
+        "송환·인도와 비인도적 처우",
+        "사형수 현상"
+      ],
+      "facts": "영국이 미국 버지니아주에서 사형에 처할 수 있는 범죄혐의자 쇠링을 인도하려 하자 인도 시 처우가 문제 되었다.",
+      "holdings": [
+        "재판소는 사형선고 후 장기간 집행대기 상태(death row phenomenon)의 구체적 위험이 비인도적 처우 금지에 위배될 수 있다고 보았다.",
+        "영토 밖에서 발생할 처우라도 인도 결정국의 인권협약상 책임이 문제 될 수 있다."
+      ],
+      "examSignificance": "송환·인도와 비인도적 처우 / 사형수 현상의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "유럽인권협약 제3조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://hudoc.echr.coe.int/eng?i=001-57619"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "사용자 제공 제목 S?ring을 Soering으로 정규화",
+      "relatedIds": []
+    },
+    {
+      "id": "case-083",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 15,
+      "chapterTitle": "국제인권법",
+      "chapterOrder": 83,
+      "title": "양심적 병역거부",
+      "originalTitle": "",
+      "year": 2007,
+      "yearLabel": "2007",
+      "court": "유엔 자유권규약위원회 또는 국내판결(사건 특정 필요)",
+      "keywords": [
+        "양심·종교 자유",
+        "병역의무와 인권"
+      ],
+      "summary": "양심·종교 자유 · 병역의무와 인권",
+      "issues": [
+        "양심·종교 자유",
+        "병역의무와 인권"
+      ],
+      "facts": "2007년 양심적 병역거부 관련 국제인권 판단을 지칭하는 것으로 보인다.",
+      "holdings": [
+        "해당 정보는 정확히 확인되지 않습니다. 특정 개인통보 사건명과 판단연도 확인이 필요하다.",
+        "양심적 병역거부를 사상·양심·종교 자유와 형사처벌의 비례성 관점에서 검토한다(학습용 논점)."
+      ],
+      "examSignificance": "【판시 미확인·일반론】 양심·종교 자유 / 병역의무와 인권의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "시민적 및 정치적 권리에 관한 국제규약 제18조"
+      ],
+      "sources": [],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "사건 특정·주문 검증 필요",
+      "verificationNote": "원결정 사건명 확인 필요",
+      "relatedIds": []
+    },
+    {
+      "id": "case-084",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 15,
+      "chapterTitle": "국제인권법",
+      "chapterOrder": 84,
+      "title": "법 앞의 평등의 적용 범위",
+      "originalTitle": "S. W. M. Broeks v. the Netherlands",
+      "year": 1987,
+      "yearLabel": "1987",
+      "court": "유엔 자유권규약위원회(Human Rights Committee)",
+      "keywords": [
+        "자유권규약 제26조의 독립적 적용범위",
+        "사회보장 입법에 대한 평등원칙의 적용"
+      ],
+      "summary": "자유권규약 제26조의 독립적 적용범위 · 사회보장 입법에 대한 평등원칙의 적용",
+      "issues": [
+        "자유권규약 제26조의 독립적 적용범위",
+        "사회보장 입법에 대한 평등원칙의 적용"
+      ],
+      "facts": "네덜란드 실업급여법의 기혼 여성에 대한 급여 요건이 남성과 달라 성차별 논란이 발생했다.",
+      "holdings": [
+        "자유권규약 제26조의 평등보호는 규약에 명시된 실체적 권리의 영역에만 국한되지 않는다고 판단했다.",
+        "국가가 사회보장 제도를 도입한 경우 관련 법령 역시 제26조의 차별금지 의무를 준수해야 한다."
+      ],
+      "examSignificance": "자유권규약 제26조의 독립적 적용범위 / 사회보장 입법에 대한 평등원칙의 적용을 구체적 사실관계와 판시를 연결해 설명한다.",
+      "legalBases": [
+        "시민적 및 정치적 권리에 관한 국제규약 제26조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://juris.ohchr.org/casedetails/653/en-US"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "공식 1차 판정자료로 사건 특정 및 핵심 취지 확인",
+      "verificationNote": "1987년 Broeks 사건으로 식별하였으나 책의 원문 대조 권장.",
+      "relatedIds": []
+    },
+    {
+      "id": "case-085",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 15,
+      "chapterTitle": "국제인권법",
+      "chapterOrder": 85,
+      "title": "구 식민지 출신 군인에 대한 연금차별",
+      "originalTitle": "Ibrahima Gueye et al. v. France",
+      "year": 1989,
+      "yearLabel": "1989",
+      "court": "유엔 자유권규약위원회(Human Rights Committee)",
+      "keywords": [
+        "퇴역군인 연금의 국적에 따른 차별",
+        "객관적·합리적 차별 정당화 사유"
+      ],
+      "summary": "퇴역군인 연금의 국적에 따른 차별 · 객관적·합리적 차별 정당화 사유",
+      "issues": [
+        "퇴역군인 연금의 국적에 따른 차별",
+        "객관적·합리적 차별 정당화 사유"
+      ],
+      "facts": "프랑스군에서 복무했던 세네갈 출신 퇴역군인들이 독립 후 연금 동결 등으로 프랑스 국적 퇴역군인보다 불리한 처우를 받았다.",
+      "holdings": [
+        "국적의 차이를 이유로 한 연금 차별이 객관적이고 합리적으로 정당화되는지를 심사하였다.",
+        "해당 연금 차등은 자유권규약 제26조의 평등권에 위반된다고 판단하였다."
+      ],
+      "examSignificance": "퇴역군인 연금의 국적에 따른 차별 / 객관적·합리적 차별 정당화 사유을 구체적 사실관계와 판시를 연결해 설명한다.",
+      "legalBases": [
+        "시민적 및 정치적 권리에 관한 국제규약 제26조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://juris.ohchr.org/casedetails/676/en-US"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "공식 1차 판정자료로 사건 특정 및 핵심 취지 확인",
+      "verificationNote": "유엔 자유권규약위원회 통보 196/1985, 1989년 결정.",
+      "relatedIds": []
+    },
+    {
+      "id": "case-086",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 15,
+      "chapterTitle": "국제인권법",
+      "chapterOrder": 86,
+      "title": "난민지위 인정의 요건",
+      "originalTitle": "",
+      "year": 2012,
+      "yearLabel": "2012",
+      "court": "대한민국 국내법원(사건 특정 필요)",
+      "keywords": [
+        "난민 정의",
+        "박해의 개연성"
+      ],
+      "summary": "난민 정의 · 박해의 개연성",
+      "issues": [
+        "난민 정의",
+        "박해의 개연성"
+      ],
+      "facts": "2012년 난민지위 인정요건에 관한 국내판결에서 박해 위험의 입증 등이 문제 된 것으로 제시되어 있다.",
+      "holdings": [
+        "해당 정보는 정확히 확인되지 않습니다. 특정 국가·신청 사유·판시를 단정하지 않는다.",
+        "난민협약상 박해의 충분한 근거 있는 공포와 보호 부재를 구분한다(학습용 논점)."
+      ],
+      "examSignificance": "【판시 미확인·일반론】 난민 정의 / 박해의 개연성의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "1951년 난민의 지위에 관한 협약 제1조 A(2)"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://glaw.scourt.go.kr/"
+        },
+        {
+          "label": "참고 출처 2 (판결문 여부 확인)",
+          "url": "https://search.ccourt.go.kr/"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "사건 특정·주문 검증 필요",
+      "verificationNote": "국내판결 특정 필요 / 표시된 링크는 개별 사건 판결문이 아닌 공식 검색사이트입니다.",
+      "relatedIds": []
+    },
+    {
+      "id": "case-087",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 16,
+      "chapterTitle": "국제형사법",
+      "chapterOrder": 87,
+      "title": "뉘른베르크 재판",
+      "originalTitle": "International Military Tribunal (Nuremberg Judgment)",
+      "year": 1946,
+      "yearLabel": "1946",
+      "court": "국제군사재판소(IMT)",
+      "keywords": [
+        "개인의 국제형사책임",
+        "상관명령과 공직 면책"
+      ],
+      "summary": "개인의 국제형사책임 · 상관명령과 공직 면책",
+      "issues": [
+        "개인의 국제형사책임",
+        "상관명령과 공직 면책"
+      ],
+      "facts": "연합국이 독일 나치 정권 주요 지도부를 평화에 대한 죄·전쟁범죄·인도에 반한 죄로 기소했다.",
+      "holdings": [
+        "재판소는 국제법상 범죄를 행한 개인도 국제형사책임을 부담한다고 판단했다.",
+        "공직·국가명령에 따른 행위가 당연한 면책사유가 아니라는 원칙을 확립했다."
+      ],
+      "examSignificance": "개인의 국제형사책임 / 상관명령과 공직 면책의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "뉘른베르크 국제군사재판소 헌장 제6조·제7조·제8조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://avalon.law.yale.edu/imt/imtconst.asp"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "판결 원문 링크 추가 가능",
+      "relatedIds": []
+    },
+    {
+      "id": "case-088",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 16,
+      "chapterTitle": "국제형사법",
+      "chapterOrder": 88,
+      "title": "Radislav Krstic 장군에 대한 처벌",
+      "originalTitle": "Prosecutor v. Radislav Krstić",
+      "year": 2001,
+      "yearLabel": "2001",
+      "court": "구유고국제형사재판소(ICTY)",
+      "keywords": [
+        "집단살해의 특별한 고의",
+        "군 지휘관의 참여형태"
+      ],
+      "summary": "집단살해의 특별한 고의 · 군 지휘관의 참여형태",
+      "issues": [
+        "집단살해의 특별한 고의",
+        "군 지휘관의 참여형태"
+      ],
+      "facts": "스레브레니차에서 보스니아 무슬림 주민이 대량 학살된 사건에 관해 군 지휘관 크르스티치가 기소되었다.",
+      "holdings": [
+        "ICTY 2001년 1심은 스레브레니차 학살의 집단살해 성격과 크르스티치의 책임을 판단했다.",
+        "2004년 항소심은 그의 책임형태를 제노사이드 방조 등으로 조정했다."
+      ],
+      "examSignificance": "집단살해의 특별한 고의 / 군 지휘관의 참여형태의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "ICTY 규정 제4조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icty.org/case/krstic/4"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "2001 1심과 2004 항소심 구별",
+      "relatedIds": []
+    },
+    {
+      "id": "case-089",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 16,
+      "chapterTitle": "국제형사법",
+      "chapterOrder": 89,
+      "title": "Jean-Paul Akayesu 시장에 대한 처벌",
+      "originalTitle": "Prosecutor v. Jean-Paul Akayesu",
+      "year": 1998,
+      "yearLabel": "1998",
+      "court": "르완다국제형사재판소(ICTR)",
+      "keywords": [
+        "집단살해의 구성요건",
+        "성폭력과 집단살해"
+      ],
+      "summary": "집단살해의 구성요건 · 성폭력과 집단살해",
+      "issues": [
+        "집단살해의 구성요건",
+        "성폭력과 집단살해"
+      ],
+      "facts": "르완다 타바 지역 시장 아카예수가 투치족 주민에 대한 폭력과 성폭력 등 범죄로 기소되었다.",
+      "holdings": [
+        "ICTR는 집단살해죄의 구체적 요소와 특별한 고의를 심사해 유죄를 인정했다.",
+        "성폭력이 집단을 파괴하려는 의도로 행해진 경우 집단살해의 수단이 될 수 있다고 보았다."
+      ],
+      "examSignificance": "집단살해의 구성요건 / 성폭력과 집단살해의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "ICTR 규정 제2조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://unictr.irmct.org/en/cases/ictr-96-4"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-090",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 16,
+      "chapterTitle": "국제형사법",
+      "chapterOrder": 90,
+      "title": "프랑스-지부티 형사사법공조사건",
+      "originalTitle": "Certain Questions of Mutual Assistance in Criminal Matters (Djibouti v. France)",
+      "year": 2008,
+      "yearLabel": "2008",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "형사사법공조 조약",
+        "외국 고위공직자 면제"
+      ],
+      "summary": "형사사법공조 조약 · 외국 고위공직자 면제",
+      "issues": [
+        "형사사법공조 조약",
+        "외국 고위공직자 면제"
+      ],
+      "facts": "프랑스에서 진행된 형사수사 관련 사법공조 요청과 지부티 대통령 등의 소환 문제가 분쟁이 되었다.",
+      "holdings": [
+        "ICJ는 프랑스가 일부 사법공조 거절의 이유를 고지하지 않은 것은 관련 협약상 의무 위반이라고 판단했다.",
+        "그 밖의 지부티 주장에 대해서는 재판관할·증명 여부를 개별적으로 심사했다."
+      ],
+      "examSignificance": "형사사법공조 조약 / 외국 고위공직자 면제의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/136"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "개별 양자협약의 정확한 조문 추가 확인 필요",
+      "relatedIds": []
+    },
+    {
+      "id": "case-091",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 16,
+      "chapterTitle": "국제형사법",
+      "chapterOrder": 91,
+      "title": "ICC 아프가니스탄 전범 조사 개시",
+      "originalTitle": "Situation in the Islamic Republic of Afghanistan (ICC-02/17)",
+      "year": 2020,
+      "yearLabel": "2020",
+      "court": "국제형사재판소(ICC) 항소부",
+      "keywords": [
+        "ICC 수사 개시의 기준",
+        "ICC 관할과 보충성"
+      ],
+      "summary": "ICC 수사 개시의 기준 · ICC 관할과 보충성",
+      "issues": [
+        "ICC 수사 개시의 기준",
+        "ICC 관할과 보충성"
+      ],
+      "facts": "아프가니스탄에서 탈레반·정부군·미군 관련 혐의 등을 수사할 수 있는지가 문제 되었다.",
+      "holdings": [
+        "ICC 항소부는 2020년 검사의 아프가니스탄 상황 수사 개시를 허가했다.",
+        "이는 특정 피고인의 유죄판결이 아니라 수사 개시 허가 단계의 결정이다."
+      ],
+      "examSignificance": "ICC 수사 개시의 기준 / ICC 관할과 보충성의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "국제형사재판소 로마규정 제15조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icc-cpi.int/afghanistan"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-092",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제경제법",
+      "category": "국제경제법",
+      "subsection": "판례",
+      "chapter": 17,
+      "chapterTitle": "국제경제법",
+      "chapterOrder": 92,
+      "title": "한국산 반도체 상계관세 부과",
+      "originalTitle": "United States — Countervailing Duty Investigation on Dynamic Random Access Memory Semiconductors (DRAMS) from Korea (DS296)",
+      "year": 2005,
+      "yearLabel": "2005",
+      "court": "WTO 패널·상소기구",
+      "keywords": [
+        "정부의 위임·지시",
+        "재정적 기여와 보조금"
+      ],
+      "summary": "정부의 위임·지시 · 재정적 기여와 보조금",
+      "issues": [
+        "정부의 위임·지시",
+        "재정적 기여와 보조금"
+      ],
+      "facts": "미국이 한국산 D램에 상계관세를 부과하면서 정부의 금융기관 개입·보조금 인정 및 손해판정을 다투었다.",
+      "holdings": [
+        "WTO는 정부의 위임·지시와 민간기관의 행위를 보조금으로 귀속시키는 데 필요한 증거·법적 기준을 검토했다.",
+        "미국의 일부 판단에 WTO 보조금협정 위반이 인정되었다."
+      ],
+      "examSignificance": "정부의 위임·지시 / 재정적 기여와 보조금의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "보조금 및 상계조치에 관한 협정 제1.1조 (a)(1)(iv)"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds296_e.htm"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-093",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제경제법",
+      "category": "국제경제법",
+      "subsection": "판례",
+      "chapter": 17,
+      "chapterTitle": "국제경제법",
+      "chapterOrder": 93,
+      "title": "미국 제로잉 제도",
+      "originalTitle": "United States — Laws, Regulations and Methodology for Calculating Dumping Margins (Zeroing) (DS294)",
+      "year": 2007,
+      "yearLabel": "2007",
+      "court": "WTO 패널·상소기구",
+      "keywords": [
+        "제로잉의 덤핑마진 왜곡",
+        "반덤핑협정의 비교방식"
+      ],
+      "summary": "제로잉의 덤핑마진 왜곡 · 반덤핑협정의 비교방식",
+      "issues": [
+        "제로잉의 덤핑마진 왜곡",
+        "반덤핑협정의 비교방식"
+      ],
+      "facts": "미국 반덤핑 조사·재심에서 덤핑이 없는 거래를 0으로 처리하는 제로잉 방식이 다투어졌다.",
+      "holdings": [
+        "WTO 상소기구는 가중평균 대 가중평균 비교에서 제로잉이 반덤핑협정 제2.4.2조에 위반된다고 판단했다.",
+        "일부 행정재심의 제로잉도 반덤핑협정 제9.3조 및 GATT 제VI:2조에 위반된다고 판단했다."
+      ],
+      "examSignificance": "제로잉의 덤핑마진 왜곡 / 반덤핑협정의 비교방식의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "반덤핑협정 제2.4.2조·제9.3조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds294_e.htm"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "원목록 2007과 WTO DS294 보고서 채택연도 2006 상이; 확인 필요",
+      "relatedIds": []
+    },
+    {
+      "id": "case-094",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제경제법",
+      "category": "국제경제법",
+      "subsection": "판례",
+      "chapter": 17,
+      "chapterTitle": "국제경제법",
+      "chapterOrder": 94,
+      "title": "미국 인터넷 사행성 산업 제한조치",
+      "originalTitle": "United States — Measures Affecting the Cross-Border Supply of Gambling and Betting Services (DS285)",
+      "year": 2005,
+      "yearLabel": "2005",
+      "court": "WTO 패널·상소기구",
+      "keywords": [
+        "GATS 시장접근",
+        "공중도덕 예외와 두문(chapeau)"
+      ],
+      "summary": "GATS 시장접근 · 공중도덕 예외와 두문(chapeau)",
+      "issues": [
+        "GATS 시장접근",
+        "공중도덕 예외와 두문(chapeau)"
+      ],
+      "facts": "앤티가바부다가 미국의 인터넷 도박서비스 원격 제공 금지조치를 GATS 위반으로 제소했다.",
+      "holdings": [
+        "상소기구는 미국의 서비스시장접근 양허와 GATS 제16조 위반을 검토했다.",
+        "공중도덕 보호 예외를 원칙상 인정하면서도 해당 예외의 자의적·부당한 차별 금지 요건 충족 여부를 문제 삼았다."
+      ],
+      "examSignificance": "GATS 시장접근 / 공중도덕 예외와 두문(chapeau)의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "서비스무역에 관한 일반협정 제16조·제14조 (a)"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds285_e.htm"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-095",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제경제법",
+      "category": "국제경제법",
+      "subsection": "판례",
+      "chapter": 17,
+      "chapterTitle": "국제경제법",
+      "chapterOrder": 95,
+      "title": "중국 지식재산권 분쟁",
+      "originalTitle": "China — Measures Affecting the Protection and Enforcement of Intellectual Property Rights (DS362)",
+      "year": 2009,
+      "yearLabel": "2009",
+      "court": "WTO 패널",
+      "keywords": [
+        "TRIPS 집행의무",
+        "형사적 구제와 저작권 보호"
+      ],
+      "summary": "TRIPS 집행의무 · 형사적 구제와 저작권 보호",
+      "issues": [
+        "TRIPS 집행의무",
+        "형사적 구제와 저작권 보호"
+      ],
+      "facts": "미국이 중국의 상표·저작권 침해에 대한 형사처벌 문턱과 압수물 처리, 저작권 보호 제한 등을 다투었다.",
+      "holdings": [
+        "패널은 지식재산권 집행절차와 저작권 보호의 TRIPS 협정 적합성을 쟁점별로 판단했다.",
+        "미국의 모든 주장에 일률적으로 동의하지 않고 일부 조치 위반을 인정했다."
+      ],
+      "examSignificance": "TRIPS 집행의무 / 형사적 구제와 저작권 보호의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "TRIPS 협정 제41조·제61조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds362_e.htm"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-096",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제경제법",
+      "category": "국제경제법",
+      "subsection": "판례",
+      "chapter": 17,
+      "chapterTitle": "국제경제법",
+      "chapterOrder": 96,
+      "title": "미국 원산지 표시제도",
+      "originalTitle": "United States — Certain Country of Origin Labelling (COOL) Requirements (DS384/DS386)",
+      "year": 2012,
+      "yearLabel": "2012",
+      "court": "WTO 패널·상소기구",
+      "keywords": [
+        "TBT 내국민대우",
+        "원산지 표시제"
+      ],
+      "summary": "TBT 내국민대우 · 원산지 표시제",
+      "issues": [
+        "TBT 내국민대우",
+        "원산지 표시제"
+      ],
+      "facts": "미국이 쇠고기·돼지고기 원산지 표시를 위해 수입산 가축을 구분 관리하게 하자 캐나다·멕시코가 제소했다.",
+      "holdings": [
+        "WTO는 해당 원산지표시 제도가 수입 가축에 불리한 경쟁조건을 부과해 TBT 협정 제2.1조에 위반된다고 판단했다.",
+        "소비자정보 제공이라는 목적의 정당성과 수입품에 대한 차별적 효과를 구분했다."
+      ],
+      "examSignificance": "TBT 내국민대우 / 원산지 표시제의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "TBT 협정 제2.1조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds384_e.htm"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-097",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제경제법",
+      "category": "국제경제법",
+      "subsection": "판례",
+      "chapter": 17,
+      "chapterTitle": "국제경제법",
+      "chapterOrder": 97,
+      "title": "유럽연합 물개관련상품 수입제한",
+      "originalTitle": "European Communities — Measures Prohibiting the Importation and Marketing of Seal Products (DS400/DS401)",
+      "year": 2013,
+      "yearLabel": "2013",
+      "court": "WTO 패널·상소기구",
+      "keywords": [
+        "공중도덕 예외",
+        "TBT 기술규정의 정의"
+      ],
+      "summary": "공중도덕 예외 · TBT 기술규정의 정의",
+      "issues": [
+        "공중도덕 예외",
+        "TBT 기술규정의 정의"
+      ],
+      "facts": "EU가 물개제품의 수입·판매를 원칙 금지하면서 원주민 사냥 등 일부 예외를 허용하자 캐나다·노르웨이가 제소했다.",
+      "holdings": [
+        "WTO는 동물복지에 관한 공중도덕 보호가 GATT 제XX조 (a)의 목적에 해당할 수 있음을 인정했다.",
+        "다만 예외의 적용 방식에서 차별을 정당화할 수 있는지 GATT 제XX조 두문을 심사했다."
+      ],
+      "examSignificance": "공중도덕 예외 / TBT 기술규정의 정의의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "GATT 1994 제I조 제1항·제XX조 (a)"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds400_e.htm"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "2013 패널과 2014 상소판정 구별",
+      "relatedIds": []
+    },
+    {
+      "id": "case-098",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제경제법",
+      "category": "국제경제법",
+      "subsection": "판례",
+      "chapter": 17,
+      "chapterTitle": "국제경제법",
+      "chapterOrder": 98,
+      "title": "인도네시아 제지 분쟁",
+      "originalTitle": "Korea — Anti-Dumping Duties on Imports of Certain Paper from Indonesia (DS312)",
+      "year": 2005,
+      "yearLabel": "2005",
+      "court": "WTO 패널",
+      "keywords": [
+        "반덤핑 조사 개시·증거",
+        "공정한 비교와 손해판정"
+      ],
+      "summary": "반덤핑 조사 개시·증거 · 공정한 비교와 손해판정",
+      "issues": [
+        "반덤핑 조사 개시·증거",
+        "공정한 비교와 손해판정"
+      ],
+      "facts": "인도네시아가 한국의 자국산 종이제품 반덤핑관세와 조사절차를 다투었다.",
+      "holdings": [
+        "WTO 패널은 조사당국의 증거평가 및 개별 조사절차의 반덤핑협정 적합성을 심사했다.",
+        "조사에서 필요한 절차보장과 덤핑·피해 판단을 개별 규정별로 검토했다."
+      ],
+      "examSignificance": "반덤핑 조사 개시·증거 / 공정한 비교와 손해판정의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "반덤핑협정 제2조·제3조·제6조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds312_e.htm"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-099",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제경제법",
+      "category": "국제경제법",
+      "subsection": "판례",
+      "chapter": 17,
+      "chapterTitle": "국제경제법",
+      "chapterOrder": 99,
+      "title": "White Industries 사건",
+      "originalTitle": "White Industries Australia Limited v. Republic of India",
+      "year": 2011,
+      "yearLabel": "2011",
+      "court": "UNCITRAL 투자중재",
+      "keywords": [
+        "사법지연과 투자보호",
+        "최혜국대우의 적용범위"
+      ],
+      "summary": "사법지연과 투자보호 · 최혜국대우의 적용범위",
+      "issues": [
+        "사법지연과 투자보호",
+        "최혜국대우의 적용범위"
+      ],
+      "facts": "호주 기업 화이트인더스트리가 인도에서 중재판정 집행이 장기간 지연되자 호주·인도 투자협정 위반을 주장했다.",
+      "holdings": [
+        "중재판정부는 사법절차의 장기 지연과 투자협정의 효과적 권리주장 보장 문제를 다루었다.",
+        "최혜국대우 조항에 따른 제3국 BIT 규정의 원용 등 투자협정 해석이 쟁점이 되었다."
+      ],
+      "examSignificance": "사법지연과 투자보호 / 최혜국대우의 적용범위의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "호주·인도 투자보장협정 관련 조항(정확한 번호 확인 필요)"
+      ],
+      "sources": [],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "중재판정 원문 공식 링크 확인 필요",
+      "relatedIds": []
+    },
+    {
+      "id": "case-100",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제경제법",
+      "category": "국제경제법",
+      "subsection": "판례",
+      "chapter": 17,
+      "chapterTitle": "국제경제법",
+      "chapterOrder": 100,
+      "title": "러시아 영토 통과 제한",
+      "originalTitle": "Russia — Measures Concerning Traffic in Transit (DS512)",
+      "year": 2019,
+      "yearLabel": "2019",
+      "court": "WTO 패널",
+      "keywords": [
+        "국가안보 예외",
+        "국제관계의 비상사태"
+      ],
+      "summary": "국가안보 예외 · 국제관계의 비상사태",
+      "issues": [
+        "국가안보 예외",
+        "국제관계의 비상사태"
+      ],
+      "facts": "러시아가 우크라이나산 물품의 육상 통과를 제한하자 우크라이나가 GATT의 통과자유 위반을 주장했다.",
+      "holdings": [
+        "WTO 패널은 국가안보 예외 조항에 관한 분쟁에서 일정한 심사가 가능하다고 판단했다.",
+        "국제관계의 비상사태 및 신의성실한 예외 원용 요건을 검토하여 러시아의 항변을 인정했다."
+      ],
+      "examSignificance": "국가안보 예외 / 국제관계의 비상사태의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "GATT 1994 제XXI조 (b)(iii)",
+        "GATT 1994 제V조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds512_e.htm"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-101",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 18,
+      "chapterTitle": "분쟁의 평화적 해결",
+      "chapterOrder": 101,
+      "title": "인터한델 사건",
+      "originalTitle": "Interhandel (Switzerland v. United States of America)",
+      "year": 1959,
+      "yearLabel": "1959",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "국내구제완료 원칙",
+        "국제재판의 수리가능성"
+      ],
+      "summary": "국내구제완료 원칙 · 국제재판의 수리가능성",
+      "issues": [
+        "국내구제완료 원칙",
+        "국제재판의 수리가능성"
+      ],
+      "facts": "미국이 전시 적산재산으로 취급한 자산에 대해 스위스가 제소했으나 미국 내 사법적 구제가 진행 중이었다.",
+      "holdings": [
+        "ICJ는 국내구제절차 완료의 원칙이 충족되지 않았다고 보아 청구를 각하했다.",
+        "국내구제완료는 외교적 보호 청구의 수리가능성에 관한 주요 규칙이다."
+      ],
+      "examSignificance": "국내구제완료 원칙 / 국제재판의 수리가능성의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/34"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-102",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 18,
+      "chapterTitle": "분쟁의 평화적 해결",
+      "chapterOrder": 102,
+      "title": "평화조약 해석에 관한 사건",
+      "originalTitle": "Interpretation of Peace Treaties with Bulgaria, Hungary and Romania",
+      "year": 1950,
+      "yearLabel": "1950",
+      "court": "국제사법재판소(ICJ, 권고적 의견)",
+      "keywords": [
+        "조약상 분쟁해결의무",
+        "분쟁해결기관의 구성"
+      ],
+      "summary": "조약상 분쟁해결의무 · 분쟁해결기관의 구성",
+      "issues": [
+        "조약상 분쟁해결의무",
+        "분쟁해결기관의 구성"
+      ],
+      "facts": "불가리아·헝가리·루마니아와 연합국 간 평화조약상 분쟁해결절차의 이행이 지체되었다.",
+      "holdings": [
+        "ICJ는 평화조약상 분쟁해결절차를 지킬 국제법상 의무를 확인했다.",
+        "후속 권고적 의견에서는 당사국이 임명하지 않은 중재인을 일방적으로 대체할 수 있는지 조약문언에 따라 제한했다."
+      ],
+      "examSignificance": "조약상 분쟁해결의무 / 분쟁해결기관의 구성의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/8"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "1950년 두 권고적 의견 구분",
+      "relatedIds": []
+    },
+    {
+      "id": "case-103",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 18,
+      "chapterTitle": "분쟁의 평화적 해결",
+      "chapterOrder": 103,
+      "title": "노르웨이 공채 사건",
+      "originalTitle": "Certain Norwegian Loans (France v. Norway)",
+      "year": 1957,
+      "yearLabel": "1957",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "선택조항 선언",
+        "상호주의와 유보"
+      ],
+      "summary": "선택조항 선언 · 상호주의와 유보",
+      "issues": [
+        "선택조항 선언",
+        "상호주의와 유보"
+      ],
+      "facts": "프랑스가 노르웨이 국채의 금화 지급조건 등을 둘러싸고 ICJ에 제소했다.",
+      "holdings": [
+        "ICJ는 노르웨이가 프랑스의 선택조항 선언에 포함된 국내관할 유보를 상호주의에 따라 원용할 수 있다고 보았다.",
+        "유보 내용과 관할 동의의 범위를 엄격히 검토했다."
+      ],
+      "examSignificance": "선택조항 선언 / 상호주의와 유보의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "국제사법재판소 규정 제36조 제2항·제3항"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/29"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-104",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 18,
+      "chapterTitle": "분쟁의 평화적 해결",
+      "chapterOrder": 104,
+      "title": "동티모르 사건",
+      "originalTitle": "East Timor (Portugal v. Australia)",
+      "year": 1995,
+      "yearLabel": "1995",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "Monetary Gold 원칙",
+        "제3국의 동의와 자결권"
+      ],
+      "summary": "Monetary Gold 원칙 · 제3국의 동의와 자결권",
+      "issues": [
+        "Monetary Gold 원칙",
+        "제3국의 동의와 자결권"
+      ],
+      "facts": "포르투갈이 호주의 인도네시아와의 동티모르 해역 자원개발 조약을 문제 삼았다.",
+      "holdings": [
+        "ICJ는 동티모르 주민의 자결권이 대세적 성격을 가진다는 점을 인정했다.",
+        "그러나 소송당사자가 아닌 인도네시아의 행위 적법성을 먼저 판단하지 않고는 본안을 판단할 수 없어 심리를 진행하지 못했다."
+      ],
+      "examSignificance": "Monetary Gold 원칙 / 제3국의 동의와 자결권의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/84"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-105",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 18,
+      "chapterTitle": "분쟁의 평화적 해결",
+      "chapterOrder": 105,
+      "title": "ICJ 재판사건 소송참가",
+      "originalTitle": "Application for Permission to Intervene in the Case concerning Territorial and Maritime Dispute (Nicaragua v. Colombia)",
+      "year": 2011,
+      "yearLabel": "2011",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "ICJ 소송참가 요건",
+        "법적 성격의 이익"
+      ],
+      "summary": "ICJ 소송참가 요건 · 법적 성격의 이익",
+      "issues": [
+        "ICJ 소송참가 요건",
+        "법적 성격의 이익"
+      ],
+      "facts": "코스타리카와 온두라스가 니카라과·콜롬비아의 해양분쟁에 이해관계를 이유로 소송참가를 신청했다.",
+      "holdings": [
+        "ICJ는 참가 신청국들이 판결에 의해 영향을 받을 법적 성격의 이익을 충분히 입증했는지 심사했다.",
+        "제62조 참가가 본안의 당사국 가입과 동일하지 않음을 구분했다."
+      ],
+      "examSignificance": "ICJ 소송참가 요건 / 법적 성격의 이익의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "국제사법재판소 규정 제62조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/124"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "2011년 코스타리카·온두라스 참가판결 검토",
+      "relatedIds": []
+    },
+    {
+      "id": "case-106",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 18,
+      "chapterTitle": "분쟁의 평화적 해결",
+      "chapterOrder": 106,
+      "title": "LaGrand 사건",
+      "originalTitle": "LaGrand (Germany v. United States of America)",
+      "year": 2001,
+      "yearLabel": "2001",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "영사통지권의 개인적 성격",
+        "잠정조치의 구속력"
+      ],
+      "summary": "영사통지권의 개인적 성격 · 잠정조치의 구속력",
+      "issues": [
+        "영사통지권의 개인적 성격",
+        "잠정조치의 구속력"
+      ],
+      "facts": "미국에서 독일인 형제 라그랑이 영사통지 없이 사형절차를 진행했고 ICJ 잠정조치 이후에도 형이 집행되었다.",
+      "holdings": [
+        "ICJ는 영사관계협약 제36조가 개인에게도 권리를 부여한다고 보았다.",
+        "ICJ가 명한 잠정조치의 법적 구속력을 확인했다."
+      ],
+      "examSignificance": "영사통지권의 개인적 성격 / 잠정조치의 구속력의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "영사관계에 관한 비엔나협약 제36조",
+        "국제사법재판소 규정 제41조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/104"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-107",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 18,
+      "chapterTitle": "분쟁의 평화적 해결",
+      "chapterOrder": 107,
+      "title": "차고스 군도 분쟁",
+      "originalTitle": "Legal Consequences of the Separation of the Chagos Archipelago from Mauritius in 1965",
+      "year": 2019,
+      "yearLabel": "2019",
+      "court": "국제사법재판소(ICJ, 권고적 의견)",
+      "keywords": [
+        "탈식민화와 자결권",
+        "권고적 의견과 국가의 의무"
+      ],
+      "summary": "탈식민화와 자결권 · 권고적 의견과 국가의 의무",
+      "issues": [
+        "탈식민화와 자결권",
+        "권고적 의견과 국가의 의무"
+      ],
+      "facts": "영국이 모리셔스 독립 이전 차고스 군도를 분리한 조치의 국제법상 효과가 문제 되었다.",
+      "holdings": [
+        "ICJ는 모리셔스의 탈식민화가 적법하게 완료되지 않았다고 보았다.",
+        "영국은 차고스 군도 통치를 가능한 한 신속하게 종료할 의무가 있다고 밝혔다."
+      ],
+      "examSignificance": "탈식민화와 자결권 / 권고적 의견과 국가의 의무의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "유엔총회 결의 1514(XV)"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/169"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
       "id": "law-case-nicaragua-1986",
       "type": "case",
       "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 19,
+      "chapterTitle": "국제사회의 평화와 안전보장",
+      "chapterOrder": 108,
       "title": "니카라과 사건",
       "originalTitle": "Military and Paramilitary Activities in and against Nicaragua (Nicaragua v. United States of America)",
       "year": 1986,
-      "court": "ICJ",
-      "decisionDate": "1986-06-27",
+      "yearLabel": "1986",
+      "court": "국제사법재판소(ICJ)",
       "keywords": [
-        "무력사용금지",
-        "불간섭원칙",
-        "집단적 자위권",
-        "국제관습법"
+        "무력사용금지와 불간섭",
+        "실효적 통제 기준"
       ],
-      "summary": "무력사용금지, 불간섭원칙 및 집단적 자위권의 요건에 관한 ICJ의 주요 판결.",
+      "summary": "무력사용금지와 불간섭 · 실효적 통제 기준",
       "issues": [
-        "무력사용금지원칙의 국제관습법적 성격",
-        "국내문제에 대한 강압적 간섭의 위법성",
-        "집단적 자위권의 발동 요건"
+        "무력사용금지와 불간섭",
+        "실효적 통제 기준"
       ],
+      "facts": "미국의 니카라과 반정부 무장세력 지원과 항만 기뢰부설 등 행위가 다투어졌다.",
       "holdings": [
-        "조약규범과 국제관습법은 별개로 존재할 수 있다.",
-        "반군에 대한 훈련과 무장 등 지원은 불간섭원칙 위반이 될 수 있다.",
-        "미국이 주장한 집단적 자위권의 정당화는 인정되지 않았다."
+        "ICJ는 무력사용금지·불간섭의 관습국제법상 의무를 확인했다.",
+        "반군 지원행위의 국가귀속에 관하여 실효적 통제(effective control) 기준을 적용하고 미국의 위반을 인정했다."
       ],
+      "examSignificance": "무력사용금지와 불간섭 / 실효적 통제 기준의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
       "legalBases": [
-        "UN Charter Article 2(4)",
-        "UN Charter Article 51",
-        "Customary International Law"
+        "유엔헌장 제2조 제4항·제51조"
       ],
-      "content": "ICJ는 미국의 니카라과에 대한 군사적·준군사적 활동에 관하여 무력사용금지, 불간섭원칙, 주권침해 및 집단적 자위권의 문제를 검토하였다.",
-      "examPoints": [
-        "무력사용과 무력공격의 구별",
-        "관습법과 조약법의 병존",
-        "불간섭원칙 위반의 판단"
-      ],
-      "relatedIds": [],
-      "verified": true,
       "sources": [
         {
           "label": "ICJ Judgment, Merits, 27 June 1986",
           "url": "https://www.icj-cij.org/case/70"
+        },
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/70"
         }
-      ]
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": [],
+      "decisionDate": "1986-06-27"
+    },
+    {
+      "id": "case-109",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 19,
+      "chapterTitle": "국제사회의 평화와 안전보장",
+      "chapterOrder": 109,
+      "title": "이란 석유생산 시설물 공격 사건",
+      "originalTitle": "Oil Platforms (Islamic Republic of Iran v. United States of America)",
+      "year": 2003,
+      "yearLabel": "2003",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "정당방위의 필요성·비례성",
+        "조약상 청구와 무력사용법의 구별"
+      ],
+      "summary": "정당방위의 필요성·비례성 · 조약상 청구와 무력사용법의 구별",
+      "issues": [
+        "정당방위의 필요성·비례성",
+        "조약상 청구와 무력사용법의 구별"
+      ],
+      "facts": "미국이 페르시아만의 이란 석유플랫폼을 공격했고 이란은 양국 우호조약 위반을 주장했다.",
+      "holdings": [
+        "ICJ는 해당 공격이 정당방위의 필요성·비례성 요건을 충족하지 못한다고 판단했다.",
+        "그러나 재판관할 근거인 우호조약상 통상자유 위반 청구는 별도로 심사해 이란의 청구를 인용하지 않았다."
+      ],
+      "examSignificance": "정당방위의 필요성·비례성 / 조약상 청구와 무력사용법의 구별의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "유엔헌장 제51조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/90"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-110",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 19,
+      "chapterTitle": "국제사회의 평화와 안전보장",
+      "chapterOrder": 110,
+      "title": "핵무기의 위협 및 사용",
+      "originalTitle": "Legality of the Threat or Use of Nuclear Weapons",
+      "year": 1996,
+      "yearLabel": "1996",
+      "court": "국제사법재판소(ICJ, 권고적 의견)",
+      "keywords": [
+        "핵무기와 국제인도법",
+        "핵군축 협상의무"
+      ],
+      "summary": "핵무기와 국제인도법 · 핵군축 협상의무",
+      "issues": [
+        "핵무기와 국제인도법",
+        "핵군축 협상의무"
+      ],
+      "facts": "유엔총회가 핵무기 위협·사용의 국제법상 적법성에 대한 권고적 의견을 요청했다.",
+      "holdings": [
+        "ICJ는 핵무기 위협·사용도 유엔헌장과 국제인도법 원칙의 적용을 받는다고 밝혔다.",
+        "국가의 생존이 걸린 극단적 자위상황에서 적법 여부에 대해 결정적 결론을 내리지 못했다고 하였으며 핵군축 협상 의무를 확인했다."
+      ],
+      "examSignificance": "핵무기와 국제인도법 / 핵군축 협상의무의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "유엔헌장 제2조 제4항·제51조",
+        "핵확산금지조약 제6조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/95"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-111",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 19,
+      "chapterTitle": "국제사회의 평화와 안전보장",
+      "chapterOrder": 111,
+      "title": "유엔 일부 경비 부담 문제",
+      "originalTitle": "Certain Expenses of the United Nations (Article 17, paragraph 2, of the Charter)",
+      "year": 1962,
+      "yearLabel": "1962",
+      "court": "국제사법재판소(ICJ, 권고적 의견)",
+      "keywords": [
+        "평화유지활동 비용",
+        "유엔 기관의 권한"
+      ],
+      "summary": "평화유지활동 비용 · 유엔 기관의 권한",
+      "issues": [
+        "평화유지활동 비용",
+        "유엔 기관의 권한"
+      ],
+      "facts": "유엔의 콩고 및 중동 평화유지활동 비용을 유엔 예산으로 분담시킬 수 있는지 다투어졌다.",
+      "holdings": [
+        "ICJ는 해당 평화유지활동 관련 비용이 헌장 제17조 제2항의 유엔 경비에 해당한다고 판단했다.",
+        "유엔의 목적과 기관 권한에 비추어 비용의 법적 성격을 평가했다."
+      ],
+      "examSignificance": "평화유지활동 비용 / 유엔 기관의 권한의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "유엔헌장 제17조 제2항"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/49"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-112",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 19,
+      "chapterTitle": "국제사회의 평화와 안전보장",
+      "chapterOrder": 112,
+      "title": "팔레스타인 점령지역에서 이스라엘의 장벽 건설 사건",
+      "originalTitle": "Legal Consequences of the Construction of a Wall in the Occupied Palestinian Territory",
+      "year": 2004,
+      "yearLabel": "2004",
+      "court": "국제사법재판소(ICJ, 권고적 의견)",
+      "keywords": [
+        "점령지 자결권과 인도법",
+        "위법상황 불승인 의무"
+      ],
+      "summary": "점령지 자결권과 인도법 · 위법상황 불승인 의무",
+      "issues": [
+        "점령지 자결권과 인도법",
+        "위법상황 불승인 의무"
+      ],
+      "facts": "이스라엘의 점령 팔레스타인 영토 장벽 건설이 주민의 자결권과 국제인도·인권법상 의무에 미치는 영향이 문제 되었다.",
+      "holdings": [
+        "ICJ는 점령지 내 장벽 및 관련 체제의 위법성을 지적하고 철거·배상 의무를 밝혔다.",
+        "타국은 위법한 상황을 승인·지원하지 않을 의무가 있다고 보았다."
+      ],
+      "examSignificance": "점령지 자결권과 인도법 / 위법상황 불승인 의무의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "제네바 제4협약 제49조 제6항",
+        "시민적 및 정치적 권리에 관한 국제규약 제12조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/131"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-113",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 19,
+      "chapterTitle": "국제사회의 평화와 안전보장",
+      "chapterOrder": 113,
+      "title": "로커비 사건",
+      "originalTitle": "Questions of Interpretation and Application of the 1971 Montreal Convention arising from the Aerial Incident at Lockerbie (Libyan Arab Jamahiriya v. United Kingdom; Libyan Arab Jamahiriya v. United States of America)",
+      "year": 1998,
+      "yearLabel": "1998",
+      "court": "국제사법재판소(ICJ)",
+      "keywords": [
+        "안보리 결의와 조약의 우선순위",
+        "국제재판의 선결적 항변"
+      ],
+      "summary": "안보리 결의와 조약의 우선순위 · 국제재판의 선결적 항변",
+      "issues": [
+        "안보리 결의와 조약의 우선순위",
+        "국제재판의 선결적 항변"
+      ],
+      "facts": "로커비 항공기 폭파 사건 관련 피의자 인도요구와 몬트리올협약상 분쟁해결 및 안보리 결의의 관계가 다투어졌다.",
+      "holdings": [
+        "ICJ는 1998년 선결적 항변 판결에서 몬트리올협약에 기초한 관할을 인정하고 소송의 일부 청구를 수리 가능하다고 보았다.",
+        "안보리 결의의 우선성 문제는 1992년 잠정조치 단계와 1998년 선결적 항변 판단을 구분해야 한다."
+      ],
+      "examSignificance": "안보리 결의와 조약의 우선순위 / 국제재판의 선결적 항변의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "유엔헌장 제25조·제103조",
+        "1971년 몬트리올협약 제14조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://www.icj-cij.org/case/88"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "판례 핵심 취지 작성 / 공식 원문 추가 대조 필요",
+      "verificationNote": "",
+      "relatedIds": []
+    },
+    {
+      "id": "case-114",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 20,
+      "chapterTitle": "남북한 관계",
+      "chapterOrder": 114,
+      "title": "헌법상 북한의 법적 지위",
+      "originalTitle": "",
+      "year": 2008,
+      "yearLabel": "2008",
+      "court": "대한민국 헌법재판소 또는 대법원(사건 특정 필요)",
+      "keywords": [
+        "북한의 이중적 지위",
+        "영토조항과 통일조항"
+      ],
+      "summary": "북한의 이중적 지위 · 영토조항과 통일조항",
+      "issues": [
+        "북한의 이중적 지위",
+        "영토조항과 통일조항"
+      ],
+      "facts": "헌법상 북한의 법적 지위가 2008년 국내판결의 쟁점으로 수록되어 있다.",
+      "holdings": [
+        "해당 정보는 정확히 확인되지 않습니다. 구체적 사건의 주문과 판시는 원문 확인이 필요하다.",
+        "북한은 헌법상 영토조항과 평화통일조항 아래 특수한 법적 지위가 논의된다(일반론)."
+      ],
+      "examSignificance": "【판시 미확인·일반론】 북한의 이중적 지위 / 영토조항과 통일조항의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "대한민국 헌법 제3조·제4조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://glaw.scourt.go.kr/"
+        },
+        {
+          "label": "참고 출처 2 (판결문 여부 확인)",
+          "url": "https://search.ccourt.go.kr/"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "사건 특정·주문 검증 필요",
+      "verificationNote": "사건번호 확인 필요 / 표시된 링크는 개별 사건 판결문이 아닌 공식 검색사이트입니다.",
+      "relatedIds": []
+    },
+    {
+      "id": "case-115",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 20,
+      "chapterTitle": "남북한 관계",
+      "chapterOrder": 115,
+      "title": "정전협정 상태의 법적 지위",
+      "originalTitle": "",
+      "year": 2006,
+      "yearLabel": "2006",
+      "court": "대한민국 국내법원(사건 특정 필요)",
+      "keywords": [
+        "정전협정의 법적 성격",
+        "평화조약과 차이"
+      ],
+      "summary": "정전협정의 법적 성격 · 평화조약과 차이",
+      "issues": [
+        "정전협정의 법적 성격",
+        "평화조약과 차이"
+      ],
+      "facts": "한국전쟁 정전협정의 법적 효력과 한반도의 전쟁·정전상태에 관한 2006년 국내판결로 수록되어 있다.",
+      "holdings": [
+        "해당 정보는 정확히 확인되지 않습니다. 협정 당사자·국내적 효력 등에 관한 구체적 판시는 원문 확인이 필요하다.",
+        "정전협정과 평화조약의 법적 차이를 구분한다(학습용 논점)."
+      ],
+      "examSignificance": "【판시 미확인·일반론】 정전협정의 법적 성격 / 평화조약과 차이의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "1953년 한국군사정전에 관한 협정"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://glaw.scourt.go.kr/"
+        },
+        {
+          "label": "참고 출처 2 (판결문 여부 확인)",
+          "url": "https://search.ccourt.go.kr/"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "사건 특정·주문 검증 필요",
+      "verificationNote": "국내판결 특정 필요 / 표시된 링크는 개별 사건 판결문이 아닌 공식 검색사이트입니다.",
+      "relatedIds": []
+    },
+    {
+      "id": "case-116",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 20,
+      "chapterTitle": "남북한 관계",
+      "chapterOrder": 116,
+      "title": "개별법상 북한의 법적 지위",
+      "originalTitle": "",
+      "year": 2005,
+      "yearLabel": "2005",
+      "court": "대한민국 국내법원(사건 특정 필요)",
+      "keywords": [
+        "북한의 개별법상 지위",
+        "법률별 목적론적 해석"
+      ],
+      "summary": "북한의 개별법상 지위 · 법률별 목적론적 해석",
+      "issues": [
+        "북한의 개별법상 지위",
+        "법률별 목적론적 해석"
+      ],
+      "facts": "개별 법률의 적용에서 북한을 외국으로 볼지 또는 국내 지역으로 볼지에 관한 2005년 사건이다.",
+      "holdings": [
+        "해당 정보는 정확히 확인되지 않습니다. 어떤 개별법이 적용되었는지는 원문 확인 필요하다.",
+        "헌법상 특수관계와 각 개별법의 목적·문언에 따른 해석을 구분한다(학습용 논점)."
+      ],
+      "examSignificance": "【판시 미확인·일반론】 북한의 개별법상 지위 / 법률별 목적론적 해석의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "대한민국 헌법 제3조·제4조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://glaw.scourt.go.kr/"
+        },
+        {
+          "label": "참고 출처 2 (판결문 여부 확인)",
+          "url": "https://search.ccourt.go.kr/"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "사건 특정·주문 검증 필요",
+      "verificationNote": "사건번호 확인 필요 / 표시된 링크는 개별 사건 판결문이 아닌 공식 검색사이트입니다.",
+      "relatedIds": []
+    },
+    {
+      "id": "case-117",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 20,
+      "chapterTitle": "남북한 관계",
+      "chapterOrder": 117,
+      "title": "북한 주민의 국적",
+      "originalTitle": "",
+      "year": 2016,
+      "yearLabel": "2016",
+      "court": "대한민국 국내법원(사건 특정 필요)",
+      "keywords": [
+        "북한 주민과 대한민국 국적",
+        "국적취득 요건"
+      ],
+      "summary": "북한 주민과 대한민국 국적 · 국적취득 요건",
+      "issues": [
+        "북한 주민과 대한민국 국적",
+        "국적취득 요건"
+      ],
+      "facts": "북한에 거주하는 주민에게 대한민국 국적법이 어떻게 적용되는지 다룬 2016년 국내판례이다.",
+      "holdings": [
+        "해당 정보는 정확히 확인되지 않습니다. 구체적인 가족관계·국적 판단과 판시는 원문 확인이 필요하다.",
+        "헌법상 영토와 국적법상 국적 귀속을 구분한다(학습용 논점)."
+      ],
+      "examSignificance": "【판시 미확인·일반론】 북한 주민과 대한민국 국적 / 국적취득 요건의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "대한민국 헌법 제3조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://glaw.scourt.go.kr/"
+        },
+        {
+          "label": "참고 출처 2 (판결문 여부 확인)",
+          "url": "https://search.ccourt.go.kr/"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "사건 특정·주문 검증 필요",
+      "verificationNote": "사건번호 확인 필요 / 표시된 링크는 개별 사건 판결문이 아닌 공식 검색사이트입니다.",
+      "relatedIds": []
+    },
+    {
+      "id": "case-118",
+      "type": "case",
+      "subject": "국제법",
+      "theme": "국제법",
+      "category": "국제법",
+      "subsection": "판례",
+      "chapter": 20,
+      "chapterTitle": "남북한 관계",
+      "chapterOrder": 118,
+      "title": "대한민국 저작권법의 북한지역 적용",
+      "originalTitle": "",
+      "year": 1990,
+      "yearLabel": "1990",
+      "court": "대한민국 국내법원(사건 특정 필요)",
+      "keywords": [
+        "북한 저작물의 보호",
+        "저작권법의 지역적 적용"
+      ],
+      "summary": "북한 저작물의 보호 · 저작권법의 지역적 적용",
+      "issues": [
+        "북한 저작물의 보호",
+        "저작권법의 지역적 적용"
+      ],
+      "facts": "북한에서 창작된 저작물이 대한민국 저작권법상 보호되는지에 관한 1990년 국내판례로 수록되어 있다.",
+      "holdings": [
+        "해당 정보는 정확히 확인되지 않습니다. 저작권 보호의 구체적 근거와 판결 주문은 원문 확인이 필요하다.",
+        "남북의 법적 지위와 국내 저작권법의 지역적 적용관계를 나누어 검토한다(학습용 논점)."
+      ],
+      "examSignificance": "【판시 미확인·일반론】 북한 저작물의 보호 / 저작권법의 지역적 적용의 성립요건과 해당 판례의 사실관계를 연결해 서술하되, 판시 범위를 다른 사건에 일반화하지 않는다.",
+      "legalBases": [
+        "대한민국 헌법 제3조"
+      ],
+      "sources": [
+        {
+          "label": "참고 출처 1 (판결문 여부 확인)",
+          "url": "https://glaw.scourt.go.kr/"
+        },
+        {
+          "label": "참고 출처 2 (판결문 여부 확인)",
+          "url": "https://search.ccourt.go.kr/"
+        }
+      ],
+      "content": "",
+      "verified": false,
+      "verificationStatus": "사건 특정·주문 검증 필요",
+      "verificationNote": "국내판결 사건번호 확인 필요 / 표시된 링크는 개별 사건 판결문이 아닌 공식 검색사이트입니다.",
+      "relatedIds": []
     }
   ]
 }
