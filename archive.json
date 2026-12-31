@@ -5839,6 +5839,670 @@
       "relatedIds": [
         "ir-theory-mearsheimer-offensive-2001"
       ]
+    },
+    {
+      "id": "ir-theory-vanevera-offense-defense",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "theoryArea": "현실주의",
+      "title": "공세·방어 균형과 전쟁 원인",
+      "author": "Stephen Van Evera",
+      "year": 1999,
+      "originalTitle": "Causes of War: Power and the Roots of Conflict",
+      "keywords": [
+        "공세방어",
+        "전쟁원인",
+        "선제공격",
+        "안보딜레마"
+      ],
+      "summary": "전쟁 위험과 관련해 공세의 유리함에 대한 인식·선제행동 유인·권력 변동·전략적 오판을 검토한다.",
+      "content": "[학술적 사실·출판사 원자료]\n코넬대 출판사는 반 에베라가 전쟁 위험을 높이는 다섯 가지 조건을 제시한다고 소개한다. 그 가운데 공세·방어 유불리 및 잘못된 승리 예상이 포함된다.\n\n[원문 직접 인용]\n이 항목의 원전 본문 문구는 정확히 확인되지 않아 임의로 인용하지 않았습니다.\n\n[수험적 적용·추론]\n공세우위가 실제로 존재하는지와 지도자가 공세우위를 믿는지를 구별하고, 위기 불안정성의 원인으로 논증한다.\n\n[지정 교재와의 관계]\n아래 공개 목차에서 해당 학자·주제를 다루는 사실만 확인했습니다. 해당 교재의 서술을 그대로 재구성한 내용이 아닙니다.",
+      "examPoints": [
+        "공세우위가 실제로 존재하는지와 지도자가 공세우위를 믿는지를 구별하고, 위기 불안정성의 원인으로 논증한다."
+      ],
+      "bookConnections": [
+        "왈츠 이후",
+        "안전보장의 국제정치학"
+      ],
+      "verified": true,
+      "verificationStatus": "공개 원전·출판사 소개 범위에서 확인, 한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "Stephen Van Evera — Causes of War: Power and the Roots of Conflict",
+          "url": "https://cornellpress.cornell.edu/book/9780801482953/causes-of-war/"
+        },
+        {
+          "label": "참고 교재 목차: 왈츠 이후",
+          "url": "https://www.yes24.com/product/goods/5512332"
+        },
+        {
+          "label": "참고 교재 목차: 안전보장의 국제정치학",
+          "url": "https://www.kmi.re.kr/library/10140/contents/6077994"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "ir-theory-walt-balance-threat",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "theoryArea": "현실주의",
+      "title": "위협균형 이론",
+      "author": "Stephen M. Walt",
+      "year": 1987,
+      "originalTitle": "The Origins of Alliances; Testing Theories of Alliance Formation (1988)",
+      "keywords": [
+        "위협균형",
+        "동맹",
+        "편승",
+        "세력균형"
+      ],
+      "summary": "동맹 선택을 설명할 때 상대국의 종합적 힘만이 아니라 위협 인식이 중요하다고 본다.",
+      "content": "[학술적 사실·출판사 원자료]\n왈트의 1988년 국제기구 학술지 논문은 세력균형·편승 가설과 비교하며 남서아시아 국가의 동맹 사례에서 위협균형 접근의 설명력을 검토한다.\n\n[원문 직접 인용]\n이 항목의 원전 본문 문구는 정확히 확인되지 않아 임의로 인용하지 않았습니다.\n\n[수험적 적용·추론]\n세력균형과 위협균형을 구분하고 총체적 힘 이외의 요소가 위협 판단에 관여함을 명시한다.\n\n[지정 교재와의 관계]\n아래 공개 목차에서 해당 학자·주제를 다루는 사실만 확인했습니다. 해당 교재의 서술을 그대로 재구성한 내용이 아닙니다.",
+      "examPoints": [
+        "세력균형과 위협균형을 구분하고 총체적 힘 이외의 요소가 위협 판단에 관여함을 명시한다."
+      ],
+      "bookConnections": [
+        "왈츠 이후",
+        "현대국제관계이론과 한국"
+      ],
+      "verified": true,
+      "verificationStatus": "공개 원전·출판사 소개 범위에서 확인, 한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "Stephen M. Walt — The Origins of Alliances; Testing Theories of Alliance Formation (1988)",
+          "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/testing-theories-of-alliance-formation-the-case-of-southwest-asia/E0FCF64F81CEB357BF509367786CB21C"
+        },
+        {
+          "label": "참고 교재 목차: 왈츠 이후",
+          "url": "https://www.yes24.com/product/goods/5512332"
+        },
+        {
+          "label": "참고 교재 목차: 현대국제관계이론과 한국",
+          "url": "https://library.kaist.ac.kr/search/ctlgSearch/posesn/view.do?bibctrlno=266505&ty=B"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "ir-theory-schweller-underbalancing",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "theoryArea": "신고전적 현실주의",
+      "title": "과소균형(underbalancing)과 국내정치 제약",
+      "author": "Randall L. Schweller",
+      "year": 2006,
+      "originalTitle": "Unanswered Threats: Political Constraints on the Balance of Power",
+      "keywords": [
+        "과소균형",
+        "신고전적현실주의",
+        "국내정치",
+        "위협"
+      ],
+      "summary": "외부 위협에 직면한 국가들이 예상되는 균형 행동을 하지 않는 현상을 국내정치 요인과 연결한다.",
+      "content": "[학술적 사실·출판사 원자료]\n프린스턴대 출판사는 과소균형을 외부 위협을 인식하지 못하거나 대응이 부족한 현상으로 소개한다. 저서에서 엘리트 합의·응집성, 사회적 결속, 정권 취약성의 네 국내변수를 분석한다.\n\n[원문 직접 인용]\n이 항목의 원전 본문 문구는 정확히 확인되지 않아 임의로 인용하지 않았습니다.\n\n[수험적 적용·추론]\n체제적 위협의 객관적 존재와 국내 자원동원·정책형성의 제약을 분리해 쓰고, 모든 국가의 균형행동을 전제하지 않는다.\n\n[지정 교재와의 관계]\n아래 공개 목차에서 해당 학자·주제를 다루는 사실만 확인했습니다. 해당 교재의 서술을 그대로 재구성한 내용이 아닙니다.",
+      "examPoints": [
+        "체제적 위협의 객관적 존재와 국내 자원동원·정책형성의 제약을 분리해 쓰고, 모든 국가의 균형행동을 전제하지 않는다."
+      ],
+      "bookConnections": [
+        "왈츠 이후"
+      ],
+      "verified": true,
+      "verificationStatus": "공개 원전·출판사 소개 범위에서 확인, 한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "Randall L. Schweller — Unanswered Threats: Political Constraints on the Balance of Power",
+          "url": "https://press.princeton.edu/books/ebook/9781400837854/unanswered-threats-pdf"
+        },
+        {
+          "label": "참고 교재 목차: 왈츠 이후",
+          "url": "https://www.yes24.com/product/goods/5512332"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "ir-theory-oye-cooperation",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "theoryArea": "자유주의·국제제도",
+      "title": "무정부 상태에서의 국제협력 조건",
+      "author": "Kenneth A. Oye",
+      "year": 1985,
+      "originalTitle": "Explaining Cooperation under Anarchy: Hypotheses and Strategies",
+      "keywords": [
+        "국제협력",
+        "미래의 그림자",
+        "보수구조",
+        "반복게임"
+      ],
+      "summary": "무정부 상태에서도 보수구조·미래의 그림자·행위자 수 등의 조건에 따라 협력의 발생 가능성이 달라질 수 있다.",
+      "content": "[학술적 사실·출판사 원자료]\nWorld Politics 게재 논문의 초록은 보수구조, 반복 상호작용(미래의 그림자), 참여자 수의 세 요소를 중심으로 협력을 설명한다.\n\n[원문 직접 인용]\n이 항목의 원전 본문 문구는 정확히 확인되지 않아 임의로 인용하지 않았습니다.\n\n[수험적 적용·추론]\n국제협력은 무정부성 자체의 부재가 아니라 국가 간 전략적 조건의 변화에서도 등장할 수 있음을 논증한다.\n\n[지정 교재와의 관계]\n아래 공개 목차에서 해당 학자·주제를 다루는 사실만 확인했습니다. 해당 교재의 서술을 그대로 재구성한 내용이 아닙니다.",
+      "examPoints": [
+        "국제협력은 무정부성 자체의 부재가 아니라 국가 간 전략적 조건의 변화에서도 등장할 수 있음을 논증한다."
+      ],
+      "bookConnections": [
+        "왈츠 이후"
+      ],
+      "verified": true,
+      "verificationStatus": "공개 원전·출판사 소개 범위에서 확인, 한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "Kenneth A. Oye — Explaining Cooperation under Anarchy: Hypotheses and Strategies",
+          "url": "https://www.cambridge.org/core/journals/world-politics/article/abs/explaining-cooperation-under-anarchy-hypotheses-and-strategies/41571109E8484EE0F69516A2A00EFE63"
+        },
+        {
+          "label": "참고 교재 목차: 왈츠 이후",
+          "url": "https://www.yes24.com/product/goods/5512332"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "ir-theory-walter-civilwar",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "theoryArea": "안보·분쟁",
+      "title": "내전 종결과 제3자의 안전보장",
+      "author": "Barbara F. Walter",
+      "year": 2002,
+      "originalTitle": "Committing to Peace: The Successful Settlement of Civil Wars",
+      "keywords": [
+        "내전",
+        "제3자보장",
+        "공약문제",
+        "평화협정"
+      ],
+      "summary": "내전 당사자가 협상 합의를 실제로 이행하도록 만들기 위해서는 신뢰할 수 있는 안전보장과 제3자의 개입이 중요하다.",
+      "content": "[학술적 사실·출판사 원자료]\n프린스턴대 출판사는 월터가 1940~1992년 내전 사례를 바탕으로 협상 개시·타협·이행의 세 단계를 검토했으며 제3자 안전보장과 권력분점의 중요성을 논증한다고 설명한다.\n\n[원문 직접 인용]\n이 항목의 원전 본문 문구는 정확히 확인되지 않아 임의로 인용하지 않았습니다.\n\n[수험적 적용·추론]\n합의 도출과 합의 이행을 구별하고 내전 종결에서 공약문제의 역할을 논증한다.\n\n[지정 교재와의 관계]\n아래 공개 목차에서 해당 학자·주제를 다루는 사실만 확인했습니다. 해당 교재의 서술을 그대로 재구성한 내용이 아닙니다.",
+      "examPoints": [
+        "합의 도출과 합의 이행을 구별하고 내전 종결에서 공약문제의 역할을 논증한다."
+      ],
+      "bookConnections": [
+        "왈츠 이후",
+        "국제분쟁의 이해"
+      ],
+      "verified": true,
+      "verificationStatus": "공개 원전·출판사 소개 범위에서 확인, 한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "Barbara F. Walter — Committing to Peace: The Successful Settlement of Civil Wars",
+          "url": "https://press.princeton.edu/books/paperback/9780691089317/committing-to-peace"
+        },
+        {
+          "label": "참고 교재 목차: 왈츠 이후",
+          "url": "https://www.yes24.com/product/goods/5512332"
+        },
+        {
+          "label": "참고 교재 목차: 국제분쟁의 이해",
+          "url": "https://www.hanulmplus.kr/books/view.php?cat_no=49&idx=841&sk=&sw="
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "ir-theory-allison-three-models",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "theoryArea": "외교정책결정",
+      "title": "외교정책결정: 합리적 행위자·조직행태·정부정치",
+      "author": "Graham Allison · Philip Zelikow",
+      "year": 1999,
+      "originalTitle": "Essence of Decision: Explaining the Cuban Missile Crisis (2nd ed.)",
+      "keywords": [
+        "합리적행위자",
+        "조직행태",
+        "정부정치",
+        "쿠바미사일위기"
+      ],
+      "summary": "국가의 대외정책결정을 단일한 합리적 선택뿐 아니라 조직의 절차와 정부 내 정치적 상호작용의 관점에서 분석한다.",
+      "content": "[학술적 사실·출판사 원자료]\n국회도서관이 확인한 제2판 한국어 번역서 목차는 합리적 행위자(제1장), 조직행태(제3장), 정부정치(제5장)를 구별하고 쿠바 미사일 위기를 각 모형에서 각각 분석한다. 각 모형의 정확한 원전 문장 인용은 확인되지 않는다.\n\n[원문 직접 인용]\n이 항목의 원전 본문 문구는 정확히 확인되지 않아 임의로 인용하지 않았습니다.\n\n[수험적 적용·추론]\n같은 역사적 결정에 대해 세 모형이 어떤 질문을 던지는지 구분하고, 설명 수준을 혼용하지 않는다.\n\n[지정 교재와의 관계]\n아래 공개 목차에서 해당 학자·주제를 다루는 사실만 확인했습니다. 해당 교재의 서술을 그대로 재구성한 내용이 아닙니다.",
+      "examPoints": [
+        "같은 역사적 결정에 대해 세 모형이 어떤 질문을 던지는지 구분하고, 설명 수준을 혼용하지 않는다."
+      ],
+      "bookConnections": [
+        "결정의 본질",
+        "현대국제관계이론과 한국"
+      ],
+      "verified": true,
+      "verificationStatus": "공개 원전·출판사 소개 범위에서 확인, 한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "Graham Allison · Philip Zelikow — Essence of Decision: Explaining the Cuban Missile Crisis (2nd ed.)",
+          "url": "https://dl.nanet.go.kr/search/searchInnerDetail.do?controlNo=MONO1201863447"
+        },
+        {
+          "label": "참고 교재 목차: 결정의 본질",
+          "url": "https://dl.nanet.go.kr/search/searchInnerDetail.do?controlNo=MONO1201863447"
+        },
+        {
+          "label": "참고 교재 목차: 현대국제관계이론과 한국",
+          "url": "https://library.kaist.ac.kr/search/ctlgSearch/posesn/view.do?bibctrlno=266505&ty=B"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "ir-theory-axelrod-cooperation",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "theoryArea": "자유주의·국제제도",
+      "title": "반복 죄수의 딜레마와 조건부 협력",
+      "author": "Robert Axelrod",
+      "year": 1981,
+      "originalTitle": "The Emergence of Cooperation among Egoists",
+      "keywords": [
+        "반복게임",
+        "상호주의",
+        "협력",
+        "죄수의딜레마"
+      ],
+      "summary": "중앙권위 없이 반복적으로 상호작용하는 행위자들 사이에서 상호주의적 협력이 생겨날 수 있는 조건을 분석한다.",
+      "content": "[학술적 사실·출판사 원자료]\nAmerican Political Science Review의 1981년 논문은 반복 죄수의 딜레마를 형식화하고 토너먼트·생태학적·진화론적 접근으로 조건부 협력 전략을 검토했다.\n\n[원문 직접 인용]\n이 항목의 원전 본문 문구는 정확히 확인되지 않아 임의로 인용하지 않았습니다.\n\n[수험적 적용·추론]\n일회 게임과 반복 게임을 분리하고 미래의 관계가 협력 유인에 미치는 영향을 논증한다.\n\n[지정 교재와의 관계]\n아래 공개 목차에서 해당 학자·주제를 다루는 사실만 확인했습니다. 해당 교재의 서술을 그대로 재구성한 내용이 아닙니다.",
+      "examPoints": [
+        "일회 게임과 반복 게임을 분리하고 미래의 관계가 협력 유인에 미치는 영향을 논증한다."
+      ],
+      "bookConnections": [
+        "현대국제관계이론과 한국"
+      ],
+      "verified": true,
+      "verificationStatus": "공개 원전·출판사 소개 범위에서 확인, 한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "Robert Axelrod — The Emergence of Cooperation among Egoists",
+          "url": "https://www.cambridge.org/core/journals/american-political-science-review/article/abs/emergence-of-cooperation-among-egoists/EEAB3C6460F5BC63A4DE813E1B010B21"
+        },
+        {
+          "label": "참고 교재 목차: 현대국제관계이론과 한국",
+          "url": "https://library.kaist.ac.kr/search/ctlgSearch/posesn/view.do?bibctrlno=266505&ty=B"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "ir-theory-power-transition",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "theoryArea": "현실주의",
+      "title": "세력전이이론과 패권 도전",
+      "author": "A. F. K. Organski · Jacek Kugler",
+      "year": 1980,
+      "originalTitle": "The War Ledger; Politics Among Nations (Organski)",
+      "keywords": [
+        "세력전이",
+        "패권",
+        "국제질서",
+        "힘의근접성"
+      ],
+      "summary": "국제체제에서 우세국과 상승국의 힘 격차 축소가 전쟁 위험 분석의 중요한 변수라는 관점.",
+      "content": "[학술적 사실·출판사 원자료]\nWorld Politics의 세력전이 검증 논문은 오르간스키·쿠글러의 선행 연구를 원전으로 명시하고, 세력균형론과 달리 힘의 근접성이 전쟁 발생 조건으로 제시될 수 있다는 점을 검토한다.\n\n[원문 직접 인용]\n이 항목의 원전 본문 문구는 정확히 확인되지 않아 임의로 인용하지 않았습니다.\n\n[수험적 적용·추론]\n세력균형론에서의 균형 안정 논리와 세력전이론에서의 힘의 근접성·지배질서 도전 조건을 구별한다. 전쟁을 필연적으로 예측하는 주장으로 단정하지 않는다.\n\n[지정 교재와의 관계]\n아래 공개 목차에서 해당 학자·주제를 다루는 사실만 확인했습니다. 해당 교재의 서술을 그대로 재구성한 내용이 아닙니다.",
+      "examPoints": [
+        "세력균형론에서의 균형 안정 논리와 세력전이론에서의 힘의 근접성·지배질서 도전 조건을 구별한다. 전쟁을 필연적으로 예측하는 주장으로 단정하지 않는다."
+      ],
+      "bookConnections": [
+        "현대국제관계이론과 한국"
+      ],
+      "verified": true,
+      "verificationStatus": "공개 원전·출판사 소개 범위에서 확인, 한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "A. F. K. Organski · Jacek Kugler — The War Ledger; Politics Among Nations (Organski)",
+          "url": "https://www.cambridge.org/core/journals/world-politics/article/abs/power-transitions-and-great-power-war-from-westphalia-to-waterloo/B3BCAF9844CC2E85D2F5D659B4354D0A"
+        },
+        {
+          "label": "참고 교재 목차: 현대국제관계이론과 한국",
+          "url": "https://library.kaist.ac.kr/search/ctlgSearch/posesn/view.do?bibctrlno=266505&ty=B"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "ir-theory-ipe-three-perspectives",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "theoryArea": "국제정치경제",
+      "title": "국제정치경제의 주요 이념적 관점",
+      "author": "Robert Gilpin / 학계 일반론",
+      "year": 2016,
+      "originalTitle": "국제정치경제의 이해 (김석우, 2016)의 공개 목차와 출판사 소개",
+      "keywords": [
+        "국제정치경제",
+        "현실주의",
+        "자유주의",
+        "마르크스주의"
+      ],
+      "summary": "국제정치경제에서 현실주의·자유주의·마르크스주의 관점을 비교하는 학습 틀.",
+      "content": "[학술적 사실·출판사 원자료]\n한울아카데미 출판사 설명은 김석우의 『국제정치경제의 이해』 제2부가 현실주의·자유주의·마르크스주의의 세 시각을 소개한다고 명시한다. 각 시각의 세부 핵심 명제나 학자별 원문은 이 자료만으로 확인되지 않는다.\n\n[원문 직접 인용]\n이 항목의 원전 본문 문구는 정확히 확인되지 않아 임의로 인용하지 않았습니다.\n\n[수험적 적용·추론]\n교재에서 세 시각을 구분한다는 사실과 그 시각의 세부 논증을 혼동하지 말 것. 본 항목은 학습 분류 프레임만 제공한다.\n\n[지정 교재와의 관계]\n아래 공개 목차에서 해당 학자·주제를 다루는 사실만 확인했습니다. 해당 교재의 서술을 그대로 재구성한 내용이 아닙니다.",
+      "examPoints": [
+        "교재에서 세 시각을 구분한다는 사실과 그 시각의 세부 논증을 혼동하지 말 것. 본 항목은 학습 분류 프레임만 제공한다."
+      ],
+      "bookConnections": [
+        "국제정치경제의 이해",
+        "국제정치 패러다임"
+      ],
+      "verified": true,
+      "verificationStatus": "공개 원전·출판사 소개 범위에서 확인, 한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "Robert Gilpin / 학계 일반론 — 국제정치경제의 이해 (김석우, 2016)의 공개 목차와 출판사 소개",
+          "url": "https://www.hanulmplus.kr/books/view.php?idx=3587"
+        },
+        {
+          "label": "참고 교재 목차: 국제정치경제의 이해",
+          "url": "https://dl.nanet.go.kr/detail/MONO1201644528"
+        },
+        {
+          "label": "참고 교재 목차: 국제정치 패러다임",
+          "url": "https://bobmunsa.co.kr/shop/item.php?it_id=1727070068"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "ir-theory-ipe-trade-currency",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "theoryArea": "국제정치경제",
+      "title": "국제정치경제의 핵심 쟁점: 무역·통화·금융·투자",
+      "author": "김석우 (목차 기준)",
+      "year": 2016,
+      "originalTitle": "국제정치경제의 이해: 역사, 이념 그리고 이슈",
+      "keywords": [
+        "국제무역",
+        "국제금융",
+        "외국인직접투자",
+        "세계화"
+      ],
+      "summary": "국제통상·국제통화·국제금융·해외투자·발전·지역주의·세계화는 국제정치경제의 주요 연구영역이다.",
+      "content": "[학술적 사실·출판사 원자료]\n국회도서관 공개 목차는 개정판 제5장 국제통상, 제6장 국제통화, 제7장 국제금융, 제8장 해외투자와 다국적기업, 제9장 발전, 제10장 지역주의, 제11장 세계화의 주제 배열을 확인해 준다.\n\n[원문 직접 인용]\n이 항목의 원전 본문 문구는 정확히 확인되지 않아 임의로 인용하지 않았습니다.\n\n[수험적 적용·추론]\n경제학의 구체적 이론 및 역사적 사례를 결합해 쟁점별 답안 목차의 분류로 활용 가능. 개별 장의 논증 내용은 본문 미확인.\n\n[지정 교재와의 관계]\n아래 공개 목차에서 해당 학자·주제를 다루는 사실만 확인했습니다. 해당 교재의 서술을 그대로 재구성한 내용이 아닙니다.",
+      "examPoints": [
+        "경제학의 구체적 이론 및 역사적 사례를 결합해 쟁점별 답안 목차의 분류로 활용 가능. 개별 장의 논증 내용은 본문 미확인."
+      ],
+      "bookConnections": [
+        "국제정치경제의 이해"
+      ],
+      "verified": true,
+      "verificationStatus": "공개 원전·출판사 소개 범위에서 확인, 한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "김석우 (목차 기준) — 국제정치경제의 이해: 역사, 이념 그리고 이슈",
+          "url": "https://dl.nanet.go.kr/detail/MONO1201644528"
+        },
+        {
+          "label": "참고 교재 목차: 국제정치경제의 이해",
+          "url": "https://dl.nanet.go.kr/detail/MONO1201644528"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "ir-history-open-door-1899",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "외교사",
+      "subsection": "외교사",
+      "historyPeriod": "19세기와 제국주의",
+      "title": "청나라의 문호개방정책과 열강의 이해관계",
+      "year": 1899,
+      "summary": "미국 국무장관 존 헤이는 1899~1900년 중국에서의 통상기회 평등과 중국의 영토·행정적 보존을 강조하는 문호개방 통첩을 전달했다.",
+      "keywords": [
+        "문호개방",
+        "중국",
+        "제국주의",
+        "미국"
+      ],
+      "content": "[공식 사료·역사자료에 나타난 사실]\n미 국무부 역사국에 따르면 헤이의 1899년 통첩은 중국에서 이해관계를 갖는 열강을 상대로 통상기회의 균등을 요구했으나 법적 구속력이 있는 협정으로 성립한 것은 아니었다.\n\n[수험적 시사점(분석·추론)]\n동아시아 열강의 이권 경쟁과 미국의 진출을 연결하되 ‘문호개방 원칙=당시 법적 구속력 있는 다자조약’이라는 오해를 피한다.\n\n[확인 제한]\n『세계외교사』·『국제관계사』 등의 한국어 교재 본문과는 직접 대조하지 않았으며, 아래 공식 사료에 근거한 별도 요약입니다.",
+      "examPoints": [
+        "동아시아 열강의 이권 경쟁과 미국의 진출을 연결하되 ‘문호개방 원칙=당시 법적 구속력 있는 다자조약’이라는 오해를 피한다."
+      ],
+      "bookConnections": [],
+      "verified": true,
+      "verificationStatus": "해당 공식 역사자료에 한정해 확인. 지정 한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "미국 국무부 역사국 — Milestones (역사자료, 현재 갱신 중단)",
+          "url": "https://history.state.gov/milestones/1899-1913/hay-and-china"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "ir-history-portsmouth-1905",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "외교사",
+      "subsection": "외교사",
+      "historyPeriod": "19세기와 제국주의",
+      "title": "포츠머스 조약과 러일전쟁 종결",
+      "year": 1905,
+      "summary": "1905년 포츠머스 강화조약으로 러일전쟁이 종결되었다.",
+      "keywords": [
+        "러일전쟁",
+        "포츠머스조약",
+        "한반도",
+        "세력균형"
+      ],
+      "content": "[공식 사료·역사자료에 나타난 사실]\n미 국무부 역사국은 1905년 9월 조약 체결을 확인하며, 일본의 한국·남만주 관련 우월적 지위와 사할린 남부 양도 문제를 설명한다.\n\n[수험적 시사점(분석·추론)]\n동북아 세력균형 변화와 일본 제국주의 확장이라는 국제정치사적 맥락을 연결하되 조약문 그 자체에 없는 의무를 임의로 부여하지 않는다.\n\n[확인 제한]\n『세계외교사』·『국제관계사』 등의 한국어 교재 본문과는 직접 대조하지 않았으며, 아래 공식 사료에 근거한 별도 요약입니다.",
+      "examPoints": [
+        "동북아 세력균형 변화와 일본 제국주의 확장이라는 국제정치사적 맥락을 연결하되 조약문 그 자체에 없는 의무를 임의로 부여하지 않는다."
+      ],
+      "bookConnections": [],
+      "verified": true,
+      "verificationStatus": "해당 공식 역사자료에 한정해 확인. 지정 한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "미국 국무부 역사국 — Milestones (역사자료, 현재 갱신 중단)",
+          "url": "https://history.state.gov/milestones/1899-1913/portsmouth-treaty"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "ir-history-league-1920",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "외교사",
+      "subsection": "외교사",
+      "historyPeriod": "양차 세계대전",
+      "title": "국제연맹 창설과 집단안보 구상",
+      "year": 1920,
+      "summary": "1차 세계대전 후 국제연맹이 출범했으나 미국은 가입하지 않았다.",
+      "keywords": [
+        "국제연맹",
+        "집단안보",
+        "윌슨",
+        "전후질서"
+      ],
+      "content": "[공식 사료·역사자료에 나타난 사실]\n미국 국무부 역사국은 국제연맹이 전후 국제분쟁의 평화적 처리를 위한 국제기구로서 창설되었고 미국은 회원국이 아니었다고 설명한다.\n\n[수험적 시사점(분석·추론)]\n국제연맹과 유엔의 집단안보 체제·회원구성의 차이를 설명하는 기초 사례로 사용할 수 있다.\n\n[확인 제한]\n『세계외교사』·『국제관계사』 등의 한국어 교재 본문과는 직접 대조하지 않았으며, 아래 공식 사료에 근거한 별도 요약입니다.",
+      "examPoints": [
+        "국제연맹과 유엔의 집단안보 체제·회원구성의 차이를 설명하는 기초 사례로 사용할 수 있다."
+      ],
+      "bookConnections": [],
+      "verified": true,
+      "verificationStatus": "해당 공식 역사자료에 한정해 확인. 지정 한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "미국 국무부 역사국 — Milestones (역사자료, 현재 갱신 중단)",
+          "url": "https://history.state.gov/milestones/1914-1920/league"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "ir-history-marshall-1948",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "외교사",
+      "subsection": "외교사",
+      "historyPeriod": "냉전",
+      "title": "마셜플랜과 유럽부흥계획",
+      "year": 1948,
+      "summary": "유럽의 전후 경제재건을 위한 미국의 대규모 원조가 냉전 초기 서유럽 질서 형성과 연결되었다.",
+      "keywords": [
+        "마셜플랜",
+        "유럽부흥",
+        "냉전",
+        "원조"
+      ],
+      "content": "[공식 사료·역사자료에 나타난 사실]\n미 국무부 역사국에 따르면 마셜의 재건 제안은 1947년 6월, 미국 의회의 경제협력법 통과는 1948년 3월이었다.\n\n[수험적 시사점(분석·추론)]\n경제적 원조와 안보질서·진영형성의 연결을 분석하되 해당 계획을 단순한 순수 경제정책 또는 군사동맹으로 동일시하지 않는다.\n\n[확인 제한]\n『세계외교사』·『국제관계사』 등의 한국어 교재 본문과는 직접 대조하지 않았으며, 아래 공식 사료에 근거한 별도 요약입니다.",
+      "examPoints": [
+        "경제적 원조와 안보질서·진영형성의 연결을 분석하되 해당 계획을 단순한 순수 경제정책 또는 군사동맹으로 동일시하지 않는다."
+      ],
+      "bookConnections": [],
+      "verified": true,
+      "verificationStatus": "해당 공식 역사자료에 한정해 확인. 지정 한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "미국 국무부 역사국 — Milestones (역사자료, 현재 갱신 중단)",
+          "url": "https://history.state.gov/milestones/1945-1952/marshall-plan"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "ir-history-berlin-blockade-1948",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "외교사",
+      "subsection": "외교사",
+      "historyPeriod": "냉전",
+      "title": "베를린 봉쇄와 공수작전",
+      "year": 1948,
+      "summary": "1948년 소련의 서베를린 육상통행 차단과 서방의 공수작전은 냉전 초기의 대표적 위기이다.",
+      "keywords": [
+        "베를린봉쇄",
+        "공수작전",
+        "냉전",
+        "동맹"
+      ],
+      "content": "[공식 사료·역사자료에 나타난 사실]\n미 국무부 역사국 자료는 1948년 서방점령지의 통화개혁 이후 소련이 육상 접근로를 차단하고 미국과 영국 등이 공수작전으로 필수물자를 공급한 경위를 설명한다.\n\n[수험적 시사점(분석·추론)]\n군사적 확전을 피하면서 봉쇄에 대응한 위기관리 및 동맹 결속 사례로 연결할 수 있다.\n\n[확인 제한]\n『세계외교사』·『국제관계사』 등의 한국어 교재 본문과는 직접 대조하지 않았으며, 아래 공식 사료에 근거한 별도 요약입니다.",
+      "examPoints": [
+        "군사적 확전을 피하면서 봉쇄에 대응한 위기관리 및 동맹 결속 사례로 연결할 수 있다."
+      ],
+      "bookConnections": [],
+      "verified": true,
+      "verificationStatus": "해당 공식 역사자료에 한정해 확인. 지정 한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "미국 국무부 역사국 — Milestones (역사자료, 현재 갱신 중단)",
+          "url": "https://history.state.gov/milestones/1945-1952/berlin-airlift"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "ir-history-koreanwar-1950",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "외교사",
+      "subsection": "외교사",
+      "historyPeriod": "냉전",
+      "title": "한국전쟁과 냉전의 동아시아 확장",
+      "year": 1950,
+      "summary": "1950년 6월 북한의 남침과 유엔군·중국의 개입은 동아시아 냉전 질서를 변화시켰다.",
+      "keywords": [
+        "한국전쟁",
+        "1950",
+        "유엔군",
+        "정전협정",
+        "한미동맹"
+      ],
+      "content": "[공식 사료·역사자료에 나타난 사실]\n미국 국무부 역사국의 한국전쟁 개관은 1950년 6월 북한의 남침, 유엔 인가 하 연합군의 작전, 중국의 개입, 1953년 정전과 한미상호방위조약 체결을 설명한다.\n\n[수험적 시사점(분석·추론)]\n한미상호방위조약의 체결과 정전협정의 법적 성격은 구별해야 하며 구체 조문은 원문 대조 후 국제법 탭에서 다룬다.\n\n[확인 제한]\n『세계외교사』·『국제관계사』 등의 한국어 교재 본문과는 직접 대조하지 않았으며, 아래 공식 사료에 근거한 별도 요약입니다.",
+      "examPoints": [
+        "한미상호방위조약의 체결과 정전협정의 법적 성격은 구별해야 하며 구체 조문은 원문 대조 후 국제법 탭에서 다룬다."
+      ],
+      "bookConnections": [],
+      "verified": true,
+      "verificationStatus": "해당 공식 역사자료에 한정해 확인. 지정 한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "미국 국무부 역사국 — Milestones (역사자료, 현재 갱신 중단)",
+          "url": "https://history.state.gov/milestones/1945-1952/korean-war/1000"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "ir-history-berlin-crisis-1961",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "외교사",
+      "subsection": "외교사",
+      "historyPeriod": "냉전",
+      "title": "베를린 위기와 베를린장벽 건설",
+      "year": 1961,
+      "summary": "1958년 소련의 서방군 철수 요구부터 1961년 장벽 건설까지 베를린 문제가 첨예한 냉전 위기로 전개되었다.",
+      "keywords": [
+        "베를린장벽",
+        "냉전",
+        "독일분단",
+        "위기관리"
+      ],
+      "content": "[공식 사료·역사자료에 나타난 사실]\n미 국무부 역사국은 1958년 흐루쇼프의 서베를린 관련 요구와 1961년 장벽 건설의 경위를 역사자료로 정리한다.\n\n[수험적 시사점(분석·추론)]\n분단국 수도에서의 위기와 동맹의 공약 신뢰성 문제를 검토하되 단일 행위자의 의도에 대한 추측은 배제한다.\n\n[확인 제한]\n『세계외교사』·『국제관계사』 등의 한국어 교재 본문과는 직접 대조하지 않았으며, 아래 공식 사료에 근거한 별도 요약입니다.",
+      "examPoints": [
+        "분단국 수도에서의 위기와 동맹의 공약 신뢰성 문제를 검토하되 단일 행위자의 의도에 대한 추측은 배제한다."
+      ],
+      "bookConnections": [],
+      "verified": true,
+      "verificationStatus": "해당 공식 역사자료에 한정해 확인. 지정 한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "미국 국무부 역사국 — Milestones (역사자료, 현재 갱신 중단)",
+          "url": "https://history.state.gov/milestones/1953-1960/berlin-crises"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "ir-history-camp-david-1978",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "외교사",
+      "subsection": "외교사",
+      "historyPeriod": "데탕트와 냉전 후반",
+      "title": "캠프데이비드 합의와 이집트·이스라엘 평화",
+      "year": 1978,
+      "summary": "1978년 캠프데이비드 합의는 1979년 이집트·이스라엘 평화조약 체결을 위한 틀이 되었다.",
+      "keywords": [
+        "캠프데이비드",
+        "중재",
+        "중동평화",
+        "평화조약"
+      ],
+      "content": "[공식 사료·역사자료에 나타난 사실]\n미 국무부 역사국은 1978년 9월 캠프데이비드에서 카터·사다트·베긴이 협상하고 두 개의 기본문서를 마련해 다음해 평화조약의 기초가 되었다고 설명한다.\n\n[수험적 시사점(분석·추론)]\n제3국의 중재·협상전략을 설명할 때 활용하되 1978년 합의와 1979년 공식 평화조약을 구별한다.\n\n[확인 제한]\n『세계외교사』·『국제관계사』 등의 한국어 교재 본문과는 직접 대조하지 않았으며, 아래 공식 사료에 근거한 별도 요약입니다.",
+      "examPoints": [
+        "제3국의 중재·협상전략을 설명할 때 활용하되 1978년 합의와 1979년 공식 평화조약을 구별한다."
+      ],
+      "bookConnections": [],
+      "verified": true,
+      "verificationStatus": "해당 공식 역사자료에 한정해 확인. 지정 한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "미국 국무부 역사국 — Milestones (역사자료, 현재 갱신 중단)",
+          "url": "https://history.state.gov/milestones/1977-1980/camp-david"
+        }
+      ],
+      "relatedIds": []
     }
   ],
   "theoryComparisons": [
@@ -5904,6 +6568,96 @@
           "url": "https://press.princeton.edu/books/paperback/9780691050911/after-victory"
         }
       ]
+    }
+  ],
+  "studyReferences": [
+    {
+      "title": "왈츠 이후",
+      "author": "이근욱",
+      "edition": "2009/2011",
+      "url": "https://www.yes24.com/product/goods/5512332",
+      "verifiedScope": "공개 목차: 왈츠, 반 에베라, 미어샤이머, 스웰러, 왈트, 러셋, 스나이더, 코헤인, 오이, 웬트, 존스턴, 월터, 파월",
+      "contentVerified": false
+    },
+    {
+      "title": "현대국제관계이론과 한국",
+      "author": "우철구 등",
+      "edition": "2003",
+      "url": "https://library.kaist.ac.kr/search/ctlgSearch/posesn/view.do?bibctrlno=266505&ty=B",
+      "verifiedScope": "공개 목차: 세력균형·세력전이·억지·패권안정·외교정책결정·민주평화·국제제도·구성주의 등",
+      "contentVerified": false
+    },
+    {
+      "title": "국제정세의 이해",
+      "author": "유현석",
+      "edition": "제8개정판 2026",
+      "url": "https://www.hanulmplus.kr/books/view.php?cat_no=&idx=4898&sk=plug.jsf&sw=",
+      "verifiedScope": "공식 출판정보로 개정판 존재 확인. 책의 개별 주장에 대한 직접 검증은 별도 필요",
+      "contentVerified": false
+    },
+    {
+      "title": "국제정치 패러다임",
+      "author": "박재영",
+      "edition": "제6판 2024",
+      "url": "https://bobmunsa.co.kr/shop/item.php?it_id=1727070068",
+      "verifiedScope": "출판사 공식 서지에 제6판 확인; 세부 본문 직접 검증 아님",
+      "contentVerified": false
+    },
+    {
+      "title": "변환의 세계정치",
+      "author": "하영선·남궁곤 편",
+      "edition": "제2판 2012",
+      "url": "https://www.yes24.com/product/goods/6378137",
+      "verifiedScope": "공개 목차: 역사적 변환·이론의 변환·안보·세계경제·정보·환경·국제제도",
+      "contentVerified": false
+    },
+    {
+      "title": "안전보장의 국제정치학",
+      "author": "함택영·박영준 편",
+      "edition": "2010",
+      "url": "https://www.kmi.re.kr/library/10140/contents/6077994",
+      "verifiedScope": "안보 대상·이론·수단·주요국 안보정책의 장 구분",
+      "contentVerified": false
+    },
+    {
+      "title": "국제정치경제의 이해",
+      "author": "김석우",
+      "edition": "개정판 2016",
+      "url": "https://dl.nanet.go.kr/detail/MONO1201644528",
+      "verifiedScope": "국회도서관 서지에서 국제경제체제·이념·무역·통화·금융·투자·발전·지역주의 목차 확인",
+      "contentVerified": false
+    },
+    {
+      "title": "20세기로부터의 유산",
+      "author": "국제정치경제연구회 편",
+      "edition": "2008",
+      "url": "https://book.nifos.go.kr/%26/10110/contents/5799565",
+      "verifiedScope": "공공 도서관 서지에 국제경제질서·국내정치경제·세계경제·경제안보 관련 목차 확인",
+      "contentVerified": false
+    },
+    {
+      "title": "국제분쟁의 이해",
+      "author": "Joseph S. Nye",
+      "edition": "2000 한국어판",
+      "url": "https://www.hanulmplus.kr/books/view.php?cat_no=49&idx=841&sk=&sw=",
+      "verifiedScope": "출판사 목차에 세계대전·냉전·분쟁·상호의존·국제정치이론 연결 확인",
+      "contentVerified": false
+    },
+    {
+      "title": "결정의 본질",
+      "author": "Graham Allison·Philip Zelikow",
+      "edition": "2018 한국어판",
+      "url": "https://dl.nanet.go.kr/search/searchInnerDetail.do?controlNo=MONO1201863447",
+      "verifiedScope": "국회도서관 서지에서 합리적 행위자·조직행태·정부정치의 3모형 목차 확인",
+      "contentVerified": false
+    },
+    {
+      "title": "신한국책략 4.0",
+      "author": "김우상",
+      "edition": "2017 초판",
+      "url": "https://www.yes24.com/Product/Goods/34987733",
+      "verifiedScope": "공개 목차에 한반도 안보전략·대북정책·핵무기·동맹전략 확인",
+      "contentVerified": false
     }
   ]
 }
