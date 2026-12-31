@@ -2974,3 +2974,21 @@ dialog.modal[open] {
     width: 100%;
   }
 }
+
+/* 2026-12-31 study hierarchy */
+.study-navigation {display:block;margin:12px 0 22px}
+.study-topnav,.study-subnav,.study-branches,.study-kinds,.study-tools {display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin:11px 0}
+.study-topnav {gap:12px;border-bottom:1px solid #d5dde6;margin-bottom:18px}
+.study-navigation .study-nav-button {font:inherit;font-size:14px;line-height:1.4;cursor:pointer;color:#24384d;background:#fff;border:1px solid #d5dde6;border-radius:5px;padding:9px 15px;transition:background .15s}
+.study-navigation .study-nav-button:hover {background:#f0f4f8}
+.study-navigation .study-nav-button.active {background:#142d49;color:white;border-color:#142d49}
+.study-navigation .study-topnav .study-nav-button {background:transparent;border:0;border-bottom:3px solid transparent;border-radius:0;font-weight:750;padding:12px 14px}
+.study-navigation .study-topnav .study-nav-button.active {border-bottom-color:#ad9163;color:#142d49}
+.study-navigation .study-breadcrumb {margin:13px 0;color:#617084;font-size:13px}
+.study-navigation .study-tools {justify-content:space-between}
+.study-navigation .study-tools label {display:flex;gap:8px;align-items:center;font-size:13px}
+.study-navigation .study-tools select {padding:9px;background:#fff;border:1px solid #d5dde6;border-radius:5px;min-width:150px;max-width:290px}
+.study-navigation .study-add-case {background:#142d49;border:1px solid #142d49;border-radius:5px;color:white;padding:10px 17px;font-weight:700;cursor:pointer}
+.study-year-heading {grid-column:1/-1;border-bottom:2px solid #142d49;margin:14px 0 0;padding:10px 0 7px;font-size:18px}
+.study-verify {display:inline-block;border-radius:4px;padding:4px 7px;font-size:11px;background:#fff3df;color:#875e1d}
+@media(max-width:600px) {.study-navigation .study-nav-button{font-size:12px;padding:8px 10px}.study-topnav{gap:2px}.study-navigation .study-topnav .study-nav-button{padding:10px 8px}}
