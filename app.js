@@ -885,7 +885,8 @@
   const STUDY_BRANCHES = {
     "국제정치학":["국제정치이론","국제정치경제","외교사"],
     "국제법":["국제법","국제경제법"],
-    "경제학":["미시경제학","거시경제학","국제경제학"]
+    "경제학":["미시경제학","거시경제학","국제경제학"],
+    "학제통합논술":[]
   };
   function branchOf(item) {
     if(item.subject==="국제법" || item.subject==="국제경제법") return item.theme==="국제경제법"||item.subject==="국제경제법"?"국제경제법":"국제법";
@@ -939,10 +940,10 @@
       });
       frag.append(row);
     }
-    menu("study-topnav","subject",[["all","전체"],["국제정치학","국제정치학"],["국제법","국제법"],["경제학","경제학"]]);
+    menu("study-topnav","subject",[["all","전체"],["국제정치학","국제정치학"],["국제법","국제법"],["경제학","경제학"],["학제통합논술","학제통합논술"]]);
     if(p.subject!=="all"){
-      menu("study-subnav","section",[["all","전체"],["자료","자료"],["기출","기출 · 연도별 문제·해설"]]);
-      if(p.section==="자료") {
+      menu("study-subnav","section",p.subject==="학제통합논술"?[["all","전체"],["기출","기출 · 연도별 문제지"]]:[["all","전체"],["자료","자료"],["기출","기출 · 연도별 문제·해설"]]);
+      if(p.section==="자료" && p.subject!=="학제통합논술") {
         menu("study-branches","branch",[["all","전체 자료"],...STUDY_BRANCHES[p.subject].map(x=>[x,x])]);
         if(p.branch!=="all"&&p.subject==="국제법")menu("study-kinds","kind",[["all","전체"],["이론","이론"],["조문","조문"],["판례","판례"]]);
         if(p.branch!=="all"&&p.subject==="경제학")menu("study-kinds","kind",[["all","전체"],["이론","이론"]]);
@@ -1029,7 +1030,7 @@
 
     let previousYear=null;
     items.forEach(item => {
-      if(state.studyPath.section==="기출"&&previousYear!==item.year){previousYear=item.year;fragment.append(el("h3","study-year-heading",item.year?item.year+"년도 기출문제":"연도 미상"));}
+      if((state.studyPath.section==="기출"||state.studyPath.subject==="학제통합논술")&&previousYear!==item.year){previousYear=item.year;fragment.append(el("h3","study-year-heading",item.year?item.year+"년도 기출문제":"연도 미상"));}
       fragment.append(createArchiveCard(item));
     });
 
@@ -1067,6 +1068,7 @@
     }
 
     if(item.verified===false)header.append(el("span","study-verify",item.type==="exam"?"원문 대조 필요":"검증 필요"));
+    if(item.type==="exam"&&item.sourceVerification)header.append(el("span","exam-original-confirmed","첨부 PDF 배점 확인"));
     if(item.subject==="국제정치학"&&item.type==="concept"&&item.relatedIds?.some(id=>id.startsWith("ir-exam-"))){
       const n=item.relatedIds.filter(id=>id.startsWith("ir-exam-")).length;
       header.append(el("span","exam-linked-count","연결 기출 "+n+"건"));
@@ -1794,7 +1796,7 @@
     if (item.questionText) {
       appendTextSection(
         area,
-        item.subject==="국제정치학"?"문항 요구 요약(원문 직접 인용 아님)":"문제 원문",
+        item.type==="exam"?"문항 요구 및 원본 안내":"문제 원문",
         item.questionText
       );
     }
@@ -1870,6 +1872,12 @@
       }
     }
 
+    if(item.type==="exam"&&item.sourceVerification){
+      appendTextSection(area,"원본 PDF 검증 정보",item.sourceVerification+"\n원본 파일: "+(item.originalFile||"파일명 확인 필요")+(item.originalPdfHosted===false?"\n※ 현재 GitHub Pages에서 원본 PDF를 직접 내려받을 수는 없습니다. 첨부 ZIP에 원본이 보관되어 있습니다.":""));
+      if(Array.isArray(item.examParts)&&item.examParts.length){
+        appendListSection(area,"원본에서 확인한 소문항 배점",item.examParts.map((part,i)=>(i+1)+") "+(part.points==null?"미확인":part.points+"점")+": "+(part.task||"문항 원문 참조")));
+      }
+    }
     if(item.subject==="국제정치학"){
       if(item.theoryArea) appendTextSection(area,"이론 분류",item.theoryArea);
       if(item.historyPeriod) appendTextSection(area,"외교사 시기",item.historyPeriod);
