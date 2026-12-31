@@ -883,7 +883,7 @@
 
 
   const STUDY_BRANCHES = {
-    "국제정치학":["국제정치이론","외교사"],
+    "국제정치학":["국제정치이론","국제정치경제","외교사"],
     "국제법":["국제법","국제경제법"],
     "경제학":["미시경제학","거시경제학","국제경제학"]
   };
@@ -952,7 +952,7 @@
       const bar=el("div","study-tools");
       const label=el("label","","단원 ");
       const select=el("select");select.add(new Option("전체 단원","all"));
-      const key=p.branch==="국제정치이론"?"theoryArea":"historyPeriod";
+      const key=p.branch==="외교사"?"historyPeriod":"theoryArea";
       const records=state.archive.filter(x=>x.subject==="국제정치학"&&x.category===p.branch);
       const options=[...new Set(records.map(x=>x[key]||"기타"))].sort((a,b)=>a.localeCompare(b,"ko"));
       options.forEach(x=>select.add(new Option(x,x)));
@@ -1614,6 +1614,11 @@
     const show=p.subject==="국제정치학" && p.section==="기출";
     panel.hidden=!show;if(!show)return;
     panel.append(el("h3","","국제정치학 논술형 기출 분석 기준"));
+    const official=document.createElement("a");
+    official.href="https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do";
+    official.target="_blank";official.rel="noopener noreferrer";
+    official.className="exam-official-index-link";official.textContent="인사혁신처 공식 연도별 제2차시험 문제지 목록 열기";
+    panel.append(official);
     panel.append(el("p","exam-method-notice","공식 채점기준이 공개되지 않은 경우 배점별 목차와 서술 배분은 수험용 예시로만 제시합니다. 각 연도의 모든 문항을 검증한 것처럼 표시하지 않습니다."));
     const templates=el("div","exam-pattern-list");
     state.examAnswerPatterns.forEach(pattern=>{
@@ -1632,6 +1637,7 @@
           coverage.append(el("p","exam-coverage-row",record.year+"년 · "+record.status));
         });
       coverage.append(el("p","exam-coverage-unknown",state.examCoverage.notChecked||""));
+      if(state.examCoverage.officialPortalAccess)coverage.append(el("p","exam-coverage-unknown",state.examCoverage.officialPortalAccess));
       panel.append(coverage);
     }
   }
