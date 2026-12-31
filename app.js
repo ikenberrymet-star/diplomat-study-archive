@@ -1764,6 +1764,82 @@
     container.append(section);
   }
 
+
+  function appendDetailedCaseStudy(container, item) {
+    const detail=item.caseDetails;
+    if(item.type!=="case" || !isRecord(detail))return;
+    const section=el("section","case-detailed-study");
+    section.append(el("h3","case-detailed-title","판례 심화 학습"));
+    section.append(el("p","case-detailed-disclaimer",detail.verificationDisclaimer||
+      "추가 해설은 판결문 전수검증이 완료되지 않은 학습용 요약입니다."));
+    if(detail.requiresVerification) {
+      section.append(el("p","case-detailed-warning",
+        "사건번호·재판기관·판결 주문 등 확인이 더 필요한 항목입니다. 판시가 확정된 사실처럼 인용하지 마세요."));
+    }
+    const narrative=el("div","case-detailed-narrative");
+    [
+      ["사건 배경과 사실관계의 이해",detail.detailedBackground],
+      ["판단구조와 법리 연결",detail.judicialReasoning],
+      ["시험 답안에 적용하는 방식",detail.answerApplication],
+      ["혼동하기 쉬운 논점",detail.commonPitfall]
+    ].forEach(([heading,value])=>{
+      if(!value)return;
+      const card=el("div","case-detailed-piece");
+      card.append(el("h4","",heading),el("p","",value));
+      narrative.append(card);
+    });
+    section.append(narrative);
+    const steps=Array.isArray(detail.caseStages)?detail.caseStages:[];
+    if(steps.length){
+      const fold=el("details","case-detailed-steps");
+      fold.append(el("summary","","사건의 이해: 단계별 정리"));
+      const list=el("ol","case-detailed-timeline");
+      steps.forEach(stage=>{
+        if(!isRecord(stage))return;
+        const li=el("li");
+        li.append(el("strong","",text(stage["단계"]||"단계")),el("p","",text(stage["내용"]||"")));
+        list.append(li);
+      });
+      fold.append(list);
+      section.append(fold);
+    }
+    const holdings=Array.isArray(detail.coreHoldings)?detail.coreHoldings:[];
+    if(holdings.length){
+      const fold=el("details","case-detailed-holdings");
+      fold.append(el("summary","","추가 학습용 핵심 판시 정리"));
+      const list=el("ul");
+      holdings.forEach(h=>list.append(el("li","",h)));
+      fold.append(list);section.append(fold);
+    }
+    const references=Array.isArray(detail.visualReferences)?detail.visualReferences:[];
+    if(references.length){
+      const fold=el("details","case-detailed-media");
+      fold.append(el("summary","","관련 지도·사진 탐색 링크 (원본 자료 아님)"));
+      fold.append(el("p","case-detailed-caveat",
+        "외부 페이지를 여는 탐색용 링크로, 실제 판례 사진이나 지도의 정확성·재사용 권한이 확인된 것은 아닙니다."));
+      const ul=el("ul");
+      references.forEach(ref=>{
+        if(!isRecord(ref))return;
+        const url=safeUrl(ref.url);
+        if(!url)return;
+        const li=el("li");
+        const a=el("a","",text(ref["제목"]||"외부 자료 링크"));
+        a.href=url;a.target="_blank";a.rel="noopener noreferrer";
+        li.append(a);
+        if(ref["검증상태"])li.append(el("span","case-media-status"," — "+text(ref["검증상태"])));
+        ul.append(li);
+      });
+      fold.append(ul);section.append(fold);
+    }
+    const check=el("details","case-detailed-verification");
+    check.append(el("summary","","출처 및 검증 상태 확인"));
+    if(detail.sourceStatus)check.append(el("p","", "첨부 패키지의 검증 상태: "+detail.sourceStatus));
+    if(detail.sourceNote)check.append(el("p","", "추가 확인사항: "+detail.sourceNote));
+    check.append(el("p","case-detailed-caveat","위 표시는 첨부 자료의 작성 상태를 옮긴 것으로, 이 홈페이지에서 판결문 원문을 새로 대조했다는 의미가 아닙니다."));
+    section.append(check);
+    container.append(section);
+  }
+
   function openMaterial(id) {
     const item = state.archive.find(
       record => record.id === id
@@ -1867,6 +1943,7 @@
     );
 
     if(item.examSignificance)appendTextSection(area,"수험적 의의",item.examSignificance);
+    appendDetailedCaseStudy(area,item);
     appendExamOutline(
       area,
       item.answerOutline
