@@ -5764,6 +5764,146 @@
           "url": "https://www.cambridge.org/core/books/abs/why-govern/bibliography/98CC514B4375B566FC44BC3BC32B00CA"
         }
       ]
+    },
+    {
+      "id": "ir-theory-mearsheimer-offensive-2001",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "title": "공격적 현실주의",
+      "originalTitle": "The Tragedy of Great Power Politics",
+      "author": "John J. Mearsheimer",
+      "year": 2001,
+      "keywords": [
+        "공격적 현실주의",
+        "상대적 힘",
+        "지역 패권",
+        "무정부성",
+        "강대국"
+      ],
+      "summary": "미어샤이머의 공격적 현실주의는 국제체제의 무정부성과 타국 의도에 대한 불확실성 아래 강대국의 생존 추구가 권력 확대 경쟁으로 이어지는 기제를 설명한다.",
+      "content": "[확인된 원전 기반 설명]\n미어샤이머는 국제체제가 무정부적이며, 강대국이 일정한 공세능력을 갖추고, 상대국의 의도를 확신할 수 없고, 생존을 최우선 목표로 삼으며, 합리적으로 행동한다는 전제를 결합한다. 이런 조건에서 강대국은 상대적 권력을 확대할 유인을 갖는다는 것이 이론의 주요 논증이다.\n\n[원문 인용 — 저서 발췌]\n“great powers seek to maximize their share of world power”\n\n[수험적 해석]\n강대국 경쟁 및 세력균형 논점에서 국가 간 권력분포와 불확실성에 주목한다. 실제 정책을 이론으로 해석하는 것은 논증이며, 개별 사건의 확정된 사실을 의미하지 않는다.\n\n[국내 교재 대조]\n요청하신 한국어 교재 본문과의 직접 대조는 아직 수행하지 않았다.",
+      "examPoints": [
+        "무정부성과 상대의도 불확실성이라는 전제에서 권력 확대 유인이 어떻게 도출되는지 논리적으로 설명.",
+        "방어적 현실주의와 구별하여 단순 생존 목표와 상대적 힘 극대화 전략을 구별."
+      ],
+      "sources": [
+        {
+          "label": "Mearsheimer, The Tragedy of Great Power Politics (W. W. Norton, original 2001; updated edition 2014)",
+          "url": "https://wwnorton.co.uk/books/9780393349276-the-tragedy-of-great-power-politics"
+        }
+      ],
+      "verified": true,
+      "verificationStatus": "원전·출판사 서지 및 확인된 발췌 기준. 한국어 교재 대조 미완료",
+      "relatedIds": [
+        "ir-theory-deudney-ikenberry-1999"
+      ]
+    },
+    {
+      "id": "ir-theory-deudney-ikenberry-1999",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "title": "구조적 자유주의와 자유주의 국제질서",
+      "originalTitle": "The nature and sources of liberal international order",
+      "author": "Daniel Deudney · G. John Ikenberry",
+      "year": 1999,
+      "keywords": [
+        "구조적 자유주의",
+        "자유주의 국제질서",
+        "제도적 구속",
+        "미국 패권",
+        "경제적 개방성",
+        "시민적 정체성"
+      ],
+      "summary": "듀드니와 아이켄베리는 전후 자유주의 국제질서의 지속성을 다섯 가지 맞물린 구조적 특징을 통해 설명한다.",
+      "content": "[검증된 학술논문 초록에 근거한 설명]\n듀드니와 아이켄베리(1999)는 전후 자유주의 국제질서의 특징으로 안보적 상호 구속(co-binding), 미국의 침투적 패권(penetrated hegemony), 반주권적·부분적 강대국(semi-sovereign great powers), 경제적 개방성(economic openness), 시민적 정체성(civic identity)을 제시한다. 이 다섯 요소가 결합해 질서의 지속성을 뒷받침한다는 논지다.\n\n[원문 인용 — 공식 학술지 초록]\n“co-binding security institutions, penetrated American hegemony, semi-sovereign great powers, economic openness, and civic identity”\n\n[수험적 해석]\n국제질서의 지속성과 제도화된 협력을 논할 때 패권국 권력뿐 아니라 제도·상호 구속·개방성의 작동기제를 연결할 수 있다.\n\n[주의]\n‘구조적 자유주의’의 이 대목을 아이켄베리 단독의 창시 또는 단독 저작으로 표시하지 않는다. 이 기록의 핵심 원전은 듀드니와 아이켄베리의 공동 논문이다.",
+      "examPoints": [
+        "다섯 가지 자유주의 질서 구성요소를 분명히 구분하여 논증.",
+        "패권과 제도가 대립하는 개념이라고 단정하지 말고 패권의 제도화에 관한 논리를 검토."
+      ],
+      "sources": [
+        {
+          "label": "Deudney & Ikenberry (1999), Review of International Studies 25(2), 179–196",
+          "url": "https://doi.org/10.1017/S0260210599001795"
+        },
+        {
+          "label": "Ikenberry, After Victory (Princeton University Press, 2001)",
+          "url": "https://press.princeton.edu/books/paperback/9780691050911/after-victory"
+        }
+      ],
+      "verified": true,
+      "verificationStatus": "Cambridge University Press 학술지 초록과 Princeton University Press 서지 대조",
+      "relatedIds": [
+        "ir-theory-mearsheimer-offensive-2001"
+      ]
+    }
+  ],
+  "theoryComparisons": [
+    {
+      "id": "mearsheimer-offensive-vs-deudney-ikenberry-structural",
+      "ids": [
+        "ir-theory-mearsheimer-offensive-2001",
+        "ir-theory-deudney-ikenberry-1999"
+      ],
+      "title": "공격적 현실주의 vs 구조적 자유주의",
+      "status": "원전·학술논문에 근거한 비교 / 수험적 해석 별도 구분",
+      "common": [
+        {
+          "point": "국제질서를 설명할 때 강대국의 권력과 구조적 조건을 중요하게 다룬다.",
+          "basis": "미어샤이머는 국제체제의 무정부성과 강대국 능력·의도 문제를 분석하고, 듀드니·아이켄베리는 미국 패권을 전후 질서의 주요 구성요소로 다룬다.",
+          "type": "연구자가 구성한 공통점(비교·추론)"
+        },
+        {
+          "point": "개별 지도자의 선택만이 아닌 국제체제 수준에서 반복되는 질서 형성을 설명하려 한다.",
+          "basis": "두 원전의 연구대상과 설명수준을 비교한 수험적 정리.",
+          "type": "비교·추론"
+        }
+      ],
+      "differences": [
+        {
+          "dimension": "중심 문제",
+          "left": "생존을 추구하는 강대국이 왜 상대적 권력 확대를 도모하는가?",
+          "right": "전후 서방 자유주의 국제질서가 왜 형성되고 지속되는가?"
+        },
+        {
+          "dimension": "핵심 설명기제",
+          "left": "무정부성·공세 능력·의도 불확실성이 낳는 힘의 경쟁",
+          "right": "안보적 상호 구속·침투적 패권·부분적 강대국·경제적 개방성·시민적 정체성"
+        },
+        {
+          "dimension": "패권의 의미",
+          "left": "지역 패권을 달성하려는 강대국의 권력 추구가 핵심",
+          "right": "미국의 패권이 제도와 결합하여 질서를 지탱하는 구조에 주목"
+        },
+        {
+          "dimension": "국제제도의 위치",
+          "left": "핵심 인과설명은 힘의 분포와 국가의 전략적 유인에 초점",
+          "right": "상호 구속과 공동 제도 자체가 질서를 구성하는 핵심 요소"
+        },
+        {
+          "dimension": "분석의 주된 범위",
+          "left": "강대국 일반의 경쟁과 지역 패권의 추구",
+          "right": "냉전기 이후를 포함한 미국·유럽·아시아 파트너 간 전후 자유주의 질서"
+        }
+      ],
+      "examNote": "[수험적 추론] 공통점은 패권·권력·질서라는 분석 대상에 있고, 차이는 ‘권력 경쟁의 유인’을 강조하는가 ‘제도적으로 조직된 질서의 지속성’을 강조하는가에 있다. 이 대비는 두 이론의 서로 다른 연구문제를 단순화한 분석 틀이므로 어느 이론이 모든 사례에 우월하다는 주장으로 확장하지 않는다.",
+      "sources": [
+        {
+          "label": "Mearsheimer, The Tragedy of Great Power Politics",
+          "url": "https://wwnorton.co.uk/books/9780393349276-the-tragedy-of-great-power-politics"
+        },
+        {
+          "label": "Deudney & Ikenberry (1999), Review of International Studies",
+          "url": "https://doi.org/10.1017/S0260210599001795"
+        },
+        {
+          "label": "Ikenberry, After Victory (2001)",
+          "url": "https://press.princeton.edu/books/paperback/9780691050911/after-victory"
+        }
+      ]
     }
   ]
 }
