@@ -29,6 +29,7 @@
     studyReferences: [],
     examAnswerPatterns: [],
     examCoverage: null,
+    examAnalyses: [],
     selectedTheories: [],
     irTopicFilter:"all",
     irBooksExpanded:false,
@@ -584,6 +585,7 @@
       state.studyReferences = Array.isArray(payload.studyReferences) ? payload.studyReferences.filter(isRecord) : [];
       state.examAnswerPatterns = Array.isArray(payload.examAnswerPatterns) ? payload.examAnswerPatterns.filter(isRecord) : [];
       state.examCoverage = isRecord(payload.examCoverage) ? payload.examCoverage : null;
+      state.examAnalyses = Array.isArray(payload.examAnalyses) ? payload.examAnalyses.filter(isRecord) : [];
       state.theoryComparisons = Array.isArray(payload.theoryComparisons) ? payload.theoryComparisons.filter(record =>
         isRecord(record) && Array.isArray(record.ids) && record.ids.length === 2
       ) : [];
@@ -1038,6 +1040,7 @@
     renderTheoryComparisonPanel();
     renderStudyReferences();
     renderExamMethodPanel();
+    renderExamAnalysisPanel();
 
     $("archive-empty").hidden = items.length > 0;
 
@@ -1606,6 +1609,34 @@
     container.append(table);
   }
 
+
+
+  function renderExamAnalysisPanel(){
+    const root=$("archive-list");if(!root)return;
+    let panel=$("exam-analyses-panel");
+    if(!panel){panel=el("section","exam-analyses-panel");panel.id="exam-analyses-panel";root.parentNode.insertBefore(panel,root);}
+    panel.replaceChildren();
+    const p=state.studyPath;
+    const isCore=["국제정치학","국제법","경제학"].includes(p.subject);
+    const show=isCore&&p.section==="기출";
+    panel.hidden=!show;if(!show)return;
+    const data=state.examAnalyses.find(x=>x.subject===p.subject);
+    if(!data)return;
+    panel.append(el("h3","",p.subject+" 기출의 반복 논점과 답안 작성법"));
+    panel.append(el("p","exam-analysis-scope",data.scope||""));
+    for(const t of (data.themes||[])){
+      const card=el("details","exam-analysis-theme");
+      card.append(el("summary","",t.name+" · "+(t.years||"")));
+      card.append(el("p","",t.method||""));
+      if(Array.isArray(t.examples)){
+        const list=el("ul");
+        t.examples.forEach(x=>list.append(el("li","",x)));
+        card.append(list);
+      }
+      panel.append(card);
+    }
+    panel.append(el("p","answer-guide-caution","위 반복 논점 분석은 2020~2026년 사용자 제공 원본 문제지를 바탕으로 한 학습용 분류이며, 다음 시험의 출제나 공식 채점기준을 예측한 것이 아닙니다."));
+  }
 
   function renderExamMethodPanel(){
     const list=$("archive-list");if(!list)return;
