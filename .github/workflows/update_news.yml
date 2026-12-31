@@ -120,6 +120,16 @@ jobs:
           git commit -m 'chore: update public news metadata [skip ci]'
           git push origin "HEAD:${GITHUB_REF_NAME}"
 
+      - name: Validate site scripts and JSON before deployment
+        if: steps.mode.outputs.publish == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m py_compile crawler.py
+          python -m json.tool archive.json > /dev/null
+          python -m json.tool news.json > /dev/null
+          node --check app.js
+
       - name: Package website files
         if: steps.mode.outputs.publish == 'true'
         shell: bash
