@@ -6568,6 +6568,94 @@
           "url": "https://press.princeton.edu/books/paperback/9780691050911/after-victory"
         }
       ]
+    },
+    {
+      "id": "walt-threat-vs-schweller-underbalancing",
+      "ids": [
+        "ir-theory-walt-balance-threat",
+        "ir-theory-schweller-underbalancing"
+      ],
+      "title": "위협균형론과 과소균형론",
+      "status": "학술지와 대학출판사 공개 자료에 근거한 대조. 공통점은 수험적 비교·추론으로 표시.",
+      "common": [
+        {
+          "point": "외부 위협에 대한 국가의 반응을 설명하려는 현실주의 계열의 연구다.",
+          "basis": "왈트는 동맹 선택, 스웰러는 위협에도 충분히 균형을 이루지 못하는 경우를 연구한다.",
+          "type": "비교·추론"
+        }
+      ],
+      "differences": [
+        {
+          "dimension": "핵심 질문",
+          "left": "국가는 어떠한 상대를 위협으로 보고 동맹을 형성하는가?",
+          "right": "위협을 받아도 왜 국가가 충분히 균형 행동을 하지 않는가?"
+        },
+        {
+          "dimension": "설명 변수",
+          "left": "위협 판단 및 대외 동맹관계",
+          "right": "엘리트 합의·엘리트 응집성·사회적 결속·정권 취약성"
+        },
+        {
+          "dimension": "설명 대상",
+          "left": "동맹 선택과 위협에 대한 정렬",
+          "right": "균형 행동의 실패 또는 부족"
+        }
+      ],
+      "examNote": "[수험적 추론] 두 학설은 단순히 서로 반대되는 예측이 아니라 서로 다른 문제를 설명한다. 외부 위협의 성격과 국내적 대응 역량을 분리해서 답안을 작성하는 것이 유용하다.",
+      "sources": [
+        {
+          "label": "Walt, Testing theories of alliance formation (1988)",
+          "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/testing-theories-of-alliance-formation-the-case-of-southwest-asia/E0FCF64F81CEB357BF509367786CB21C"
+        },
+        {
+          "label": "Schweller, Unanswered Threats (2006)",
+          "url": "https://press.princeton.edu/books/ebook/9781400837854/unanswered-threats-pdf"
+        }
+      ]
+    },
+    {
+      "id": "oye-cooperation-vs-keohane-institutions",
+      "ids": [
+        "ir-theory-oye-cooperation",
+        "ir-theory-keohane-1984"
+      ],
+      "title": "오이의 무정부하 협력론과 코헤인의 신자유제도주의",
+      "status": "국제정치학 학술지 논문과 프린스턴대 출판사 원전 소개에 근거한 비교.",
+      "common": [
+        {
+          "point": "무정부적 국제체제에서도 국가 간 협력이 가능하다는 문제의식을 공유한다.",
+          "basis": "오이는 상호작용 조건을, 코헤인은 국제레짐과 제도의 지속을 검토한다.",
+          "type": "비교·추론"
+        }
+      ],
+      "differences": [
+        {
+          "dimension": "주요 문제",
+          "left": "국가들이 어떠한 게임 조건에서 협력하는가?",
+          "right": "패권이 약화된 뒤에도 협력 및 레짐이 유지될 수 있는가?"
+        },
+        {
+          "dimension": "핵심 요인",
+          "left": "보수구조·미래의 그림자·참여자 수",
+          "right": "국제레짐을 통한 분권적 협력의 촉진"
+        },
+        {
+          "dimension": "분석 강조점",
+          "left": "전략적 상호작용 조건",
+          "right": "제도화된 협력의 지속"
+        }
+      ],
+      "examNote": "[수험적 추론] 반복게임의 협력 조건을 설명한 뒤 국제제도가 그러한 조건의 지속·조정에 기여할 수 있음을 연결하되, 코헤인이 오이의 논문을 그대로 반복했다고 단정하지 않는다.",
+      "sources": [
+        {
+          "label": "Oye (1985), Explaining Cooperation under Anarchy",
+          "url": "https://www.cambridge.org/core/journals/world-politics/article/abs/explaining-cooperation-under-anarchy-hypotheses-and-strategies/41571109E8484EE0F69516A2A00EFE63"
+        },
+        {
+          "label": "Keohane, After Hegemony (1984)",
+          "url": "https://press.princeton.edu/books/paperback/9780691122489/after-hegemony"
+        }
+      ]
     }
   ],
   "studyReferences": [
