@@ -1871,11 +1871,9 @@
       area,
       item.answerOutline
     );
-    if(item.subject==="국제정치학"){
-      appendExamWritingFramework(area,item);
-      appendAnswerGuide(area,item.answerGuide);
-      if(item.type==="exam")appendExamGuidance(area,item);
-    }
+    if(item.subject==="국제정치학")appendExamWritingFramework(area,item);
+    appendAnswerGuide(area,item.answerGuide);
+    if(item.type==="exam")appendExamGuidance(area,item);
 
     if (item.relatedIds.length) {
       const related = item.relatedIds
