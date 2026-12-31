@@ -2992,3 +2992,11 @@ dialog.modal[open] {
 .study-year-heading {grid-column:1/-1;border-bottom:2px solid #142d49;margin:14px 0 0;padding:10px 0 7px;font-size:18px}
 .study-verify {display:inline-block;border-radius:4px;padding:4px 7px;font-size:11px;background:#fff3df;color:#875e1d}
 @media(max-width:600px) {.study-navigation .study-nav-button{font-size:12px;padding:8px 10px}.study-topnav{gap:2px}.study-navigation .study-topnav .study-nav-button{padding:10px 8px}}
+
+
+.case-paste-section{margin:0 0 22px;padding:18px;border:1px solid #d9c8aa;border-radius:7px;background:#f8fafc;display:grid;gap:10px}
+.case-paste-section h3{font-size:17px;margin:0;color:#142d49}
+.case-paste-section p{margin:0;color:#617084;font-size:13px}
+.case-paste-section label{display:grid;gap:6px;font-size:13px;font-weight:650}
+.case-paste-section textarea,.case-paste-section input,.case-paste-section select{width:100%;box-sizing:border-box;padding:10px;border-radius:4px;border:1px solid #cbd5e1;font:inherit;background:#fff}
+.case-paste-section button{justify-self:start}
