@@ -3083,3 +3083,7 @@ dialog.modal[open] {
 .related-study-button{display:inline-block;white-space:normal;text-align:left;margin:5px 6px 5px 0;max-width:100%;line-height:1.6}
 .exam-link-disclaimer{font-size:12px;color:#617084}
 @media(max-width:550px){.exam-writing-rows{grid-template-columns:1fr}.exam-writing-rows dt{border-bottom:0}.exam-writing-rows dd{padding-top:5px}}
+
+/* Official source link for written examination originals */
+.exam-official-index-link{display:inline-flex;align-items:center;margin:8px 0 12px;padding:10px 14px;border:1px solid #c4a876;border-radius:5px;color:#193a5e;background:#f8f5ed;font-weight:650;text-decoration:underline;font-size:14px}
+.exam-official-index-link:hover{background:#efe9dc}
