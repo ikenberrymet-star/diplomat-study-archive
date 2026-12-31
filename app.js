@@ -1884,6 +1884,65 @@
     return $(id).value.trim();
   }
 
+
+  function enableCasePaste() {
+    const form=$("json-generator-form");if(!form||$("case-paste-box"))return;
+    const section=el("section","case-paste-section");
+    const heading=el("h3","","판례 원고 한번에 붙여넣기");
+    const help=el("p","","다른 채팅에서 만든 '사건명: ... 핵심쟁점: ...' 형식의 원고를 붙여넣고 자동 분류하세요. 분류 결과를 확인한 뒤 JSON을 생성합니다.");
+    const input=document.createElement("textarea");
+    input.id="case-paste-box";input.rows=9;input.placeholder="사건명: ...\\n영문 사건명: ...\\n연도: ...\\n테마: 국제법\\n단원: ...\\n\\n핵심쟁점:\\n- ...\\n\\n사실관계:\\n...";
+    const parse=makeButton("원고 자동 분류","study-add-case",()=>{
+      const source=input.value.trim();if(!source){toast("원고를 입력해 주세요.","warning");return;}
+      const fields={};let key="";
+      const aliases={"사건명":"title","영문 사건명":"original","영문사건명":"original","연도":"year","재판기관":"court","테마":"theme","단원":"chapter",
+        "핵심쟁점":"issues","핵심 쟁점":"issues","사실관계":"facts","법리 및 판시":"holdings","법리 및 판시요지":"holdings",
+        "수험적 의의":"exam","관련조문":"legal","관련 조문":"legal","키워드":"keywords","공식출처":"source","공식 출처":"source","검증상태":"verification"};
+      for(const line of source.split(/\\r?\\n/)){
+        const m=/^\\s*([^:：]{2,18})\\s*[:：]\\s*(.*)$/.exec(line);
+        if(m&&aliases[m[1].trim()]){key=aliases[m[1].trim()];fields[key]=[m[2].trim()];}
+        else if(key){fields[key].push(line.trim());}
+      }
+      const txt=k=>(fields[k]||[]).join("\\n").trim();
+      const items=k=>txt(k).split(/\\n/).map(x=>x.replace(/^[-•*]\\s*/,"").trim()).filter(Boolean).join("\\n");
+      const set=(id,v)=>{if($(id)&&v)$(id).value=v;};
+      set("gen-type","case");changeGeneratorType();
+      set("gen-subject","국제법");set("gen-title",txt("title"));set("gen-original-title",txt("original"));
+      set("gen-year",(txt("year").match(/\\d{4}/)||[])[0]||"");set("gen-court",txt("court"));
+      set("gen-issues",items("issues"));set("gen-content",txt("facts"));set("gen-holdings",items("holdings"));
+      set("gen-exam-points",txt("exam"));set("gen-legal-bases",items("legal"));
+      set("gen-keywords",txt("keywords").replace(/\\n/g,", "));
+      set("gen-source-url",(txt("source").match(/https?:\\/\\/[^\\s]+/)||[])[0]||"");
+      set("case-theme",txt("theme")||"국제법");set("case-chapter",txt("chapter"));
+      set("case-facts",txt("facts"));set("case-exam-significance",txt("exam"));
+      if($("gen-id")&&!$("gen-id").value.trim()){
+        const n=Date.now().toString(36);$("gen-id").value="case-"+n;
+      }
+      toast("원고 항목을 입력칸으로 분류했습니다. 내용을 검토하세요.");
+    });
+    section.append(heading,help,input,parse);
+    const themeLabel=el("label","","판례 테마");
+    const theme=document.createElement("select");theme.id="case-theme";
+    ["국제법","국제경제법"].forEach(x=>theme.add(new Option(x,x)));themeLabel.append(theme);
+    const chapterLabel=el("label","","단원");
+    const chapter=document.createElement("input");chapter.id="case-chapter";chapter.placeholder="예: 제1장 국제법의 법원";chapterLabel.append(chapter);
+    const factsLabel=el("label","","사실관계");
+    const facts=document.createElement("textarea");facts.id="case-facts";facts.rows=5;factsLabel.append(facts);
+    const examLabel=el("label","","수험적 의의");
+    const exam=document.createElement("textarea");exam.id="case-exam-significance";exam.rows=4;examLabel.append(exam);
+    section.append(themeLabel,chapterLabel,factsLabel,examLabel);
+    form.prepend(section);
+    const exportBtn=makeButton("기존 판례와 합친 archive.json 다운로드","secondary-button",()=>{
+      try {
+        const e=JSON.parse($("generated-json").value);
+        const items=[...state.archive.filter(x=>x.id!==e.id),e];
+        downloadJson({schemaVersion:1,updatedAt:new Date().toISOString().slice(0,10),items},"archive.json");
+        toast("기존 자료를 포함한 통합 archive.json 파일을 내려받았습니다.");
+      }catch{toast("먼저 JSON을 생성해 주세요.","warning");}
+    });
+    const output=$("generator-output-section");if(output)output.append(exportBtn);
+  }
+
   function generateJson(event) {
     event.preventDefault();
 
@@ -1956,8 +2015,15 @@
     };
 
     if (type === "case") {
-      entry.theme=state.studyPath.branch==="국제경제법"?"국제경제법":"국제법";
+      entry.theme=$("case-theme")?.value || (state.studyPath.branch==="국제경제법"?"국제경제법":"국제법");
       entry.category=entry.theme;entry.subsection="판례";
+      const chapterText=$("case-chapter")?.value.trim()||"";
+      const match=/^제(\\d+)장\\s*(.*)$/.exec(chapterText);
+      entry.chapter=match?Number(match[1]):null;entry.chapterTitle=match?match[2]:chapterText;
+      entry.facts=$("case-facts")?.value.trim()||"";
+      entry.examSignificance=$("case-exam-significance")?.value.trim()||"";
+      entry.verified=$("gen-verified").checked;
+      entry.verificationStatus=entry.verified?"작성자 확인":"공식 판결문 대조 필요";
       entry.originalTitle =
         value("gen-original-title");
 
@@ -2471,6 +2537,7 @@
 
     switchView("archive");
     renderStudyNav();
+    enableCasePaste();
     changeGeneratorType();
     updateStats();
 
