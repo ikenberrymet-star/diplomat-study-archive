@@ -12,9 +12,8 @@
 
   const SOURCE_LABELS = {
     ifans: "국립외교원",
-    mofa: "외교부",
-    foreign_affairs: "Foreign Affairs",
-    foreign_policy: "Foreign Policy"
+    asan: "아산정책연구원",
+    sejong: "세종연구소"
   };
 
   const TYPE_LABELS = {
@@ -1254,7 +1253,7 @@
       items.length > 0;
 
     $("news-result-count").textContent =
-      `${items.length}개 기사 / 전체 ${state.news.length}개`;
+      `${items.length}개 연구자료 / 전체 ${state.news.length}개`;
   }
 
   function toggleScrap(item) {
