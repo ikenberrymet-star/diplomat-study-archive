@@ -5288,6 +5288,362 @@
       "verificationStatus": "사건 특정·주문 검증 필요",
       "verificationNote": "국내판결 사건번호 확인 필요 / 표시된 링크는 개별 사건 판결문이 아닌 공식 검색사이트입니다.",
       "relatedIds": []
+    },
+    {
+      "id": "ir-theory-waltz-1979",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "title": "구조적 현실주의: 무정부성과 국제체제의 구조",
+      "year": 1979,
+      "author": "Kenneth N. Waltz",
+      "originalTitle": "Theory of International Politics (1979)",
+      "keywords": [
+        "구조적 현실주의",
+        "무정부성",
+        "능력 분포",
+        "세력균형"
+      ],
+      "summary": "국제체제의 무정부성과 국가 간 능력 분포를 중심으로 국제정치의 반복적 패턴을 설명하는 체제 수준 접근.",
+      "content": "[자료 확인 범위] 출판사 및 대학 도서관 서지에서 저서의 저자·발행연도와 주요 장(정치구조, 무정부적 질서, 세력균형 등)을 확인하였다. 특정 국가의 개별 외교결정이 아니라 체제적 제약을 설명하는 이론이라는 설명도 출판사 안내에서 확인된다.\n\n[원문 인용] 해당 주장의 정확한 원문 문구는 아직 확인되지 않아 인용하지 않았습니다.",
+      "examPoints": [
+        "체제 수준 설명과 국가별 외교정책 설명을 혼동하지 말 것."
+      ],
+      "relatedIds": [],
+      "verified": true,
+      "verificationStatus": "제시한 학술지·출판사 자료 범위에서 확인. 지정 한국어 수험교재 본문 대조는 미완료",
+      "sources": [
+        {
+          "label": "Kenneth N. Waltz, Theory of International Politics (1979)",
+          "url": "https://waveland.com/browse.php?t=530"
+        }
+      ]
+    },
+    {
+      "id": "ir-theory-jervis-1978",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "title": "안보딜레마 및 공세·방어 균형",
+      "year": 1978,
+      "author": "Robert Jervis",
+      "originalTitle": "Cooperation under the Security Dilemma (World Politics 30(2), 1978)",
+      "keywords": [
+        "안보딜레마",
+        "공세·방어균형",
+        "죄수의 딜레마"
+      ],
+      "summary": "한 국가의 안보 증진 정책이 타국의 안보를 약화시킬 수 있으며, 공세·방어의 상대적 우위 및 식별 가능성이 협력 전망에 영향을 준다.",
+      "content": "[자료 확인 범위] 학술지 초록은 안보딜레마, 죄수의 딜레마 모형, 방어 우위 여부, 공세·방어 태세 구별 가능성의 중요성을 명시한다.\n\n[확인된 원문 발췌] “policies which increase one state's security tend to decrease that of others”\n※ 발췌는 원어 그대로이며 위의 설명은 별도의 한국어 학습 요약입니다.",
+      "examPoints": [
+        "상호 군비증강을 단순한 공격의사 증거로 보지 말고 공세·방어 균형과 상대 의도 식별 가능성을 분리해 논증."
+      ],
+      "relatedIds": [],
+      "verified": true,
+      "verificationStatus": "제시한 학술지·출판사 자료 범위에서 확인. 지정 한국어 수험교재 본문 대조는 미완료",
+      "sources": [
+        {
+          "label": "Robert Jervis, Cooperation under the Security Dilemma (World Politics 30(2), 1978)",
+          "url": "https://www.cambridge.org/core/journals/world-politics/article/abs/cooperation-under-the-security-dilemma/C8907431CCEFEFE762BFCA32F091C526"
+        }
+      ]
+    },
+    {
+      "id": "ir-theory-wendt-1992",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "title": "구성주의: 무정부성의 사회적 구성",
+      "year": 1992,
+      "author": "Alexander Wendt",
+      "originalTitle": "Anarchy is what states make of it (International Organization 46(2), 1992)",
+      "keywords": [
+        "구성주의",
+        "정체성",
+        "규범",
+        "상호작용"
+      ],
+      "summary": "무정부성이 특정 국가관계를 필연적으로 적대적으로 만든다는 해석을 비판하고 상호작용·학습·정체성의 역할을 강조한다.",
+      "content": "[자료 확인 범위] 학술지의 논문 제목 및 초록은 구조(무정부성·능력분포)와 과정(상호작용·학습)의 논쟁을 명시한다.\n\n[확인된 원문 발췌] “Anarchy is what states make of it”\n※ 발췌는 원어 그대로이며 위의 설명은 별도의 한국어 학습 요약입니다.",
+      "examPoints": [
+        "구조적 현실주의와 대비 시 무정부성 그 자체와 그 사회적 의미를 구별할 것."
+      ],
+      "relatedIds": [],
+      "verified": true,
+      "verificationStatus": "제시한 학술지·출판사 자료 범위에서 확인. 지정 한국어 수험교재 본문 대조는 미완료",
+      "sources": [
+        {
+          "label": "Alexander Wendt, Anarchy is what states make of it (International Organization 46(2), 1992)",
+          "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/anarchy-is-what-states-make-of-it-the-social-construction-of-power-politics/B03BC7C9AAC5211B6DC319C077C1A854"
+        }
+      ]
+    },
+    {
+      "id": "ir-theory-keohane-1984",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "title": "신자유제도주의와 패권 이후의 협력",
+      "year": 1984,
+      "author": "Robert O. Keohane",
+      "originalTitle": "After Hegemony: Cooperation and Discord in the World Political Economy (1984)",
+      "keywords": [
+        "신자유제도주의",
+        "국제제도",
+        "국제레짐",
+        "패권"
+      ],
+      "summary": "패권국의 지배가 약해져도 국제제도가 국가 간 분권적 협력을 유지하는 데 기여할 가능성을 설명한다.",
+      "content": "[자료 확인 범위] 프린스턴대 출판사는 본서가 패권 이후의 협력 가능성을 다루고 국제레짐을 통해 협력이 이루어지는 과정을 분석한다고 소개한다. 거래비용·정보 제공 등 구체적 작동기제에 대한 정밀 인용은 원전 본문 대조 전까지 확정적으로 제시하지 않는다.\n\n[원문 인용] 해당 주장의 정확한 원문 문구는 아직 확인되지 않아 인용하지 않았습니다.",
+      "examPoints": [
+        "패권안정론과 신자유제도주의를 비교할 때 패권의 지속 여부와 협력의 지속 가능성을 구별할 것."
+      ],
+      "relatedIds": [],
+      "verified": true,
+      "verificationStatus": "제시한 학술지·출판사 자료 범위에서 확인. 지정 한국어 수험교재 본문 대조는 미완료",
+      "sources": [
+        {
+          "label": "Robert O. Keohane, After Hegemony: Cooperation and Discord in the World Political Economy (1984)",
+          "url": "https://press.princeton.edu/books/paperback/9780691122489/after-hegemony"
+        }
+      ]
+    },
+    {
+      "id": "ir-theory-putnam-1988",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "title": "양면게임 이론: 국내정치와 국제협상",
+      "year": 1988,
+      "author": "Robert D. Putnam",
+      "originalTitle": "Diplomacy and domestic politics: the logic of two-level games (International Organization 42(3), 1988)",
+      "keywords": [
+        "양면게임",
+        "비준",
+        "국내연합",
+        "국제협상"
+      ],
+      "summary": "대외 협상과 국내 승인 과정이 결합되어 협상가의 선택과 합의 가능 범위에 영향을 준다는 모형.",
+      "content": "[자료 확인 범위] 학술지 초록은 국제합의에 대한 국내 비준(공식·비공식)과 국내 정치 연합, 제도, 협상 전략을 분석 대상으로 명시한다.\n\n[확인된 원문 발췌] “Domestic politics and international relations are often inextricably entangled”\n※ 발췌는 원어 그대로이며 위의 설명은 별도의 한국어 학습 요약입니다.",
+      "examPoints": [
+        "국제적 타결과 국내적 수용의 두 층위를 구별하고 비준 제약을 협상조건의 일부로 분석할 것."
+      ],
+      "relatedIds": [],
+      "verified": true,
+      "verificationStatus": "제시한 학술지·출판사 자료 범위에서 확인. 지정 한국어 수험교재 본문 대조는 미완료",
+      "sources": [
+        {
+          "label": "Robert D. Putnam, Diplomacy and domestic politics: the logic of two-level games (International Organization 42(3), 1988)",
+          "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/diplomacy-and-domestic-politics-the-logic-of-twolevel-games/B2E11FB757C4465C4097015BD421035F"
+        }
+      ]
+    },
+    {
+      "id": "ir-history-paris-1919",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "외교사",
+      "subsection": "외교사",
+      "title": "파리강화회의와 베르사유조약",
+      "year": 1919,
+      "summary": "제1차 세계대전 이후 파리강화회의에서 전후 평화조건을 협상하고 국제연맹 창설을 추진하였다.",
+      "keywords": [
+        "파리강화회의",
+        "베르사유조약",
+        "국제연맹",
+        "집단안보"
+      ],
+      "content": "[공식 역사자료에서 확인된 사실]\n파리강화회의는 1919년 1월 개최되었다. 영국·프랑스·미국·이탈리아의 대표가 핵심 협상을 주도했고 베르사유조약은 국제연맹 창설 계획을 포함하였다.\n\n[시험 답안 활용을 위한 분석·추론]\n전후 질서 구축에서 승전국의 협상구조, 집단안보 제도 및 조약의 정치적 한계를 구별해 논증.\n\n[교재 대조 상태]\n『세계외교사』(김용구), 『국제관계사』(박건영)의 해당 서술 및 쪽수는 직접 확인되지 않았습니다. 이 항목은 아래 공식 자료에 근거한 독립적인 정리입니다.",
+      "examPoints": [
+        "전후 질서 구축에서 승전국의 협상구조, 집단안보 제도 및 조약의 정치적 한계를 구별해 논증."
+      ],
+      "relatedIds": [],
+      "verified": true,
+      "verificationStatus": "제시한 공식 역사자료의 범위에서 확인, 한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "공식 역사자료",
+          "url": "https://history.state.gov/milestones/1914-1920/paris-peace"
+        }
+      ]
+    },
+    {
+      "id": "ir-history-un-1945",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "외교사",
+      "subsection": "외교사",
+      "title": "국제연합 창설과 유엔헌장",
+      "year": 1945,
+      "summary": "1945년 유엔헌장의 서명과 발효로 전후 집단안보·국제협력 질서의 제도적 기반이 형성되었다.",
+      "keywords": [
+        "유엔 창설",
+        "유엔헌장",
+        "집단안보",
+        "1945"
+      ],
+      "content": "[공식 역사자료에서 확인된 사실]\n유엔헌장은 1945년 6월 26일 샌프란시스코에서 서명되고 같은 해 10월 24일 발효되었다.\n\n[시험 답안 활용을 위한 분석·추론]\n국제연맹과 유엔의 차이를 설명할 때 유엔헌장의 구체적 기관구조·집단안보 조항과 연결.\n\n[교재 대조 상태]\n『세계외교사』(김용구), 『국제관계사』(박건영)의 해당 서술 및 쪽수는 직접 확인되지 않았습니다. 이 항목은 아래 공식 자료에 근거한 독립적인 정리입니다.",
+      "examPoints": [
+        "국제연맹과 유엔의 차이를 설명할 때 유엔헌장의 구체적 기관구조·집단안보 조항과 연결."
+      ],
+      "relatedIds": [],
+      "verified": true,
+      "verificationStatus": "제시한 공식 역사자료의 범위에서 확인, 한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "공식 역사자료",
+          "url": "https://www.un.org/en/about-us/un-charter"
+        }
+      ]
+    },
+    {
+      "id": "ir-history-truman-1947",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "외교사",
+      "subsection": "외교사",
+      "title": "트루먼 독트린과 냉전 초기 미국의 대외정책",
+      "year": 1947,
+      "summary": "트루먼 대통령의 1947년 의회 연설을 통해 그리스·튀르키예 지원 및 공산주의 확산 억제가 미국 대외정책의 핵심 의제로 부각되었다.",
+      "keywords": [
+        "트루먼 독트린",
+        "냉전",
+        "봉쇄"
+      ],
+      "content": "[공식 역사자료에서 확인된 사실]\n1947년 3월 12일 트루먼은 그리스·튀르키예 지원을 위해 의회에 약 4억 달러를 요청하였다. 미국 국무부 역사자료는 이를 미국의 대외 관여 정책 전환으로 평가한다.\n\n[시험 답안 활용을 위한 분석·추론]\n냉전 형성의 계기를 국내정치·지역정세·대외 관여 확대의 층위에서 구별해 서술.\n\n[교재 대조 상태]\n『세계외교사』(김용구), 『국제관계사』(박건영)의 해당 서술 및 쪽수는 직접 확인되지 않았습니다. 이 항목은 아래 공식 자료에 근거한 독립적인 정리입니다.",
+      "examPoints": [
+        "냉전 형성의 계기를 국내정치·지역정세·대외 관여 확대의 층위에서 구별해 서술."
+      ],
+      "relatedIds": [],
+      "verified": true,
+      "verificationStatus": "제시한 공식 역사자료의 범위에서 확인, 한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "공식 역사자료",
+          "url": "https://history.state.gov/milestones/1945-1952/truman-doctrine"
+        }
+      ]
+    },
+    {
+      "id": "ir-history-nato-1949",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "외교사",
+      "subsection": "외교사",
+      "title": "북대서양조약기구(NATO) 창설",
+      "year": 1949,
+      "summary": "1949년 북대서양조약 체결로 유럽·북미 국가들의 집단방위 동맹이 출범했다.",
+      "keywords": [
+        "NATO",
+        "동맹",
+        "집단방위",
+        "냉전"
+      ],
+      "content": "[공식 역사자료에서 확인된 사실]\n1949년 미국·캐나다 및 서유럽 국가들이 북대서양조약에 서명하였다. 회원국들은 특정 지역에서의 공격을 공동 안보 문제로 다루는 집단방위 체계를 구성하였다.\n\n[시험 답안 활용을 위한 분석·추론]\n집단안보(UN)와 집단방위(NATO)를 구별하고, 냉전기 동맹의 제도화를 논증.\n\n[교재 대조 상태]\n『세계외교사』(김용구), 『국제관계사』(박건영)의 해당 서술 및 쪽수는 직접 확인되지 않았습니다. 이 항목은 아래 공식 자료에 근거한 독립적인 정리입니다.",
+      "examPoints": [
+        "집단안보(UN)와 집단방위(NATO)를 구별하고, 냉전기 동맹의 제도화를 논증."
+      ],
+      "relatedIds": [],
+      "verified": true,
+      "verificationStatus": "제시한 공식 역사자료의 범위에서 확인, 한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "공식 역사자료",
+          "url": "https://history.state.gov/milestones/1945-1952/nato"
+        }
+      ]
+    },
+    {
+      "id": "ir-history-cuba-1962",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "외교사",
+      "subsection": "외교사",
+      "title": "쿠바 미사일 위기",
+      "year": 1962,
+      "summary": "미국·소련 간 핵전쟁 위험이 급증한 1962년 위기로, 위기관리·억제·외교적 타협의 대표 사례이다.",
+      "keywords": [
+        "쿠바 미사일 위기",
+        "위기관리",
+        "핵억제",
+        "냉전"
+      ],
+      "content": "[공식 역사자료에서 확인된 사실]\n1962년 소련의 쿠바 미사일 배치와 미국의 발견 및 해상 격리조치 이후 양측 지도자들은 공개·비공개 경로로 협의했다. 소련 미사일 철수 이후 양국은 직접 연락체계 구축과 군비통제 논의를 강화했다.\n\n[시험 답안 활용을 위한 분석·추론]\n그레이엄 앨리슨의 의사결정 모형과 연결해 분석할 수 있으나, 본 항목은 앨리슨 저서의 특정 모형별 설명을 직접 인용한 것이 아니다.\n\n[교재 대조 상태]\n『세계외교사』(김용구), 『국제관계사』(박건영)의 해당 서술 및 쪽수는 직접 확인되지 않았습니다. 이 항목은 아래 공식 자료에 근거한 독립적인 정리입니다.",
+      "examPoints": [
+        "그레이엄 앨리슨의 의사결정 모형과 연결해 분석할 수 있으나, 본 항목은 앨리슨 저서의 특정 모형별 설명을 직접 인용한 것이 아니다."
+      ],
+      "relatedIds": [],
+      "verified": true,
+      "verificationStatus": "제시한 공식 역사자료의 범위에서 확인, 한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "공식 역사자료",
+          "url": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis"
+        }
+      ]
+    },
+    {
+      "id": "ir-history-china-1972",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "외교사",
+      "subsection": "외교사",
+      "title": "닉슨 방중과 상하이 공동성명",
+      "year": 1972,
+      "summary": "1972년 미·중 관계 개선의 중요한 전기로, 이후 미·중 수교 과정 및 냉전 삼각외교의 맥락에서 검토된다.",
+      "keywords": [
+        "닉슨 방중",
+        "상하이 공동성명",
+        "미중관계",
+        "삼각외교"
+      ],
+      "content": "[공식 역사자료에서 확인된 사실]\n리처드 닉슨 미국 대통령은 1972년 2월 21~28일 중국을 방문했고, 양국은 상하이 공동성명을 발표했다. 양국 수교는 1979년에 이루어졌다.\n\n[시험 답안 활용을 위한 분석·추론]\n1972년 관계 개선과 1979년 공식 수교를 구별하고 미·소·중 전략구도의 변화를 분석.\n\n[교재 대조 상태]\n『세계외교사』(김용구), 『국제관계사』(박건영)의 해당 서술 및 쪽수는 직접 확인되지 않았습니다. 이 항목은 아래 공식 자료에 근거한 독립적인 정리입니다.",
+      "examPoints": [
+        "1972년 관계 개선과 1979년 공식 수교를 구별하고 미·소·중 전략구도의 변화를 분석."
+      ],
+      "relatedIds": [],
+      "verified": true,
+      "verificationStatus": "제시한 공식 역사자료의 범위에서 확인, 한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "공식 역사자료",
+          "url": "https://history.state.gov/milestones/1969-1976/rapprochement-china"
+        }
+      ]
+    },
+    {
+      "id": "ir-history-detente-1970s",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "외교사",
+      "subsection": "외교사",
+      "title": "데탕트와 냉전기 군비통제",
+      "year": 1970,
+      "summary": "1960년대 후반~1970년대 후반 미·소 간 긴장 완화 및 군비통제 협상이 진행되었다.",
+      "keywords": [
+        "데탕트",
+        "군비통제",
+        "냉전",
+        "SALT"
+      ],
+      "content": "[공식 역사자료에서 확인된 사실]\n미국 국무부 외교사 자료는 1969~1979년을 긴장 완화와 군비통제의 시기로 설명하며, 그 계기 중 하나로 1962년 쿠바 미사일 위기 이후의 핵전쟁 위험 인식을 제시한다.\n\n[시험 답안 활용을 위한 분석·추론]\n긴장 완화가 냉전 경쟁의 종료를 의미하는 것은 아니며 협상과 경쟁의 병존을 논증.\n\n[교재 대조 상태]\n『세계외교사』(김용구), 『국제관계사』(박건영)의 해당 서술 및 쪽수는 직접 확인되지 않았습니다. 이 항목은 아래 공식 자료에 근거한 독립적인 정리입니다.",
+      "examPoints": [
+        "긴장 완화가 냉전 경쟁의 종료를 의미하는 것은 아니며 협상과 경쟁의 병존을 논증."
+      ],
+      "relatedIds": [],
+      "verified": true,
+      "verificationStatus": "제시한 공식 역사자료의 범위에서 확인, 한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "공식 역사자료",
+          "url": "https://history.state.gov/milestones/1969-1976/detente"
+        }
+      ]
     }
   ]
 }
