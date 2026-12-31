@@ -26,7 +26,10 @@
   const state = {
     archive: [],
     theoryComparisons: [],
+    studyReferences: [],
     selectedTheories: [],
+    irTopicFilter:"all",
+    irBooksExpanded:false,
     news: [],
     newsUpdatedAt: null,
     archiveLoaded: false,
@@ -572,6 +575,7 @@
           return true;
         });
 
+      state.studyReferences = Array.isArray(payload.studyReferences) ? payload.studyReferences.filter(isRecord) : [];
       state.theoryComparisons = Array.isArray(payload.theoryComparisons) ? payload.theoryComparisons.filter(record =>
         isRecord(record) && Array.isArray(record.ids) && record.ids.length === 2
       ) : [];
@@ -897,6 +901,10 @@
     if(p.branch!=="all"&&branchOf(item)!==p.branch)return false;
     if(p.kind!=="all"&&kindOf(item)!==p.kind)return false;
     if(state.chapterFilter!=="all"&&item.chapterTitle!==state.chapterFilter)return false;
+    if(p.subject==="국제정치학" && state.irTopicFilter!=="all"){
+      if(p.branch==="국제정치이론" && (item.theoryArea||"기타")!==state.irTopicFilter)return false;
+      if(p.branch==="외교사" && (item.historyPeriod||"기타")!==state.irTopicFilter)return false;
+    }
     return true;
   }
   function renderStudyNav() {
@@ -915,6 +923,7 @@
           if(field==="section"){p.branch="all";p.kind="all";}
           if(field==="branch")p.kind="all";
           state.chapterFilter="all";
+          state.irTopicFilter="all";
           state.archiveFilter.subject="all";state.archiveFilter.type="all";state.archiveFilter.year="all";
           $("archive-type-filter").value="all";$("archive-year-filter").value="all";
           renderStudyNav();renderArchive();
@@ -930,6 +939,24 @@
         if(p.branch!=="all"&&p.subject==="국제법")menu("study-kinds","kind",[["all","전체"],["이론","이론"],["조문","조문"],["판례","판례"]]);
         if(p.branch!=="all"&&p.subject==="경제학")menu("study-kinds","kind",[["all","전체"],["이론","이론"]]);
       }
+    }
+    if(p.subject==="국제정치학" && p.section==="자료" && p.branch!=="all"){
+      const bar=el("div","study-tools");
+      const label=el("label","","단원 ");
+      const select=el("select");select.add(new Option("전체 단원","all"));
+      const key=p.branch==="국제정치이론"?"theoryArea":"historyPeriod";
+      const records=state.archive.filter(x=>x.subject==="국제정치학"&&x.category===p.branch);
+      const options=[...new Set(records.map(x=>x[key]||"기타"))].sort((a,b)=>a.localeCompare(b,"ko"));
+      options.forEach(x=>select.add(new Option(x,x)));
+      if(!options.includes(state.irTopicFilter))state.irTopicFilter="all";
+      select.value=state.irTopicFilter;
+      select.addEventListener("change",()=>{state.irTopicFilter=select.value;renderArchive();});
+      label.append(select);bar.append(label);
+      bar.append(makeButton(state.irBooksExpanded?"참고 교재 목록 닫기":"참고 교재·검증 현황","study-reference-button",()=>{
+        state.irBooksExpanded=!state.irBooksExpanded;
+        renderStudyNav();renderStudyReferences();
+      }));
+      frag.append(bar);
     }
     if(p.subject==="국제법"&&p.section==="자료"&&(p.kind==="판례"||p.kind==="all")){
       const tools=el("div","study-tools");
@@ -1000,6 +1027,7 @@
 
     parent.replaceChildren(fragment);
     renderTheoryComparisonPanel();
+    renderStudyReferences();
 
     $("archive-empty").hidden = items.length > 0;
 
@@ -1251,6 +1279,40 @@
       details.append(columns);
     }
     panel.append(details);
+  }
+
+
+  function renderStudyReferences(){
+    const list=$("archive-list");if(!list)return;
+    let panel=$("study-references-panel");
+    if(!panel){
+      panel=el("section","study-references-panel");panel.id="study-references-panel";
+      panel.setAttribute("aria-label","국제정치학 참고 교재 및 검증 범위");
+      list.parentNode.insertBefore(panel,list);
+    }
+    panel.replaceChildren();
+    const path=state.studyPath;
+    panel.hidden=!(state.irBooksExpanded && path.subject==="국제정치학" && path.section==="자료");
+    if(panel.hidden)return;
+    panel.append(el("h3","","참고 교재·공식 서지 확인 현황"));
+    panel.append(el("p","study-reference-notice","아래는 공개 출판사·도서관 서지 및 목차에서 확인된 범위입니다. 교재 원문 전체를 확인했다는 뜻이 아니며, 개별 이론의 원문은 해당 학술논문·원전 출처를 별도로 확인하세요."));
+    const table=el("table","study-reference-table");
+    const thead=el("thead");const tr=el("tr");
+    ["교재 / 저자","판본","공개 자료 확인 범위"].forEach(x=>tr.append(el("th","",x)));
+    thead.append(tr);table.append(thead);
+    const tbody=el("tbody");
+    state.studyReferences.forEach(ref=>{
+      const row=el("tr");const name=el("td");
+      const url=safeUrl(ref.url);
+      if(url){const link=el("a","",ref.title+" / "+ref.author);link.href=url;link.target="_blank";link.rel="noopener noreferrer";name.append(link);}
+      else name.textContent=ref.title+" / "+ref.author;
+      row.append(name,el("td","",ref.edition||"판본 미상"),el("td","",ref.verifiedScope||"출판 정보 미확인"));
+      tbody.append(row);
+    });
+    const unknown=el("tr");
+    unknown.append(el("td","","핵심국제정치학 / 윤정진"),el("td","","판본 확인 필요"),el("td","","해당 정보는 정확히 확인되지 않습니다. 신뢰할 수 있는 출판사·서지 자료 확인 필요."));
+    tbody.append(unknown);table.append(tbody);
+    const scroll=el("div","study-reference-scroll");scroll.append(table);panel.append(scroll);
   }
 
   function filteredNews() {
@@ -1661,6 +1723,12 @@
       }
     }
 
+    if(item.subject==="국제정치학"){
+      if(item.theoryArea) appendTextSection(area,"이론 분류",item.theoryArea);
+      if(item.historyPeriod) appendTextSection(area,"외교사 시기",item.historyPeriod);
+      if(Array.isArray(item.bookConnections)&&item.bookConnections.length)
+        appendTextSection(area,"연계 교재(공개 목차 기준)",item.bookConnections.join(" / ")+"\n※ 해당 교재 본문에서 이 설명을 직접 발췌한 것은 아닙니다.");
+    }
     appendSources(
       area,
       item.sources
