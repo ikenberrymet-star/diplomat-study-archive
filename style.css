@@ -3134,3 +3134,39 @@ dialog.modal[open] {
 .ir-syllabus-keywords{margin:5px 0;font-size:12px;line-height:1.65;color:#64748b}
 .ir-syllabus-focus{margin:5px 0;font-size:13px;line-height:1.7}
 @media(max-width:650px){.ir-syllabus-panel{padding:13px}.ir-syllabus-units{grid-template-columns:1fr}}
+
+
+/* Hierarchical IR theory navigation — no individual archive cards */
+.ir-theory-tree{grid-column:1/-1;display:flex;flex-direction:column;gap:23px;width:100%;margin:10px 0 22px}
+.ir-tree-header{border-bottom:2px solid #172f49;padding:0 0 15px}
+.ir-tree-header h2{font-size:23px;letter-spacing:-.4px;margin:0 0 8px;color:#162f4c}
+.ir-tree-header p{color:#566b81;font-size:13.5px;line-height:1.8;margin:0}
+.ir-tree-major{border:1px solid #d8e1eb;border-radius:9px;background:#fff;overflow:hidden}
+.ir-tree-major-name{margin:0;padding:16px 20px;background:#182f49;color:#fff;font-size:19px;font-weight:750}
+.ir-tree-branches{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0}
+.ir-tree-branch{padding:17px 20px;border-right:1px solid #e6ebf0;border-bottom:1px solid #e6ebf0}
+.ir-tree-branch h4{border-left:3px solid #af946a;padding:3px 0 3px 10px;margin:0 0 15px;color:#243f5b;font-size:15px}
+.ir-tree-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:13px}
+.ir-tree-entry{position:relative;padding:0 0 13px 16px;border-bottom:1px solid #eef1f5}
+.ir-tree-entry:last-child{border-bottom:none;padding-bottom:0}
+.ir-tree-entry:before{position:absolute;left:0;top:.55em;content:"";height:7px;width:7px;border-radius:50%;background:#a8b5c6}
+.ir-tree-link{color:#144d81;text-decoration:underline;text-decoration-color:#b2c4d6;text-underline-offset:3px;font-size:14px;line-height:1.55;font-weight:700;overflow-wrap:anywhere}
+.ir-tree-link:hover,.ir-tree-link:focus-visible{color:#0a3156;text-decoration-color:currentColor}
+.ir-tree-work{display:block;margin:4px 0 7px;color:#677789;font-size:11.5px;line-height:1.6;overflow-wrap:anywhere}
+.ir-tree-actions{display:flex;gap:6px;align-items:center}
+.ir-tree-compare{cursor:pointer;border:1px solid #cad7e3;background:#fff;border-radius:5px;color:#415e7d;font-size:11px;padding:5px 8px}
+.ir-tree-compare.active{background:#e8f1fc;color:#154d7f;border-color:#91b6dc}
+.ir-tree-disclaimer{font-size:12px;line-height:1.75;color:#64748b;margin:0}
+.ir-tree-empty{color:#64748b}
+.ir-essay-intro{background:#f5f8fc;border-left:4px solid #2c537a;padding:18px 19px;border-radius:5px;margin:18px 0}
+.ir-essay-intro h3,.ir-full-detail h3{margin:0 0 12px;font-size:18px;color:#193a5b}
+.ir-essay-intro-text{font-size:15px;line-height:2;white-space:pre-wrap;margin:0 0 10px}
+.ir-essay-intro-disclaimer{font-size:12px;color:#64748b;margin:10px 0}
+.ir-essay-intro-basis{border-top:1px solid #d9e2eb;margin-top:12px;padding-top:10px;font-size:13px}
+.ir-essay-intro-basis summary{cursor:pointer;color:#255278;font-weight:650}
+.ir-essay-intro-basis p{white-space:pre-wrap;line-height:1.8}
+.ir-full-detail{margin:24px 0}
+.ir-detail-section{border-bottom:1px solid #e2e8f0;margin:12px 0;padding:4px 0 12px}
+.ir-detail-section h4{color:#163953;font-size:15px;margin:5px 0 9px}
+.ir-detail-section p{white-space:pre-wrap;line-height:1.9;font-size:14px;margin:0}
+@media(max-width:680px){.ir-tree-major-name{padding:13px 16px}.ir-tree-branch{padding:15px}.ir-tree-branches{grid-template-columns:1fr}.ir-tree-header h2{font-size:20px}.ir-essay-intro{padding:14px}.ir-essay-intro-text{font-size:14px}}
