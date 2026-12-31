@@ -9928,6 +9928,148 @@
           "url": "https://www.studocu.com/ko/document/seoul-national-university/international-political-economy/230628-%E1%84%8B%E1%85%AC%E1%84%80%E1%85%AD%E1%84%80%E1%85%AA%E1%86%AB-2%E1%84%8E%E1%85%A1%E1%84%80%E1%85%AE%E1%86%A8%E1%84%8C%E1%85%A6%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%8E%E1%85%B5%E1%84%92%E1%85%A1%E1%86%A8/68031088"
         }
       ]
+    },
+    {
+      "id": "ir-theory-human-security-undp-1994",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "theoryArea": "안보·분쟁",
+      "title": "인간안보: 사람 중심의 안보와 개발",
+      "author": "UNDP",
+      "year": 1994,
+      "originalTitle": "Human Development Report 1994: New Dimensions of Human Security",
+      "summary": "UNDP의 1994년 인간개발보고서는 영토·무력 중심의 안보에 더해 사람과 지속가능한 인간개발을 중심으로 안보를 재구성할 것을 제안한다.",
+      "keywords": [
+        "인간안보",
+        "UNDP",
+        "저개발",
+        "개발협력"
+      ],
+      "content": "[UNDP 공식 소개에서 확인된 사실]\n1994년 보고서는 인간안보의 중심을 영토보다 사람, 무장보다 발전으로 돌릴 것을 제안한다.\n\n[공식 소개의 짧은 원문 발췌]\n“security with people rather than territories”\n\n[수험적 적용]\n분쟁과 저개발이 인간의 안정을 저해하는 경로, 인도주의·개발협력의 상호보완 관계를 설명한다. 특정 프로그램의 효과를 단정하려면 사업별 평가자료가 필요하다.",
+      "examPoints": [
+        "국가안보와 인간안보의 분석 대상 및 정책수단을 비교하고, 분쟁·빈곤의 상호작용을 별개의 인과경로로 설명."
+      ],
+      "relatedIds": [
+        "ir-exam-2023-q2"
+      ],
+      "verified": true,
+      "verificationStatus": "공식 국제기구 보고서 또는 출판사 원전 소개의 범위에서 확인. 구체 실증 사례는 별도 검증",
+      "sources": [
+        {
+          "label": "UNDP (1994), Human Development Report 1994",
+          "url": "https://hdr.undp.org/content/human-development-report-1994"
+        }
+      ],
+      "answerGuide": {
+        "status": "기출 논술형 답안용 구성(공식 채점기준 아님)",
+        "model": "개념→인과기제→사례 적용→한계",
+        "steps": [
+          {
+            "heading": "Ⅰ. 핵심 개념",
+            "body": "UNDP의 1994년 인간개발보고서는 영토·무력 중심의 안보에 더해 사람과 지속가능한 인간개발을 중심으로 안보를 재구성할 것을 제안한다."
+          },
+          {
+            "heading": "Ⅱ. 기제 및 적용",
+            "body": "국가안보와 인간안보의 분석 대상 및 정책수단을 비교하고, 분쟁·빈곤의 상호작용을 별개의 인과경로로 설명."
+          },
+          {
+            "heading": "Ⅲ. 유의점",
+            "body": "원전에서 검증된 일반 명제와 특정 현실 사례의 인과적 추론을 반드시 구분한다."
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "개념 3점",
+              "기제 4점",
+              "사례·한계 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "기제 5점",
+              "사례 4점",
+              "한계 2점"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ir-theory-copenhagen-securitization-1998",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "theoryArea": "안보·분쟁",
+      "title": "코펜하겐 학파의 안보화 이론",
+      "author": "Barry Buzan · Ole Wæver · Jaap de Wilde",
+      "year": 1998,
+      "originalTitle": "Security: A New Framework for Analysis",
+      "summary": "코펜하겐 학파는 정치적 의제의 '안보화'를 일반적인 정치화와 구별하는 구성주의적 분석 방법을 제공한다.",
+      "keywords": [
+        "안보화",
+        "코펜하겐학파",
+        "난민",
+        "정치화"
+      ],
+      "content": "[공식 출판사 소개에서 확인된 사실]\n이 저서는 군사 분야만이 아니라 경제·사회·환경·정치 안보까지 분석대상을 확장하면서, 안보화(securitization)와 정치화(politicization)의 구별을 위한 구성주의적 방법을 제안한다.\n\n[공식 출판사 설명의 짧은 원문 발췌]\n“distinguishing the process of securitization from that of politicization”\n\n[수험적 적용]\n난민 문제가 인도주의 정책이 아니라 안보적 위협으로 구성되는 과정이 정책 선택에 어떤 영향을 미치는지 분석한다. 실제로 누가 위협을 제시했고 어떤 청중이 수용했는지는 국가별 근거가 필요하다.",
+      "examPoints": [
+        "안보화의 일반적 구조를 제시하고, 난민의 실제 위험성과 사회적으로 구성된 위협 담론을 혼동하지 않음."
+      ],
+      "relatedIds": [
+        "ir-exam-2023-q2"
+      ],
+      "verified": true,
+      "verificationStatus": "공식 국제기구 보고서 또는 출판사 원전 소개의 범위에서 확인. 구체 실증 사례는 별도 검증",
+      "sources": [
+        {
+          "label": "Lynne Rienner Publishers, Security: A New Framework for Analysis (1998)",
+          "url": "https://www.rienner.com/title/security_a_new_framework_for_analysis"
+        }
+      ],
+      "answerGuide": {
+        "status": "기출 논술형 답안용 구성(공식 채점기준 아님)",
+        "model": "개념→인과기제→사례 적용→한계",
+        "steps": [
+          {
+            "heading": "Ⅰ. 핵심 개념",
+            "body": "코펜하겐 학파는 정치적 의제의 '안보화'를 일반적인 정치화와 구별하는 구성주의적 분석 방법을 제공한다."
+          },
+          {
+            "heading": "Ⅱ. 기제 및 적용",
+            "body": "안보화의 일반적 구조를 제시하고, 난민의 실제 위험성과 사회적으로 구성된 위협 담론을 혼동하지 않음."
+          },
+          {
+            "heading": "Ⅲ. 유의점",
+            "body": "원전에서 검증된 일반 명제와 특정 현실 사례의 인과적 추론을 반드시 구분한다."
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "개념 3점",
+              "기제 4점",
+              "사례·한계 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "기제 5점",
+              "사례 4점",
+              "한계 2점"
+            ]
+          }
+        ]
+      }
     }
   ],
   "theoryComparisons": [
