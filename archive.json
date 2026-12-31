@@ -5310,7 +5310,11 @@
       "examPoints": [
         "체제 수준 설명과 국가별 외교정책 설명을 혼동하지 말 것."
       ],
-      "relatedIds": [],
+      "relatedIds": [
+        "ir-exam-2023-q1",
+        "ir-exam-2025-q2",
+        "ir-exam-2025-q3"
+      ],
       "verified": true,
       "verificationStatus": "제시한 학술지·출판사 자료 범위에서 확인. 지정 한국어 수험교재 본문 대조는 미완료",
       "sources": [
@@ -5373,6 +5377,17 @@
           }
         ],
         "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      },
+      "examWriting": {
+        "proposition": "국제체제의 구조는 국가들의 행동 가능성을 제약한다.",
+        "premise": "무정부적 정치질서와 국가 간 상대적 능력 분포가 설명의 출발점이다.",
+        "causalMechanism": "체제 구조와 상호경쟁이 국가의 행동 선택에 제약을 가한다.",
+        "prediction": "서로 다른 국가·정권에서도 구조적 조건이 비슷하면 일정한 체제 수준 패턴을 설명할 수 있다.",
+        "limitations": "개별 지도자의 심리나 특정 정책결정 절차를 직접 설명하는 모형으로 확대하지 않는다.",
+        "originalQuote": null,
+        "quoteProvenance": "Waltz, Theory of International Politics (1979) 서지·목차 확인; 인용 문장 미확인",
+        "examUse": "분석수준 명시 → 무정부성·능력분포 → 구조적 예측 → 사례의 적합·불일치와 한계.",
+        "evidenceStatus": "학술지 초록·출판사 소개 등 확인 가능한 범위에 근거한 수험적 재구성(원전 본문 전체 대조 아님)"
       }
     },
     {
@@ -5481,7 +5496,9 @@
       "examPoints": [
         "구조적 현실주의와 대비 시 무정부성 그 자체와 그 사회적 의미를 구별할 것."
       ],
-      "relatedIds": [],
+      "relatedIds": [
+        "ir-exam-2023-q1"
+      ],
       "verified": true,
       "verificationStatus": "제시한 학술지·출판사 자료 범위에서 확인. 지정 한국어 수험교재 본문 대조는 미완료",
       "sources": [
@@ -5544,6 +5561,17 @@
           }
         ],
         "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      },
+      "examWriting": {
+        "proposition": "무정부적 국제체제 자체가 국가 간 적대적 관계를 필연적으로 결정하지 않는다.",
+        "premise": "정체성과 이해관계의 형성에서 국가 간 상호작용을 고려한다.",
+        "causalMechanism": "상호작용·학습 과정이 정체성·이익의 의미를 구성하고 국가 간 기대를 바꿀 수 있다.",
+        "prediction": "물질적 능력 분포가 유사해도 정체성이나 상호기대가 다르면 관계의 패턴이 달라질 수 있다.",
+        "limitations": "상호작용과 정체성의 실제 변화를 입증할 자료 없이 특정 전쟁이나 동맹의 원인을 단정하지 않는다.",
+        "originalQuote": "Anarchy is what states make of it",
+        "quoteProvenance": "Wendt (1992), International Organization 논문 제목",
+        "examUse": "구조적 현실주의의 무정부성 설명 제시 → 정체성과 상호작용의 사회적 기제 → 해당 사례와 비판.",
+        "evidenceStatus": "학술지 초록·출판사 소개 등 확인 가능한 범위에 근거한 수험적 재구성(원전 본문 전체 대조 아님)"
       }
     },
     {
@@ -5567,7 +5595,10 @@
       "examPoints": [
         "패권안정론과 신자유제도주의를 비교할 때 패권의 지속 여부와 협력의 지속 가능성을 구별할 것."
       ],
-      "relatedIds": [],
+      "relatedIds": [
+        "ir-exam-2023-q1",
+        "ir-exam-2025-q3"
+      ],
       "verified": true,
       "verificationStatus": "제시한 학술지·출판사 자료 범위에서 확인. 지정 한국어 수험교재 본문 대조는 미완료",
       "sources": [
@@ -5630,6 +5661,17 @@
           }
         ],
         "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      },
+      "examWriting": {
+        "proposition": "국제체제에서 패권국의 지위가 변화해도 국가 간 협력은 계속될 수 있다.",
+        "premise": "국가 사이의 반복적 상호작용과 제도화된 기대가 협력과 연결될 수 있다.",
+        "causalMechanism": "국제레짐과 제도가 협력의 구성·지속에 관여하는 조건을 분석한다.",
+        "prediction": "국제기구의 형성이나 지속을 권력 경쟁만으로 설명하지 않고 협력 유인도 검토한다.",
+        "limitations": "국가의 상대적 이득·안보 문제를 부인하거나 모든 제도가 자동으로 협력을 낳는다고 단정하지 않는다.",
+        "originalQuote": null,
+        "quoteProvenance": "Keohane, After Hegemony (1984), Princeton University Press 소개; 원전 본문 문단 미대조",
+        "examUse": "협력의 편익 → 제도 형성의 기제 → 구체 제도에의 적용 → 권력·영향력 경쟁의 대안 설명.",
+        "evidenceStatus": "학술지 초록·출판사 소개 등 확인 가능한 범위에 근거한 수험적 재구성(원전 본문 전체 대조 아님)"
       }
     },
     {
@@ -5653,7 +5695,9 @@
       "examPoints": [
         "국제적 타결과 국내적 수용의 두 층위를 구별하고 비준 제약을 협상조건의 일부로 분석할 것."
       ],
-      "relatedIds": [],
+      "relatedIds": [
+        "ir-exam-2026-q3"
+      ],
       "verified": true,
       "verificationStatus": "제시한 학술지·출판사 자료 범위에서 확인. 지정 한국어 수험교재 본문 대조는 미완료",
       "sources": [
@@ -5716,6 +5760,17 @@
           }
         ],
         "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      },
+      "examWriting": {
+        "proposition": "국제 합의는 대외 협상과 국내 승인·비준이라는 서로 다른 수준의 정치적 제약과 연결된다.",
+        "premise": "국내 집단과 제도에 의해 국제 합의의 정치적 수용 가능 범위가 달라질 수 있다.",
+        "causalMechanism": "대외 협상가가 국제적 합의안을 조정하는 동시에 국내의 공식·비공식 승인을 고려한다.",
+        "prediction": "국제적 합의가 실현 가능해 보여도 국내 승인 조건과 양립하지 않으면 실제 타결이나 이행이 어려워질 수 있다.",
+        "limitations": "개별 국가의 윈셋 크기와 정치행위자의 선호는 경험적 정보 없이 확정할 수 없다.",
+        "originalQuote": "Domestic politics and international relations are often inextricably entangled",
+        "quoteProvenance": "Putnam (1988), International Organization 42(3), Cambridge University Press 초록",
+        "examUse": "Level I / Level II → 국내 승인 조건 → 합의가능 집합 → 사례별 교집합을 검토.",
+        "evidenceStatus": "학술지 초록·출판사 소개 등 확인 가능한 범위에 근거한 수험적 재구성(원전 본문 전체 대조 아님)"
       }
     },
     {
@@ -5737,7 +5792,9 @@
       "examPoints": [
         "전후 질서 구축에서 승전국의 협상구조, 집단안보 제도 및 조약의 정치적 한계를 구별해 논증."
       ],
-      "relatedIds": [],
+      "relatedIds": [
+        "ir-exam-2023-q3"
+      ],
       "verified": true,
       "verificationStatus": "제시한 공식 역사자료의 범위에서 확인, 한국어 교재 본문 대조 미완료",
       "sources": [
@@ -6558,7 +6615,10 @@
           }
         ],
         "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
-      }
+      },
+      "relatedIds": [
+        "ir-exam-2026-q2"
+      ]
     },
     {
       "id": "ir-ipe-keohane-nye-1977",
@@ -6971,7 +7031,9 @@
           "url": "https://library.kaist.ac.kr/search/ctlgSearch/posesn/view.do?bibctrlno=266505&ty=B"
         }
       ],
-      "relatedIds": [],
+      "relatedIds": [
+        "ir-exam-2025-q2"
+      ],
       "answerGuide": {
         "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
         "model": "이론: 정의→전제→인과기제→예측→적용→한계",
@@ -7026,6 +7088,17 @@
           }
         ],
         "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      },
+      "examWriting": {
+        "proposition": "국가는 강한 국가 자체가 아니라 더 위협적인 국가에 대응하여 동맹을 형성하는 경향이 있다.",
+        "premise": "위협 수준은 총합적 국력·지리적 근접성·공세능력·공격적 의도의 인식이라는 네 요소에 영향을 받는다.",
+        "causalMechanism": "네 요소가 위협 판단에 작용하고 그 위협에 대한 균형행동이 동맹 선택에 영향을 준다.",
+        "prediction": "국력이 더 큰 국가가 반드시 가장 위협적이라고 판단되는 것은 아니므로 동맹 정렬이 국력 순서와 다를 수 있다.",
+        "limitations": "지리·공세능력·의도를 구분하여 사례별로 확인해야 하며 동맹 선택의 모든 동기를 설명한다는 주장은 피한다.",
+        "originalQuote": "states balance against the most threatening state, rather than the most powerful",
+        "quoteProvenance": "Walt, Testing theories of alliance formation (1988), Cambridge University Press 학술지 초록",
+        "examUse": "위협의 4요소 → 비교국가에 대한 위협평가 → 동맹 선택 → 세력균형 설명과의 비교 순서.",
+        "evidenceStatus": "학술지 초록·출판사 소개 등 확인 가능한 범위에 근거한 수험적 재구성(원전 본문 전체 대조 아님)"
       }
     },
     {
@@ -7357,7 +7430,9 @@
           "url": "https://library.kaist.ac.kr/search/ctlgSearch/posesn/view.do?bibctrlno=266505&ty=B"
         }
       ],
-      "relatedIds": [],
+      "relatedIds": [
+        "ir-exam-2026-q3"
+      ],
       "answerGuide": {
         "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
         "model": "이론: 정의→전제→인과기제→예측→적용→한계",
@@ -7412,6 +7487,17 @@
           }
         ],
         "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      },
+      "examWriting": {
+        "proposition": "외교정책결정을 설명하는 데 서로 다른 모형이 서로 다른 설명 단위를 강조한다.",
+        "premise": "국가를 단일 행위자로 모형화한 경우와 조직·정부 내 상호작용을 고려하는 경우를 구별한다.",
+        "causalMechanism": "합리적 행위자 모형, 조직행태 모형, 정부정치 모형의 설명 수준을 분리한다.",
+        "prediction": "같은 정책결정도 모형에 따라 강조하는 절차와 설명이 달라질 수 있다.",
+        "limitations": "세 모형의 범위·예측을 특정 역사사례에 기계적으로 대입하거나 실제 결정 경과의 증거를 생략하지 않는다.",
+        "originalQuote": null,
+        "quoteProvenance": "Allison & Zelikow, Essence of Decision (2판) 공개 목차; 본문 원문 직접 인용 미확인",
+        "examUse": "세 모형의 분석 단위·설명기제 → 동일 사례에 적용 → 각 모형이 설명하는 것과 남기는 공백 비교.",
+        "evidenceStatus": "학술지 초록·출판사 소개 등 확인 가능한 범위에 근거한 수험적 재구성(원전 본문 전체 대조 아님)"
       }
     },
     {
@@ -7644,7 +7730,9 @@
           "url": "https://bobmunsa.co.kr/shop/item.php?it_id=1727070068"
         }
       ],
-      "relatedIds": [],
+      "relatedIds": [
+        "ir-exam-2025-q1"
+      ],
       "answerGuide": {
         "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
         "model": "이론: 정의→전제→인과기제→예측→적용→한계",
@@ -7738,7 +7826,10 @@
           "url": "https://dl.nanet.go.kr/detail/MONO1201644528"
         }
       ],
-      "relatedIds": [],
+      "relatedIds": [
+        "ir-exam-2025-q1",
+        "ir-exam-2026-q2"
+      ],
       "answerGuide": {
         "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
         "model": "이론: 정의→전제→인과기제→예측→적용→한계",
@@ -8966,7 +9057,9 @@
       ],
       "relatedIds": [
         "ir-theory-mearsheimer-offensive-2001",
-        "ir-theory-deudney-ikenberry-1999"
+        "ir-theory-deudney-ikenberry-1999",
+        "ir-theory-mearsheimer-walt-offshore-2016",
+        "ir-theory-carr-harmony-1939"
       ],
       "verified": false,
       "verificationStatus": "문항 주제·배점은 공개 문제지의 비공식 전재본으로 확인. 인사혁신처 원문 첨부파일과 직접 대조는 미완료",
@@ -9243,7 +9336,8 @@
       ],
       "relatedIds": [
         "ir-theory-putnam-1988",
-        "ir-theory-allison-three-models"
+        "ir-theory-allison-three-models",
+        "ir-theory-kahneman-tversky-prospect-1979"
       ],
       "verified": false,
       "verificationStatus": "문항 주제·배점은 공개 문제지의 비공식 전재본으로 확인. 인사혁신처 원문 첨부파일과 직접 대조는 미완료",
@@ -10070,6 +10164,85 @@
           }
         ]
       }
+    },
+    {
+      "id": "ir-theory-jervis-perception-1976",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "theoryArea": "외교정책결정",
+      "title": "인지·오인과 외교정책결정",
+      "originalTitle": "Perception and Misperception in International Politics",
+      "author": "Robert Jervis",
+      "year": 1976,
+      "summary": "국제정치 행위자의 인지와 잘못된 인식이 정보 처리 및 외교적 판단에 미치는 영향을 분석한다.",
+      "keywords": [
+        "인지",
+        "오인",
+        "정보처리",
+        "인지편향",
+        "외교정책결정"
+      ],
+      "content": "[확인된 출판사 설명]\nRobert Jervis의 『Perception and Misperception in International Politics』(1976)는 외교정책결정에서 인지심리학적 접근을 전개한다. Princeton University Press의 소개에 따르면 의사결정자가 정보와 과거 경험을 해석하는 방식, 타국에 관한 신념의 형성, 오인과 편향이 논의된다.\n\n[원문 인용]\n책 본문의 문단별 정확한 원문은 직접 확인되지 않아 발췌하지 않는다.\n\n[수험적 적용·추론]\n동일한 외부 자극이 각 지도자의 사전 신념과 정보 처리에 따라 달리 평가될 수 있다는 분석을 구조적 설명과 비교할 수 있다. 구체 사건에서 지도자의 실제 심리를 단정하려면 독립적인 1차 증거가 필요하다.",
+      "examPoints": [
+        "분석수준을 개인·인지 수준으로 명확히 한 뒤 사전신념→정보처리→위협평가→결정 순서로 논증",
+        "상대국 지도자의 의도를 개인적 심리의 확정된 사실처럼 추측하지 않음"
+      ],
+      "sources": [
+        {
+          "label": "Princeton University Press, Perception and Misperception in International Politics",
+          "url": "https://press.princeton.edu/books/paperback/9780691175850/perception-and-misperception-in-international-politics"
+        }
+      ],
+      "relatedIds": [
+        "ir-theory-allison-three-models",
+        "ir-theory-kahneman-tversky-prospect-1979"
+      ],
+      "verified": true,
+      "verificationStatus": "출판사 설명 범위 확인, 원전 문단 인용 및 개별 역사사례 검증은 미완료",
+      "answerGuide": {
+        "status": "수험적 재구성, 공식 채점기준 아님",
+        "model": "설명수준 → 인지기제 → 조건부 정책예측 → 사례증거 → 설명 한계",
+        "steps": [
+          {
+            "heading": "Ⅰ. 인지적 접근의 문제의식",
+            "body": "국가가 동일한 물질적 환경에 직면하더라도 지도자의 신념·상대 이미지·정보 처리 과정이 달라 결정에 차이가 생길 수 있다는 분석 수준을 특정한다."
+          },
+          {
+            "heading": "Ⅱ. 설명기제",
+            "body": "사전 신념·기존 이미지 → 신호의 선택적 해석 또는 오인 가능성 → 위협 평가와 정책대안 선호에 미치는 영향을 연결한다."
+          },
+          {
+            "heading": "Ⅲ. 사례 적용",
+            "body": "상황과 행위자의 실제 정책 발표 등 확인된 증거를 먼저 제시한다. 인식·의도는 원전·회고록 등 검증된 자료 없이 확정하지 않는다."
+          },
+          {
+            "heading": "Ⅳ. 비판·보완",
+            "body": "국제체제의 능력 분포·조직 절차·국내정치 요인 등 다른 설명 수준을 별도로 비교한다."
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 핵심 개념 3점",
+              "기제 4점",
+              "사안 적용 및 한계 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "분석 수준·기본 개념 4점",
+              "인지기제 5점",
+              "사례 연결 4점",
+              "한계 2점"
+            ]
+          }
+        ],
+        "notes": "해당 배점은 공식 채점표가 아닌 학습용 배분 예시."
+      }
     }
   ],
   "theoryComparisons": [
@@ -10461,5 +10634,106 @@
       }
     ],
     "notChecked": "2013~2019년 전 문항, 2020~2022년과 2024년 미확인 세부문항은 아직 정부 원문 대조를 완료하지 못했습니다. 2023·2025·2026년은 공개 재게시본에서 문항·배점을 확인했으나 인사혁신처 첨부파일 자체와의 독립 대조는 아직 미완료입니다. 이 자료를 전수검증한 것처럼 표시하지 않습니다."
+  },
+  "examTheoryLinks": [
+    {
+      "theoryId": "ir-theory-waltz-1979",
+      "examId": "ir-exam-2023-q1",
+      "connection": "문제의 개념·적용과 연결되는 이론(수험적 매핑; 공식 정답의 학설 특정 아님)"
+    },
+    {
+      "theoryId": "ir-theory-waltz-1979",
+      "examId": "ir-exam-2025-q2",
+      "connection": "문제의 개념·적용과 연결되는 이론(수험적 매핑; 공식 정답의 학설 특정 아님)"
+    },
+    {
+      "theoryId": "ir-theory-waltz-1979",
+      "examId": "ir-exam-2025-q3",
+      "connection": "문제의 개념·적용과 연결되는 이론(수험적 매핑; 공식 정답의 학설 특정 아님)"
+    },
+    {
+      "theoryId": "ir-theory-wendt-1992",
+      "examId": "ir-exam-2023-q1",
+      "connection": "문제의 개념·적용과 연결되는 이론(수험적 매핑; 공식 정답의 학설 특정 아님)"
+    },
+    {
+      "theoryId": "ir-theory-keohane-1984",
+      "examId": "ir-exam-2023-q1",
+      "connection": "문제의 개념·적용과 연결되는 이론(수험적 매핑; 공식 정답의 학설 특정 아님)"
+    },
+    {
+      "theoryId": "ir-theory-keohane-1984",
+      "examId": "ir-exam-2025-q3",
+      "connection": "문제의 개념·적용과 연결되는 이론(수험적 매핑; 공식 정답의 학설 특정 아님)"
+    },
+    {
+      "theoryId": "ir-theory-putnam-1988",
+      "examId": "ir-exam-2026-q3",
+      "connection": "문제의 개념·적용과 연결되는 이론(수험적 매핑; 공식 정답의 학설 특정 아님)"
+    },
+    {
+      "theoryId": "ir-theory-allison-three-models",
+      "examId": "ir-exam-2026-q3",
+      "connection": "문제의 개념·적용과 연결되는 이론(수험적 매핑; 공식 정답의 학설 특정 아님)"
+    },
+    {
+      "theoryId": "ir-theory-human-security-undp-1994",
+      "examId": "ir-exam-2023-q2",
+      "connection": "문제의 개념·적용과 연결되는 이론(수험적 매핑; 공식 정답의 학설 특정 아님)"
+    },
+    {
+      "theoryId": "ir-theory-copenhagen-securitization-1998",
+      "examId": "ir-exam-2023-q2",
+      "connection": "문제의 개념·적용과 연결되는 이론(수험적 매핑; 공식 정답의 학설 특정 아님)"
+    },
+    {
+      "theoryId": "ir-theory-mearsheimer-walt-offshore-2016",
+      "examId": "ir-exam-2026-q1",
+      "connection": "문제의 개념·적용과 연결되는 이론(수험적 매핑; 공식 정답의 학설 특정 아님)"
+    },
+    {
+      "theoryId": "ir-theory-carr-harmony-1939",
+      "examId": "ir-exam-2026-q1",
+      "connection": "문제의 개념·적용과 연결되는 이론(수험적 매핑; 공식 정답의 학설 특정 아님)"
+    },
+    {
+      "theoryId": "ir-theory-walt-balance-threat",
+      "examId": "ir-exam-2025-q2",
+      "connection": "문제의 개념·적용과 연결되는 이론(수험적 매핑; 공식 정답의 학설 특정 아님)"
+    },
+    {
+      "theoryId": "ir-theory-kahneman-tversky-prospect-1979",
+      "examId": "ir-exam-2026-q3",
+      "connection": "문제의 개념·적용과 연결되는 이론(수험적 매핑; 공식 정답의 학설 특정 아님)"
+    },
+    {
+      "theoryId": "ir-theory-ipe-three-perspectives",
+      "examId": "ir-exam-2025-q1",
+      "connection": "문제의 개념·적용과 연결되는 이론(수험적 매핑; 공식 정답의 학설 특정 아님)"
+    },
+    {
+      "theoryId": "ir-theory-ipe-trade-currency",
+      "examId": "ir-exam-2025-q1",
+      "connection": "문제의 개념·적용과 연결되는 이론(수험적 매핑; 공식 정답의 학설 특정 아님)"
+    },
+    {
+      "theoryId": "ir-theory-ipe-trade-currency",
+      "examId": "ir-exam-2026-q2",
+      "connection": "문제의 개념·적용과 연결되는 이론(수험적 매핑; 공식 정답의 학설 특정 아님)"
+    },
+    {
+      "theoryId": "ir-ipe-krasner-trade-1976",
+      "examId": "ir-exam-2026-q2",
+      "connection": "문제의 개념·적용과 연결되는 이론(수험적 매핑; 공식 정답의 학설 특정 아님)"
+    },
+    {
+      "theoryId": "ir-history-paris-1919",
+      "examId": "ir-exam-2023-q3",
+      "connection": "문제의 개념·적용과 연결되는 이론(수험적 매핑; 공식 정답의 학설 특정 아님)"
+    }
+  ],
+  "studyIntegrity": {
+    "note": "모든 학습자료의 이론-기출 연결은 공식 채점기준이 아닌 수험적 매핑이며, 원문 미대조 기출은 검증 필요로 표시.",
+    "lastReviewedAt": "2026-12-31"
   }
 }
