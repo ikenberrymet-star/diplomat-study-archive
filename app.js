@@ -27,6 +27,8 @@
     archive: [],
     theoryComparisons: [],
     studyReferences: [],
+    irSyllabus: null,
+    irSyllabusExpanded: true,
     examAnswerPatterns: [],
     examCoverage: null,
     examAnalyses: [],
@@ -583,6 +585,7 @@
         });
 
       state.studyReferences = Array.isArray(payload.studyReferences) ? payload.studyReferences.filter(isRecord) : [];
+      state.irSyllabus = isRecord(payload.syllabus?.internationalPolitics) ? payload.syllabus.internationalPolitics : null;
       state.examAnswerPatterns = Array.isArray(payload.examAnswerPatterns) ? payload.examAnswerPatterns.filter(isRecord) : [];
       state.examCoverage = isRecord(payload.examCoverage) ? payload.examCoverage : null;
       state.examAnalyses = Array.isArray(payload.examAnalyses) ? payload.examAnalyses.filter(isRecord) : [];
@@ -1039,6 +1042,7 @@
     parent.replaceChildren(fragment);
     renderTheoryComparisonPanel();
     renderStudyReferences();
+    renderIrSyllabus();
     renderExamMethodPanel();
     renderExamAnalysisPanel();
 
@@ -1299,6 +1303,45 @@
     panel.append(details);
   }
 
+
+
+  function renderIrSyllabus() {
+    const list=$("archive-list");if(!list)return;
+    let panel=$("ir-syllabus-panel");
+    if(!panel) {
+      panel=el("section","ir-syllabus-panel");
+      panel.id="ir-syllabus-panel";
+      panel.setAttribute("aria-label","국제정치학 단원별 논술형 학습 안내");
+      list.parentNode.insertBefore(panel,list);
+    }
+    panel.replaceChildren();
+    const path=state.studyPath;
+    const active=path.subject==="국제정치학" && path.section==="자료" && path.branch!=="all";
+    panel.hidden=!active;
+    if(!active || !state.irSyllabus)return;
+    const heading=el("div","ir-syllabus-header");
+    heading.append(el("h3","","기출 연계 학습 목차 · "+path.branch));
+    heading.append(makeButton(state.irSyllabusExpanded?"학습목차 접기":"학습목차 펼치기","study-reference-button",()=>{
+      state.irSyllabusExpanded=!state.irSyllabusExpanded;
+      renderIrSyllabus();
+    }));
+    panel.append(heading);
+    panel.append(el("p","ir-syllabus-notice",
+      "확인 가능한 학술원전·정부 기록과 공개 교재 목차를 기반으로 한 답안 학습순서입니다. 지정 기본서 본문의 직접 전사나 공식 수험 채점기준은 아닙니다."));
+    if(!state.irSyllabusExpanded)return;
+    const selected=(state.irSyllabus.units||[]).find(x=>x.key===path.branch);
+    if(!selected)return;
+    const listItems=el("div","ir-syllabus-units");
+    (selected.units||[]).forEach(unit=>{
+      const section=el("article","ir-syllabus-unit");
+      section.append(el("h4","",unit.name||""));
+      const themes=el("p","ir-syllabus-keywords","핵심 논점: "+(unit.includes||[]).join(" · "));
+      section.append(themes,el("p","ir-syllabus-focus","답안 작성: "+(unit.focus||"")));
+      listItems.append(section);
+    });
+    panel.append(listItems);
+    if(state.irSyllabus.limitations)panel.append(el("p","ir-syllabus-limitation",state.irSyllabus.limitations));
+  }
 
   function renderStudyReferences(){
     const list=$("archive-list");if(!list)return;
