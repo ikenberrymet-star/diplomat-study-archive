@@ -13160,6 +13160,624 @@
       "originalPdfHosted": false,
       "originalPdfAccess": "현재 GitHub에는 PDF 바이너리를 게시하지 않았으며, 이 대화 첨부 ZIP에 원본이 포함되어 있습니다.",
       "answerStatus": "해설 작성 전, 문제 주제와 배점만 원본 대조 완료"
+    },
+    {
+      "id": "integrated-exam-2020-I",
+      "type": "exam",
+      "subject": "학제통합논술",
+      "category": "기출",
+      "year": 2020,
+      "questionNumber": "문제지 전체",
+      "title": "2020년 학제통합논술 Ⅰ — 중국 시장경제지위·WTO 반덤핑·중상주의와 국제통상",
+      "summary": "원본 PDF 확인: 중국 시장경제지위·WTO 반덤핑·중상주의와 국제통상. 대문항별 배점: 제1문 25점, 제2문 25점, 제3문 25점, 제4문 25점.",
+      "keywords": [
+        "학제통합논술",
+        "중국 시장경제지위",
+        "WTO 반덤핑",
+        "중상주의와 국제통상"
+      ],
+      "totalPoints": null,
+      "questionText": "원본 문제지 전체의 제시문, 도표, 수식 및 질문은 이 대화에 첨부된 PDF에서 확인하세요. 대문항별 배점이 추출상 명료하지 않은 경우 미확인으로 남겼습니다.",
+      "examParts": [
+        {
+          "points": 25,
+          "task": "제1문: 중국 시장경제지위·WTO 반덤핑·중상주의와 국제통상",
+          "outline": []
+        },
+        {
+          "points": 25,
+          "task": "제2문: 중국 시장경제지위·WTO 반덤핑·중상주의와 국제통상",
+          "outline": []
+        },
+        {
+          "points": 25,
+          "task": "제3문: 중국 시장경제지위·WTO 반덤핑·중상주의와 국제통상",
+          "outline": []
+        },
+        {
+          "points": 25,
+          "task": "제4문: 중국 시장경제지위·WTO 반덤핑·중상주의와 국제통상",
+          "outline": []
+        }
+      ],
+      "relatedIds": [],
+      "sources": [
+        {
+          "label": "인사혁신처 서술형 기출문제 공식 목록",
+          "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do"
+        }
+      ],
+      "verified": true,
+      "verificationStatus": "사용자 제공 원본 PDF의 연도·시험지·주요 제시문·대문항을 확인. 일부 대문항 배점의 텍스트 추출은 미확인. 해설·채점기준 작성 전.",
+      "originalFile": "2020_학제통합논술논술Ⅰ.pdf",
+      "sourceVerification": "사용자 제공 PDF 원본 확인",
+      "originalPdfHosted": false,
+      "originalPdfAccess": "현재 GitHub에는 PDF 바이너리가 게시되지 않았습니다. 이 대화 첨부 ZIP에서 원본을 열 수 있습니다.",
+      "answerStatus": "과목통합 논술의 원문 검증·교과별 해설과 모범목차 작성 필요"
+    },
+    {
+      "id": "integrated-exam-2020-II",
+      "type": "exam",
+      "subject": "학제통합논술",
+      "category": "기출",
+      "year": 2020,
+      "questionNumber": "문제지 전체",
+      "title": "2020년 학제통합논술 Ⅱ — 혼합이주·난민 정책과 국제법·정치경제",
+      "summary": "원본 PDF 확인: 혼합이주·난민 정책과 국제법·정치경제. 대문항별 배점: 제1문 30점, 제2문 35점, 제3문 35점.",
+      "keywords": [
+        "학제통합논술",
+        "혼합이주",
+        "난민 정책과 국제법",
+        "정치경제"
+      ],
+      "totalPoints": null,
+      "questionText": "원본 문제지 전체의 제시문, 도표, 수식 및 질문은 이 대화에 첨부된 PDF에서 확인하세요. 대문항별 배점이 추출상 명료하지 않은 경우 미확인으로 남겼습니다.",
+      "examParts": [
+        {
+          "points": 30,
+          "task": "제1문: 혼합이주·난민 정책과 국제법·정치경제",
+          "outline": []
+        },
+        {
+          "points": 35,
+          "task": "제2문: 혼합이주·난민 정책과 국제법·정치경제",
+          "outline": []
+        },
+        {
+          "points": 35,
+          "task": "제3문: 혼합이주·난민 정책과 국제법·정치경제",
+          "outline": []
+        }
+      ],
+      "relatedIds": [],
+      "sources": [
+        {
+          "label": "인사혁신처 서술형 기출문제 공식 목록",
+          "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do"
+        }
+      ],
+      "verified": true,
+      "verificationStatus": "사용자 제공 원본 PDF의 연도·시험지·주요 제시문·대문항을 확인. 일부 대문항 배점의 텍스트 추출은 미확인. 해설·채점기준 작성 전.",
+      "originalFile": "2020_학제통합논술논술Ⅱ.pdf",
+      "sourceVerification": "사용자 제공 PDF 원본 확인",
+      "originalPdfHosted": false,
+      "originalPdfAccess": "현재 GitHub에는 PDF 바이너리가 게시되지 않았습니다. 이 대화 첨부 ZIP에서 원본을 열 수 있습니다.",
+      "answerStatus": "과목통합 논술의 원문 검증·교과별 해설과 모범목차 작성 필요"
+    },
+    {
+      "id": "integrated-exam-2021-I",
+      "type": "exam",
+      "subject": "학제통합논술",
+      "category": "기출",
+      "year": 2021,
+      "questionNumber": "문제지 전체",
+      "title": "2021년 학제통합논술 Ⅰ — 국제기구·무역협상·국제기구 면제와 경제후생",
+      "summary": "원본 PDF 확인: 국제기구·무역협상·국제기구 면제와 경제후생. 대문항별 배점: 제1문 20점, 제2문 25점, 제3문 25점, 제4문 30점.",
+      "keywords": [
+        "학제통합논술",
+        "국제기구",
+        "무역협상",
+        "국제기구 면제와 경제후생"
+      ],
+      "totalPoints": null,
+      "questionText": "원본 문제지 전체의 제시문, 도표, 수식 및 질문은 이 대화에 첨부된 PDF에서 확인하세요. 대문항별 배점이 추출상 명료하지 않은 경우 미확인으로 남겼습니다.",
+      "examParts": [
+        {
+          "points": 20,
+          "task": "제1문: 국제기구·무역협상·국제기구 면제와 경제후생",
+          "outline": []
+        },
+        {
+          "points": 25,
+          "task": "제2문: 국제기구·무역협상·국제기구 면제와 경제후생",
+          "outline": []
+        },
+        {
+          "points": 25,
+          "task": "제3문: 국제기구·무역협상·국제기구 면제와 경제후생",
+          "outline": []
+        },
+        {
+          "points": 30,
+          "task": "제4문: 국제기구·무역협상·국제기구 면제와 경제후생",
+          "outline": []
+        }
+      ],
+      "relatedIds": [],
+      "sources": [
+        {
+          "label": "인사혁신처 서술형 기출문제 공식 목록",
+          "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do"
+        }
+      ],
+      "verified": true,
+      "verificationStatus": "사용자 제공 원본 PDF의 연도·시험지·주요 제시문·대문항을 확인. 일부 대문항 배점의 텍스트 추출은 미확인. 해설·채점기준 작성 전.",
+      "originalFile": "2021_학제통합논술논술Ⅰ.pdf",
+      "sourceVerification": "사용자 제공 PDF 원본 확인",
+      "originalPdfHosted": false,
+      "originalPdfAccess": "현재 GitHub에는 PDF 바이너리가 게시되지 않았습니다. 이 대화 첨부 ZIP에서 원본을 열 수 있습니다.",
+      "answerStatus": "과목통합 논술의 원문 검증·교과별 해설과 모범목차 작성 필요"
+    },
+    {
+      "id": "integrated-exam-2021-II",
+      "type": "exam",
+      "subject": "학제통합논술",
+      "category": "기출",
+      "year": 2021,
+      "questionNumber": "문제지 전체",
+      "title": "2021년 학제통합논술 Ⅱ — 파리협정·국가결정기여(NDC)·국제환경레짐",
+      "summary": "원본 PDF 확인: 파리협정·국가결정기여(NDC)·국제환경레짐. 대문항별 배점: 제1문 35점, 제2문 30점, 제3문 35점.",
+      "keywords": [
+        "학제통합논술",
+        "파리협정",
+        "국가결정기여(NDC)",
+        "국제환경레짐"
+      ],
+      "totalPoints": null,
+      "questionText": "원본 문제지 전체의 제시문, 도표, 수식 및 질문은 이 대화에 첨부된 PDF에서 확인하세요. 대문항별 배점이 추출상 명료하지 않은 경우 미확인으로 남겼습니다.",
+      "examParts": [
+        {
+          "points": 35,
+          "task": "제1문: 파리협정·국가결정기여(NDC)·국제환경레짐",
+          "outline": []
+        },
+        {
+          "points": 30,
+          "task": "제2문: 파리협정·국가결정기여(NDC)·국제환경레짐",
+          "outline": []
+        },
+        {
+          "points": 35,
+          "task": "제3문: 파리협정·국가결정기여(NDC)·국제환경레짐",
+          "outline": []
+        }
+      ],
+      "relatedIds": [],
+      "sources": [
+        {
+          "label": "인사혁신처 서술형 기출문제 공식 목록",
+          "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do"
+        }
+      ],
+      "verified": true,
+      "verificationStatus": "사용자 제공 원본 PDF의 연도·시험지·주요 제시문·대문항을 확인. 일부 대문항 배점의 텍스트 추출은 미확인. 해설·채점기준 작성 전.",
+      "originalFile": "2021_학제통합논술논술Ⅱ.pdf",
+      "sourceVerification": "사용자 제공 PDF 원본 확인",
+      "originalPdfHosted": false,
+      "originalPdfAccess": "현재 GitHub에는 PDF 바이너리가 게시되지 않았습니다. 이 대화 첨부 ZIP에서 원본을 열 수 있습니다.",
+      "answerStatus": "과목통합 논술의 원문 검증·교과별 해설과 모범목차 작성 필요"
+    },
+    {
+      "id": "integrated-exam-2022-I",
+      "type": "exam",
+      "subject": "학제통합논술",
+      "category": "기출",
+      "year": 2022,
+      "questionNumber": "문제지 전체",
+      "title": "2022년 학제통합논술 Ⅰ — 소년병 동원·전쟁 게임·국제법상 징집금지",
+      "summary": "원본 PDF 확인: 소년병 동원·전쟁 게임·국제법상 징집금지. 대문항별 배점: 제1문 24점, 제2문 배점 세부 확인 필요, 제3문 24점, 제4문 배점 세부 확인 필요.",
+      "keywords": [
+        "학제통합논술",
+        "소년병 동원",
+        "전쟁 게임",
+        "국제법상 징집금지"
+      ],
+      "totalPoints": null,
+      "questionText": "원본 문제지 전체의 제시문, 도표, 수식 및 질문은 이 대화에 첨부된 PDF에서 확인하세요. 대문항별 배점이 추출상 명료하지 않은 경우 미확인으로 남겼습니다.",
+      "examParts": [
+        {
+          "points": 24,
+          "task": "제1문: 소년병 동원·전쟁 게임·국제법상 징집금지",
+          "outline": []
+        },
+        {
+          "points": null,
+          "task": "제2문: 소년병 동원·전쟁 게임·국제법상 징집금지",
+          "outline": []
+        },
+        {
+          "points": 24,
+          "task": "제3문: 소년병 동원·전쟁 게임·국제법상 징집금지",
+          "outline": []
+        },
+        {
+          "points": null,
+          "task": "제4문: 소년병 동원·전쟁 게임·국제법상 징집금지",
+          "outline": []
+        }
+      ],
+      "relatedIds": [],
+      "sources": [
+        {
+          "label": "인사혁신처 서술형 기출문제 공식 목록",
+          "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do"
+        }
+      ],
+      "verified": true,
+      "verificationStatus": "사용자 제공 원본 PDF의 연도·시험지·주요 제시문·대문항을 확인. 일부 대문항 배점의 텍스트 추출은 미확인. 해설·채점기준 작성 전.",
+      "originalFile": "2022_학제통합논술논술Ⅰ.pdf",
+      "sourceVerification": "사용자 제공 PDF 원본 확인",
+      "originalPdfHosted": false,
+      "originalPdfAccess": "현재 GitHub에는 PDF 바이너리가 게시되지 않았습니다. 이 대화 첨부 ZIP에서 원본을 열 수 있습니다.",
+      "answerStatus": "과목통합 논술의 원문 검증·교과별 해설과 모범목차 작성 필요"
+    },
+    {
+      "id": "integrated-exam-2022-II",
+      "type": "exam",
+      "subject": "학제통합논술",
+      "category": "기출",
+      "year": 2022,
+      "questionNumber": "문제지 전체",
+      "title": "2022년 학제통합논술 Ⅱ — 유엔 안보리 경제제재·후생 변화·개인제재",
+      "summary": "원본 PDF 확인: 유엔 안보리 경제제재·후생 변화·개인제재. 대문항별 배점: 제1문 30점, 제2문 35점, 제3문 35점.",
+      "keywords": [
+        "학제통합논술",
+        "유엔 안보리 경제제재",
+        "후생 변화",
+        "개인제재"
+      ],
+      "totalPoints": null,
+      "questionText": "원본 문제지 전체의 제시문, 도표, 수식 및 질문은 이 대화에 첨부된 PDF에서 확인하세요. 대문항별 배점이 추출상 명료하지 않은 경우 미확인으로 남겼습니다.",
+      "examParts": [
+        {
+          "points": 30,
+          "task": "제1문: 유엔 안보리 경제제재·후생 변화·개인제재",
+          "outline": []
+        },
+        {
+          "points": 35,
+          "task": "제2문: 유엔 안보리 경제제재·후생 변화·개인제재",
+          "outline": []
+        },
+        {
+          "points": 35,
+          "task": "제3문: 유엔 안보리 경제제재·후생 변화·개인제재",
+          "outline": []
+        }
+      ],
+      "relatedIds": [],
+      "sources": [
+        {
+          "label": "인사혁신처 서술형 기출문제 공식 목록",
+          "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do"
+        }
+      ],
+      "verified": true,
+      "verificationStatus": "사용자 제공 원본 PDF의 연도·시험지·주요 제시문·대문항을 확인. 일부 대문항 배점의 텍스트 추출은 미확인. 해설·채점기준 작성 전.",
+      "originalFile": "2022_학제통합논술논술Ⅱ.pdf",
+      "sourceVerification": "사용자 제공 PDF 원본 확인",
+      "originalPdfHosted": false,
+      "originalPdfAccess": "현재 GitHub에는 PDF 바이너리가 게시되지 않았습니다. 이 대화 첨부 ZIP에서 원본을 열 수 있습니다.",
+      "answerStatus": "과목통합 논술의 원문 검증·교과별 해설과 모범목차 작성 필요"
+    },
+    {
+      "id": "integrated-exam-2023-I",
+      "type": "exam",
+      "subject": "학제통합논술",
+      "category": "기출",
+      "year": 2023,
+      "questionNumber": "문제지 전체",
+      "title": "2023년 학제통합논술 Ⅰ — 국가 간 환경협력·국제환경법·게임이론",
+      "summary": "원본 PDF 확인: 국가 간 환경협력·국제환경법·게임이론. 대문항별 배점: 제1문 20점, 제2문 25점, 제3문 15점, 제4문 배점 세부 확인 필요.",
+      "keywords": [
+        "학제통합논술",
+        "국가 간 환경협력",
+        "국제환경법",
+        "게임이론"
+      ],
+      "totalPoints": null,
+      "questionText": "원본 문제지 전체의 제시문, 도표, 수식 및 질문은 이 대화에 첨부된 PDF에서 확인하세요. 대문항별 배점이 추출상 명료하지 않은 경우 미확인으로 남겼습니다.",
+      "examParts": [
+        {
+          "points": 20,
+          "task": "제1문: 국가 간 환경협력·국제환경법·게임이론",
+          "outline": []
+        },
+        {
+          "points": 25,
+          "task": "제2문: 국가 간 환경협력·국제환경법·게임이론",
+          "outline": []
+        },
+        {
+          "points": 15,
+          "task": "제3문: 국가 간 환경협력·국제환경법·게임이론",
+          "outline": []
+        },
+        {
+          "points": null,
+          "task": "제4문: 국가 간 환경협력·국제환경법·게임이론",
+          "outline": []
+        }
+      ],
+      "relatedIds": [],
+      "sources": [
+        {
+          "label": "인사혁신처 서술형 기출문제 공식 목록",
+          "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do"
+        }
+      ],
+      "verified": true,
+      "verificationStatus": "사용자 제공 원본 PDF의 연도·시험지·주요 제시문·대문항을 확인. 일부 대문항 배점의 텍스트 추출은 미확인. 해설·채점기준 작성 전.",
+      "originalFile": "2023_학제통합논술논술Ⅰ.pdf",
+      "sourceVerification": "사용자 제공 PDF 원본 확인",
+      "originalPdfHosted": false,
+      "originalPdfAccess": "현재 GitHub에는 PDF 바이너리가 게시되지 않았습니다. 이 대화 첨부 ZIP에서 원본을 열 수 있습니다.",
+      "answerStatus": "과목통합 논술의 원문 검증·교과별 해설과 모범목차 작성 필요"
+    },
+    {
+      "id": "integrated-exam-2023-II",
+      "type": "exam",
+      "subject": "학제통합논술",
+      "category": "기출",
+      "year": 2023,
+      "questionNumber": "문제지 전체",
+      "title": "2023년 학제통합논술 Ⅱ — 미중 기술패권·외국인 재산보호·관세·수출보조금",
+      "summary": "원본 PDF 확인: 미중 기술패권·외국인 재산보호·관세·수출보조금. 대문항별 배점: 제1문 35점, 제2문 30점, 제3문 35점.",
+      "keywords": [
+        "학제통합논술",
+        "미중 기술패권",
+        "외국인 재산보호",
+        "관세",
+        "수출보조금"
+      ],
+      "totalPoints": null,
+      "questionText": "원본 문제지 전체의 제시문, 도표, 수식 및 질문은 이 대화에 첨부된 PDF에서 확인하세요. 대문항별 배점이 추출상 명료하지 않은 경우 미확인으로 남겼습니다.",
+      "examParts": [
+        {
+          "points": 35,
+          "task": "제1문: 미중 기술패권·외국인 재산보호·관세·수출보조금",
+          "outline": []
+        },
+        {
+          "points": 30,
+          "task": "제2문: 미중 기술패권·외국인 재산보호·관세·수출보조금",
+          "outline": []
+        },
+        {
+          "points": 35,
+          "task": "제3문: 미중 기술패권·외국인 재산보호·관세·수출보조금",
+          "outline": []
+        }
+      ],
+      "relatedIds": [],
+      "sources": [
+        {
+          "label": "인사혁신처 서술형 기출문제 공식 목록",
+          "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do"
+        }
+      ],
+      "verified": true,
+      "verificationStatus": "사용자 제공 원본 PDF의 연도·시험지·주요 제시문·대문항을 확인. 일부 대문항 배점의 텍스트 추출은 미확인. 해설·채점기준 작성 전.",
+      "originalFile": "2023_학제통합논술논술Ⅱ.pdf",
+      "sourceVerification": "사용자 제공 PDF 원본 확인",
+      "originalPdfHosted": false,
+      "originalPdfAccess": "현재 GitHub에는 PDF 바이너리가 게시되지 않았습니다. 이 대화 첨부 ZIP에서 원본을 열 수 있습니다.",
+      "answerStatus": "과목통합 논술의 원문 검증·교과별 해설과 모범목차 작성 필요"
+    },
+    {
+      "id": "integrated-exam-2024-I",
+      "type": "exam",
+      "subject": "학제통합논술",
+      "category": "기출",
+      "year": 2024,
+      "questionNumber": "문제지 전체",
+      "title": "2024년 학제통합논술 Ⅰ — 크메르루즈·난민·인도주의적 개입·NGO",
+      "summary": "원본 PDF 확인: 크메르루즈·난민·인도주의적 개입·NGO. 대문항별 배점: 제1문 20점, 제2문 20점, 제3문 40점, 제4문 배점 세부 확인 필요.",
+      "keywords": [
+        "학제통합논술",
+        "크메르루즈",
+        "난민",
+        "인도주의적 개입",
+        "NGO"
+      ],
+      "totalPoints": null,
+      "questionText": "원본 문제지 전체의 제시문, 도표, 수식 및 질문은 이 대화에 첨부된 PDF에서 확인하세요. 대문항별 배점이 추출상 명료하지 않은 경우 미확인으로 남겼습니다.",
+      "examParts": [
+        {
+          "points": 20,
+          "task": "제1문: 크메르루즈·난민·인도주의적 개입·NGO",
+          "outline": []
+        },
+        {
+          "points": 20,
+          "task": "제2문: 크메르루즈·난민·인도주의적 개입·NGO",
+          "outline": []
+        },
+        {
+          "points": 40,
+          "task": "제3문: 크메르루즈·난민·인도주의적 개입·NGO",
+          "outline": []
+        },
+        {
+          "points": null,
+          "task": "제4문: 크메르루즈·난민·인도주의적 개입·NGO",
+          "outline": []
+        }
+      ],
+      "relatedIds": [],
+      "sources": [
+        {
+          "label": "인사혁신처 서술형 기출문제 공식 목록",
+          "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do"
+        }
+      ],
+      "verified": true,
+      "verificationStatus": "사용자 제공 원본 PDF의 연도·시험지·주요 제시문·대문항을 확인. 일부 대문항 배점의 텍스트 추출은 미확인. 해설·채점기준 작성 전.",
+      "originalFile": "2024_학제통합논술논술Ⅰ.pdf",
+      "sourceVerification": "사용자 제공 PDF 원본 확인",
+      "originalPdfHosted": false,
+      "originalPdfAccess": "현재 GitHub에는 PDF 바이너리가 게시되지 않았습니다. 이 대화 첨부 ZIP에서 원본을 열 수 있습니다.",
+      "answerStatus": "과목통합 논술의 원문 검증·교과별 해설과 모범목차 작성 필요"
+    },
+    {
+      "id": "integrated-exam-2024-II",
+      "type": "exam",
+      "subject": "학제통합논술",
+      "category": "기출",
+      "year": 2024,
+      "questionNumber": "문제지 전체",
+      "title": "2024년 학제통합논술 Ⅱ — 글래스고 기후합의·파리협정·유럽 기후법",
+      "summary": "원본 PDF 확인: 글래스고 기후합의·파리협정·유럽 기후법. 대문항별 배점: 제1문 35점, 제2문 30점, 제3문 35점.",
+      "keywords": [
+        "학제통합논술",
+        "글래스고 기후합의",
+        "파리협정",
+        "유럽 기후법"
+      ],
+      "totalPoints": null,
+      "questionText": "원본 문제지 전체의 제시문, 도표, 수식 및 질문은 이 대화에 첨부된 PDF에서 확인하세요. 대문항별 배점이 추출상 명료하지 않은 경우 미확인으로 남겼습니다.",
+      "examParts": [
+        {
+          "points": 35,
+          "task": "제1문: 글래스고 기후합의·파리협정·유럽 기후법",
+          "outline": []
+        },
+        {
+          "points": 30,
+          "task": "제2문: 글래스고 기후합의·파리협정·유럽 기후법",
+          "outline": []
+        },
+        {
+          "points": 35,
+          "task": "제3문: 글래스고 기후합의·파리협정·유럽 기후법",
+          "outline": []
+        }
+      ],
+      "relatedIds": [],
+      "sources": [
+        {
+          "label": "인사혁신처 서술형 기출문제 공식 목록",
+          "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do"
+        }
+      ],
+      "verified": true,
+      "verificationStatus": "사용자 제공 원본 PDF의 연도·시험지·주요 제시문·대문항을 확인. 일부 대문항 배점의 텍스트 추출은 미확인. 해설·채점기준 작성 전.",
+      "originalFile": "2024_학제통합논술논술Ⅱ.pdf",
+      "sourceVerification": "사용자 제공 PDF 원본 확인",
+      "originalPdfHosted": false,
+      "originalPdfAccess": "현재 GitHub에는 PDF 바이너리가 게시되지 않았습니다. 이 대화 첨부 ZIP에서 원본을 열 수 있습니다.",
+      "answerStatus": "과목통합 논술의 원문 검증·교과별 해설과 모범목차 작성 필요"
+    },
+    {
+      "id": "integrated-exam-2025-combined",
+      "type": "exam",
+      "subject": "학제통합논술",
+      "category": "기출",
+      "year": 2025,
+      "questionNumber": "문제지 전체",
+      "title": "2025년 학제통합논술 통합 — 그린란드 분쟁·베이즈 균형·국제법·미중 통상",
+      "summary": "원본 PDF 확인: 그린란드 분쟁·베이즈 균형·국제법·미중 통상. 대문항별 배점: 제1문 30점, 제2문 35점, 제3문 35점.",
+      "keywords": [
+        "학제통합논술",
+        "그린란드 분쟁",
+        "베이즈 균형",
+        "국제법",
+        "미중 통상"
+      ],
+      "totalPoints": null,
+      "questionText": "원본 문제지 전체의 제시문, 도표, 수식 및 질문은 이 대화에 첨부된 PDF에서 확인하세요. 대문항별 배점이 추출상 명료하지 않은 경우 미확인으로 남겼습니다.",
+      "examParts": [
+        {
+          "points": 30,
+          "task": "제1문: 그린란드 분쟁·베이즈 균형·국제법·미중 통상",
+          "outline": []
+        },
+        {
+          "points": 35,
+          "task": "제2문: 그린란드 분쟁·베이즈 균형·국제법·미중 통상",
+          "outline": []
+        },
+        {
+          "points": 35,
+          "task": "제3문: 그린란드 분쟁·베이즈 균형·국제법·미중 통상",
+          "outline": []
+        }
+      ],
+      "relatedIds": [],
+      "sources": [
+        {
+          "label": "인사혁신처 서술형 기출문제 공식 목록",
+          "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do"
+        }
+      ],
+      "verified": true,
+      "verificationStatus": "사용자 제공 원본 PDF의 연도·시험지·주요 제시문·대문항을 확인. 일부 대문항 배점의 텍스트 추출은 미확인. 해설·채점기준 작성 전.",
+      "originalFile": "2025_학제통합논술.pdf",
+      "sourceVerification": "사용자 제공 PDF 원본 확인",
+      "originalPdfHosted": false,
+      "originalPdfAccess": "현재 GitHub에는 PDF 바이너리가 게시되지 않았습니다. 이 대화 첨부 ZIP에서 원본을 열 수 있습니다.",
+      "answerStatus": "과목통합 논술의 원문 검증·교과별 해설과 모범목차 작성 필요"
+    },
+    {
+      "id": "integrated-exam-2026-combined",
+      "type": "exam",
+      "subject": "학제통합논술",
+      "category": "기출",
+      "year": 2026,
+      "questionNumber": "문제지 전체",
+      "title": "2026년 학제통합논술 통합 — 러시아·우크라이나·UN/ICC·억지·베네수엘라 석유산업",
+      "summary": "원본 PDF 확인: 러시아·우크라이나·UN/ICC·억지·베네수엘라 석유산업. 대문항별 배점: 제1문 35점, 제2문 30점, 제3문 35점.",
+      "keywords": [
+        "학제통합논술",
+        "러시아",
+        "우크라이나",
+        "UN/ICC",
+        "억지",
+        "베네수엘라 석유산업"
+      ],
+      "totalPoints": null,
+      "questionText": "원본 문제지 전체의 제시문, 도표, 수식 및 질문은 이 대화에 첨부된 PDF에서 확인하세요. 대문항별 배점이 추출상 명료하지 않은 경우 미확인으로 남겼습니다.",
+      "examParts": [
+        {
+          "points": 35,
+          "task": "제1문: 러시아·우크라이나·UN/ICC·억지·베네수엘라 석유산업",
+          "outline": []
+        },
+        {
+          "points": 30,
+          "task": "제2문: 러시아·우크라이나·UN/ICC·억지·베네수엘라 석유산업",
+          "outline": []
+        },
+        {
+          "points": 35,
+          "task": "제3문: 러시아·우크라이나·UN/ICC·억지·베네수엘라 석유산업",
+          "outline": []
+        }
+      ],
+      "relatedIds": [],
+      "sources": [
+        {
+          "label": "인사혁신처 서술형 기출문제 공식 목록",
+          "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do"
+        }
+      ],
+      "verified": true,
+      "verificationStatus": "사용자 제공 원본 PDF의 연도·시험지·주요 제시문·대문항을 확인. 일부 대문항 배점의 텍스트 추출은 미확인. 해설·채점기준 작성 전.",
+      "originalFile": "2026_학제통합논술.pdf",
+      "sourceVerification": "사용자 제공 PDF 원본 확인",
+      "originalPdfHosted": false,
+      "originalPdfAccess": "현재 GitHub에는 PDF 바이너리가 게시되지 않았습니다. 이 대화 첨부 ZIP에서 원본을 열 수 있습니다.",
+      "answerStatus": "과목통합 논술의 원문 검증·교과별 해설과 모범목차 작성 필요"
     }
   ],
   "theoryComparisons": [
