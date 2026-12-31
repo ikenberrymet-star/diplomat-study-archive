@@ -5318,7 +5318,62 @@
           "label": "Kenneth N. Waltz, Theory of International Politics (1979)",
           "url": "https://waveland.com/browse.php?t=530"
         }
-      ]
+      ],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "이론: 정의→전제→인과기제→예측→적용→한계",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "무정부성·체제의 원리와 능력 분포"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "구조적 제약과 자조 체제의 적응"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "국가의 대외정책 단일 결정이 아니라 체제 수준 패턴에 대한 예측"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "중소 갈등·AIIB 사례의 구조적 요인 분석"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "이념·국내정치적 차이를 설명하는 데 한계"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-theory-jervis-1978",
@@ -5348,7 +5403,62 @@
           "label": "Robert Jervis, Cooperation under the Security Dilemma (World Politics 30(2), 1978)",
           "url": "https://www.cambridge.org/core/journals/world-politics/article/abs/cooperation-under-the-security-dilemma/C8907431CCEFEFE762BFCA32F091C526"
         }
-      ]
+      ],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "이론: 정의→전제→인과기제→예측→적용→한계",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "원전 학자·저서·전제 정의"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "독립변수·작동기제·행위자 동기"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "조건부 예측 또는 핵심 주장"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "관련 사안에 구체적 사실과 연결하여 적용"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "반론·범위조건 및 다른 분석수준의 한계"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-theory-wendt-1992",
@@ -5379,7 +5489,62 @@
           "label": "Alexander Wendt, Anarchy is what states make of it (International Organization 46(2), 1992)",
           "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/anarchy-is-what-states-make-of-it-the-social-construction-of-power-politics/B03BC7C9AAC5211B6DC319C077C1A854"
         }
-      ]
+      ],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "이론: 정의→전제→인과기제→예측→적용→한계",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "원전 학자·저서·전제 정의"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "독립변수·작동기제·행위자 동기"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "조건부 예측 또는 핵심 주장"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "관련 사안에 구체적 사실과 연결하여 적용"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "반론·범위조건 및 다른 분석수준의 한계"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-theory-keohane-1984",
@@ -5410,7 +5575,62 @@
           "label": "Robert O. Keohane, After Hegemony: Cooperation and Discord in the World Political Economy (1984)",
           "url": "https://press.princeton.edu/books/paperback/9780691122489/after-hegemony"
         }
-      ]
+      ],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "이론: 정의→전제→인과기제→예측→적용→한계",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "무정부적 체제에서도 협력이 가능한 문제 설정"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "정보·상호기대·국제레짐을 통한 조정의 유인"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "국제제도 설립·지속 및 협력에 대한 설명"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "AIIB 설립 동기를 협력 편익의 제도화라는 관점으로 조건부 적용"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "중국의 힘 확대와 경쟁 동기는 별도 설명 필요"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-theory-putnam-1988",
@@ -5441,7 +5661,62 @@
           "label": "Robert D. Putnam, Diplomacy and domestic politics: the logic of two-level games (International Organization 42(3), 1988)",
           "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/diplomacy-and-domestic-politics-the-logic-of-twolevel-games/B2E11FB757C4465C4097015BD421035F"
         }
-      ]
+      ],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "이론: 정의→전제→인과기제→예측→적용→한계",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "국제협상 Level I과 국내비준 Level II"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "국내 비준가능 집합(win-set)과 협상 타결 가능 범위"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "협상상대의 윈셋과 국내정치 제약의 교집합"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "2026년 종전협상 등 당사자별 제약에 대한 확인된 사실 적용"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "각국 국내 정치선호와 승인요건이 확인되지 않은 상태에서 특정 윈셋 크기를 단정하지 않기"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-history-paris-1919",
@@ -5470,7 +5745,62 @@
           "label": "공식 역사자료",
           "url": "https://history.state.gov/milestones/1914-1920/paris-peace"
         }
-      ]
+      ],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "외교사: 배경→전개→결과→의의",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "해당 사건의 선행 국제질서와 갈등 배경"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "행위국의 목표·동맹·협상의 실제 전개"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "조약 체결 또는 위기 종료의 결과"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "국제체제와 지역질서에 미친 역사적 영향"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "자료에서 확인되지 않는 국가 지도자의 의도 추측 금지"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-history-un-1945",
@@ -5499,7 +5829,62 @@
           "label": "공식 역사자료",
           "url": "https://www.un.org/en/about-us/un-charter"
         }
-      ]
+      ],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "외교사: 배경→전개→결과→의의",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "해당 사건의 선행 국제질서와 갈등 배경"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "행위국의 목표·동맹·협상의 실제 전개"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "조약 체결 또는 위기 종료의 결과"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "국제체제와 지역질서에 미친 역사적 영향"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "자료에서 확인되지 않는 국가 지도자의 의도 추측 금지"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-history-truman-1947",
@@ -5527,7 +5912,62 @@
           "label": "공식 역사자료",
           "url": "https://history.state.gov/milestones/1945-1952/truman-doctrine"
         }
-      ]
+      ],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "외교사: 배경→전개→결과→의의",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "해당 사건의 선행 국제질서와 갈등 배경"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "행위국의 목표·동맹·협상의 실제 전개"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "조약 체결 또는 위기 종료의 결과"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "국제체제와 지역질서에 미친 역사적 영향"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "자료에서 확인되지 않는 국가 지도자의 의도 추측 금지"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-history-nato-1949",
@@ -5556,7 +5996,62 @@
           "label": "공식 역사자료",
           "url": "https://history.state.gov/milestones/1945-1952/nato"
         }
-      ]
+      ],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "외교사: 배경→전개→결과→의의",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "해당 사건의 선행 국제질서와 갈등 배경"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "행위국의 목표·동맹·협상의 실제 전개"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "조약 체결 또는 위기 종료의 결과"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "국제체제와 지역질서에 미친 역사적 영향"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "자료에서 확인되지 않는 국가 지도자의 의도 추측 금지"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-history-cuba-1962",
@@ -5585,7 +6080,62 @@
           "label": "공식 역사자료",
           "url": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis"
         }
-      ]
+      ],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "외교사: 배경→전개→결과→의의",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "해당 사건의 선행 국제질서와 갈등 배경"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "행위국의 목표·동맹·협상의 실제 전개"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "조약 체결 또는 위기 종료의 결과"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "국제체제와 지역질서에 미친 역사적 영향"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "자료에서 확인되지 않는 국가 지도자의 의도 추측 금지"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-history-china-1972",
@@ -5614,7 +6164,62 @@
           "label": "공식 역사자료",
           "url": "https://history.state.gov/milestones/1969-1976/rapprochement-china"
         }
-      ]
+      ],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "외교사: 배경→전개→결과→의의",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "해당 사건의 선행 국제질서와 갈등 배경"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "행위국의 목표·동맹·협상의 실제 전개"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "조약 체결 또는 위기 종료의 결과"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "국제체제와 지역질서에 미친 역사적 영향"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "자료에서 확인되지 않는 국가 지도자의 의도 추측 금지"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-history-detente-1970s",
@@ -5643,7 +6248,62 @@
           "label": "공식 역사자료",
           "url": "https://history.state.gov/milestones/1969-1976/detente"
         }
-      ]
+      ],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "외교사: 배경→전개→결과→의의",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "해당 사건의 선행 국제질서와 갈등 배경"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "행위국의 목표·동맹·협상의 실제 전개"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "조약 체결 또는 위기 종료의 결과"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "국제체제와 지역질서에 미친 역사적 영향"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "자료에서 확인되지 않는 국가 지도자의 의도 추측 금지"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-theory-fearon-1995",
@@ -5673,7 +6333,62 @@
           "label": "James D. Fearon, Rationalist explanations for war (International Organization 49(3), 1995)",
           "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/rationalist-explanations-for-war/E3B716A4034C11ECF8CE8732BC2F80DD"
         }
-      ]
+      ],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "이론: 정의→전제→인과기제→예측→적용→한계",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "원전 학자·저서·전제 정의"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "독립변수·작동기제·행위자 동기"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "조건부 예측 또는 핵심 주장"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "관련 사안에 구체적 사실과 연결하여 적용"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "반론·범위조건 및 다른 분석수준의 한계"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-theory-krasner-1982",
@@ -5703,7 +6418,62 @@
           "label": "Stephen D. Krasner, Structural causes and regime consequences: regimes as intervening variables (International Organization 36(2), 1982)",
           "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/structural-causes-and-regime-consequences-regimes-as-intervening-variables/19A9938FE30759F777EA8EDC38BF1227"
         }
-      ]
+      ],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "이론: 정의→전제→인과기제→예측→적용→한계",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "원전 학자·저서·전제 정의"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "독립변수·작동기제·행위자 동기"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "조건부 예측 또는 핵심 주장"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "관련 사안에 구체적 사실과 연결하여 적용"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "반론·범위조건 및 다른 분석수준의 한계"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-ipe-krasner-trade-1976",
@@ -5733,7 +6503,62 @@
           "label": "Stephen D. Krasner, State Power and the Structure of International Trade (World Politics 28(3), 1976)",
           "url": "https://www.cambridge.org/core/journals/world-politics/article/abs/state-power-and-the-structure-of-international-trade/222E367C675FA60A270126989FD132BD"
         }
-      ]
+      ],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "이론: 정의→전제→인과기제→예측→적용→한계",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "원전 학자·저서·전제 정의"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "독립변수·작동기제·행위자 동기"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "조건부 예측 또는 핵심 주장"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "관련 사안에 구체적 사실과 연결하여 적용"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "반론·범위조건 및 다른 분석수준의 한계"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-ipe-keohane-nye-1977",
@@ -5763,7 +6588,62 @@
           "label": "Robert O. Keohane · Joseph S. Nye, Power and Interdependence: World Politics in Transition (1977)",
           "url": "https://www.cambridge.org/core/books/abs/why-govern/bibliography/98CC514B4375B566FC44BC3BC32B00CA"
         }
-      ]
+      ],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "이론: 정의→전제→인과기제→예측→적용→한계",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "원전 학자·저서·전제 정의"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "독립변수·작동기제·행위자 동기"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "조건부 예측 또는 핵심 주장"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "관련 사안에 구체적 사실과 연결하여 적용"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "반론·범위조건 및 다른 분석수준의 한계"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-theory-mearsheimer-offensive-2001",
@@ -5798,7 +6678,62 @@
       "verificationStatus": "원전·출판사 서지 및 확인된 발췌 기준. 한국어 교재 대조 미완료",
       "relatedIds": [
         "ir-theory-deudney-ikenberry-1999"
-      ]
+      ],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "이론: 정의→전제→인과기제→예측→적용→한계",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "강대국의 생존·무정부성·상대 의도 불확실성"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "상대적 권력 확대 유인"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "세력 경쟁·지역패권 추구에 대한 설명"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "특정 강대국 관계에 적용 시 실제 힘의 분포와 동기를 구별"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "강대국의 모든 정책을 일률적으로 패권추구로 해석하지 않기"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-theory-deudney-ikenberry-1999",
@@ -5838,7 +6773,62 @@
       "verificationStatus": "Cambridge University Press 학술지 초록과 Princeton University Press 서지 대조",
       "relatedIds": [
         "ir-theory-mearsheimer-offensive-2001"
-      ]
+      ],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "이론: 정의→전제→인과기제→예측→적용→한계",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "안보적 상호 구속 등 다섯 구조적 특징의 정확한 제시"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "패권과 제도가 상호 결합되는 질서의 유지 메커니즘"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "미국 중심 자유주의 국제질서의 지속·변화 전망"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "미국 질서의 위기와 대안 비교"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "일반적 자유주의 협력이론과 공동논문의 특정 대상·기제를 혼동하지 않기"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-theory-vanevera-offense-defense",
@@ -5882,7 +6872,62 @@
           "url": "https://www.kmi.re.kr/library/10140/contents/6077994"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "이론: 정의→전제→인과기제→예측→적용→한계",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "원전 학자·저서·전제 정의"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "독립변수·작동기제·행위자 동기"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "조건부 예측 또는 핵심 주장"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "관련 사안에 구체적 사실과 연결하여 적용"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "반론·범위조건 및 다른 분석수준의 한계"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-theory-walt-balance-threat",
@@ -5926,7 +6971,62 @@
           "url": "https://library.kaist.ac.kr/search/ctlgSearch/posesn/view.do?bibctrlno=266505&ty=B"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "이론: 정의→전제→인과기제→예측→적용→한계",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "동맹과 위협균형의 문제 설정"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "위협 수준에 따른 균형 또는 편승 유인"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "대외 위협 인식과 동맹 선택"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "냉전 이후 동맹의 재편에 적용"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "위협과 총합적 국력의 동일시 회피"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-theory-schweller-underbalancing",
@@ -5965,7 +7065,62 @@
           "url": "https://www.yes24.com/product/goods/5512332"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "이론: 정의→전제→인과기제→예측→적용→한계",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "원전 학자·저서·전제 정의"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "독립변수·작동기제·행위자 동기"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "조건부 예측 또는 핵심 주장"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "관련 사안에 구체적 사실과 연결하여 적용"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "반론·범위조건 및 다른 분석수준의 한계"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-theory-oye-cooperation",
@@ -6004,7 +7159,62 @@
           "url": "https://www.yes24.com/product/goods/5512332"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "이론: 정의→전제→인과기제→예측→적용→한계",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "원전 학자·저서·전제 정의"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "독립변수·작동기제·행위자 동기"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "조건부 예측 또는 핵심 주장"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "관련 사안에 구체적 사실과 연결하여 적용"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "반론·범위조건 및 다른 분석수준의 한계"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-theory-walter-civilwar",
@@ -6048,7 +7258,62 @@
           "url": "https://www.hanulmplus.kr/books/view.php?cat_no=49&idx=841&sk=&sw="
         }
       ],
-      "relatedIds": []
+      "relatedIds": [],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "이론: 정의→전제→인과기제→예측→적용→한계",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "원전 학자·저서·전제 정의"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "독립변수·작동기제·행위자 동기"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "조건부 예측 또는 핵심 주장"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "관련 사안에 구체적 사실과 연결하여 적용"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "반론·범위조건 및 다른 분석수준의 한계"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-theory-allison-three-models",
@@ -6092,7 +7357,62 @@
           "url": "https://library.kaist.ac.kr/search/ctlgSearch/posesn/view.do?bibctrlno=266505&ty=B"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "이론: 정의→전제→인과기제→예측→적용→한계",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "합리적 행위자·조직행태·정부정치의 설명단위 구별"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "각 모형의 의사결정 기제"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "동일 정책결정에 대한 상이한 설명"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "쿠바 위기의 세 모형별 질문 구분"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "모형 혼용 또는 정책행위자의 개인 심리 추측 방지"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-theory-axelrod-cooperation",
@@ -6131,7 +7451,62 @@
           "url": "https://library.kaist.ac.kr/search/ctlgSearch/posesn/view.do?bibctrlno=266505&ty=B"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "이론: 정의→전제→인과기제→예측→적용→한계",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "원전 학자·저서·전제 정의"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "독립변수·작동기제·행위자 동기"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "조건부 예측 또는 핵심 주장"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "관련 사안에 구체적 사실과 연결하여 적용"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "반론·범위조건 및 다른 분석수준의 한계"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-theory-power-transition",
@@ -6170,7 +7545,62 @@
           "url": "https://library.kaist.ac.kr/search/ctlgSearch/posesn/view.do?bibctrlno=266505&ty=B"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "이론: 정의→전제→인과기제→예측→적용→한계",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "원전 학자·저서·전제 정의"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "독립변수·작동기제·행위자 동기"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "조건부 예측 또는 핵심 주장"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "관련 사안에 구체적 사실과 연결하여 적용"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "반론·범위조건 및 다른 분석수준의 한계"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-theory-ipe-three-perspectives",
@@ -6214,7 +7644,62 @@
           "url": "https://bobmunsa.co.kr/shop/item.php?it_id=1727070068"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "이론: 정의→전제→인과기제→예측→적용→한계",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "원전 학자·저서·전제 정의"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "독립변수·작동기제·행위자 동기"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "조건부 예측 또는 핵심 주장"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "관련 사안에 구체적 사실과 연결하여 적용"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "반론·범위조건 및 다른 분석수준의 한계"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-theory-ipe-trade-currency",
@@ -6253,7 +7738,62 @@
           "url": "https://dl.nanet.go.kr/detail/MONO1201644528"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "이론: 정의→전제→인과기제→예측→적용→한계",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "원전 학자·저서·전제 정의"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "독립변수·작동기제·행위자 동기"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "조건부 예측 또는 핵심 주장"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "관련 사안에 구체적 사실과 연결하여 적용"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "반론·범위조건 및 다른 분석수준의 한계"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-history-open-door-1899",
@@ -6284,7 +7824,62 @@
           "url": "https://history.state.gov/milestones/1899-1913/hay-and-china"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "외교사: 배경→전개→결과→의의",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "해당 사건의 선행 국제질서와 갈등 배경"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "행위국의 목표·동맹·협상의 실제 전개"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "조약 체결 또는 위기 종료의 결과"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "국제체제와 지역질서에 미친 역사적 영향"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "자료에서 확인되지 않는 국가 지도자의 의도 추측 금지"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-history-portsmouth-1905",
@@ -6315,7 +7910,62 @@
           "url": "https://history.state.gov/milestones/1899-1913/portsmouth-treaty"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "외교사: 배경→전개→결과→의의",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "해당 사건의 선행 국제질서와 갈등 배경"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "행위국의 목표·동맹·협상의 실제 전개"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "조약 체결 또는 위기 종료의 결과"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "국제체제와 지역질서에 미친 역사적 영향"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "자료에서 확인되지 않는 국가 지도자의 의도 추측 금지"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-history-league-1920",
@@ -6346,7 +7996,62 @@
           "url": "https://history.state.gov/milestones/1914-1920/league"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "외교사: 배경→전개→결과→의의",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "해당 사건의 선행 국제질서와 갈등 배경"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "행위국의 목표·동맹·협상의 실제 전개"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "조약 체결 또는 위기 종료의 결과"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "국제체제와 지역질서에 미친 역사적 영향"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "자료에서 확인되지 않는 국가 지도자의 의도 추측 금지"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-history-marshall-1948",
@@ -6377,7 +8082,62 @@
           "url": "https://history.state.gov/milestones/1945-1952/marshall-plan"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "외교사: 배경→전개→결과→의의",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "해당 사건의 선행 국제질서와 갈등 배경"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "행위국의 목표·동맹·협상의 실제 전개"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "조약 체결 또는 위기 종료의 결과"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "국제체제와 지역질서에 미친 역사적 영향"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "자료에서 확인되지 않는 국가 지도자의 의도 추측 금지"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-history-berlin-blockade-1948",
@@ -6408,7 +8168,62 @@
           "url": "https://history.state.gov/milestones/1945-1952/berlin-airlift"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "외교사: 배경→전개→결과→의의",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "해당 사건의 선행 국제질서와 갈등 배경"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "행위국의 목표·동맹·협상의 실제 전개"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "조약 체결 또는 위기 종료의 결과"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "국제체제와 지역질서에 미친 역사적 영향"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "자료에서 확인되지 않는 국가 지도자의 의도 추측 금지"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-history-koreanwar-1950",
@@ -6440,7 +8255,62 @@
           "url": "https://history.state.gov/milestones/1945-1952/korean-war/1000"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "외교사: 배경→전개→결과→의의",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "해당 사건의 선행 국제질서와 갈등 배경"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "행위국의 목표·동맹·협상의 실제 전개"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "조약 체결 또는 위기 종료의 결과"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "국제체제와 지역질서에 미친 역사적 영향"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "자료에서 확인되지 않는 국가 지도자의 의도 추측 금지"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-history-berlin-crisis-1961",
@@ -6471,7 +8341,62 @@
           "url": "https://history.state.gov/milestones/1953-1960/berlin-crises"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "외교사: 배경→전개→결과→의의",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "해당 사건의 선행 국제질서와 갈등 배경"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "행위국의 목표·동맹·협상의 실제 전개"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "조약 체결 또는 위기 종료의 결과"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "국제체제와 지역질서에 미친 역사적 영향"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "자료에서 확인되지 않는 국가 지도자의 의도 추측 금지"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-history-camp-david-1978",
@@ -6502,7 +8427,62 @@
           "url": "https://history.state.gov/milestones/1977-1980/camp-david"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [],
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "외교사: 배경→전개→결과→의의",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "해당 사건의 선행 국제질서와 갈등 배경"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "행위국의 목표·동맹·협상의 실제 전개"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "조약 체결 또는 위기 종료의 결과"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "국제체제와 지역질서에 미친 역사적 영향"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "자료에서 확인되지 않는 국가 지도자의 의도 추측 금지"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
     },
     {
       "id": "ir-exam-2025-q1",
@@ -7291,6 +9271,290 @@
             ]
           }
         ]
+      }
+    },
+    {
+      "id": "ir-theory-kahneman-tversky-prospect-1979",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "theoryArea": "외교정책결정",
+      "title": "전망이론과 외교정책의 위험선택",
+      "originalTitle": "Prospect Theory: An Analysis of Decision under Risk",
+      "author": "Daniel Kahneman · Amos Tversky",
+      "year": 1979,
+      "keywords": [
+        "전망이론",
+        "손실회피",
+        "준거점",
+        "위험선택"
+      ],
+      "summary": "이익·손실에 대한 준거점 의존성과 이익 영역의 위험회피·손실 영역의 위험추구 경향을 분석하는 행동적 의사결정 이론.",
+      "content": "[원전 초록에서 확인된 사실]\n카너먼과 트버스키(1979)는 기대효용이론의 기술적 설명력을 비판하며 이익·손실에 대한 평가가 준거점에 좌우되고 가치함수가 이익에서는 오목, 손실에서는 볼록한 경향을 지닌다고 제시한다.\n\n[확인된 짧은 원문 발췌]\n“value is assigned to gains and losses rather than to final assets”\n\n[국제정치 사례 적용 시 주의]\n1979년 원 연구는 위험하 선택의 일반적 모형이며 특정 2026년 국제분쟁의 역사적 원인이나 각 지도자의 준거점을 직접 입증하지 않는다. 사례에 적용할 때 준거점·손실 인식의 증거를 별도로 제시해야 한다.",
+      "examPoints": [
+        "준거점→손실/이익 영역 인식→위험태도→정책 선택 순서로 논증",
+        "관찰된 강경 정책만으로 손실 영역 진입과 위험추구를 역추론하지 않기"
+      ],
+      "relatedIds": [
+        "ir-exam-2026-q3"
+      ],
+      "sources": [
+        {
+          "label": "Kahneman & Tversky (1979), Econometrica 47(2)",
+          "url": "https://doi.org/10.2307/1914185"
+        },
+        {
+          "label": "서울대 법경제학 연구센터의 원전 서지",
+          "url": "https://www.cle.re.kr/en/publications/prospect"
+        }
+      ],
+      "verified": true,
+      "verificationStatus": "원전 서지·초록 확인, 구체 국제정치 사례의 인과관계는 미검증",
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "이론: 정의→전제→인과기제→예측→적용→한계",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "준거점·가치함수·위험선택 정의"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "손실 인식→위험추구 유인의 가능성"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "행위자 정책선호의 조건부 예측"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "분쟁 의사결정 사례에 적용하되 준거점의 증거 제시"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "정책 결정자가 실제로 손실 영역에 있었다는 자료 없이 단정하지 않기"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
+    },
+    {
+      "id": "ir-theory-mearsheimer-walt-offshore-2016",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "theoryArea": "안보·분쟁",
+      "title": "역외균형전략(Offshore Balancing)",
+      "originalTitle": "The Case for Offshore Balancing: A Superior U.S. Grand Strategy",
+      "author": "John J. Mearsheimer · Stephen M. Walt",
+      "year": 2016,
+      "keywords": [
+        "역외균형",
+        "대전략",
+        "지역패권",
+        "자유주의패권",
+        "동맹"
+      ],
+      "summary": "미어샤이머와 왈트가 제안한 미국 대전략으로, 역내 강대국을 1차 균형 담당자로 활용하고 특정 지역에서 패권국이 부상할 위험이 커질 경우 직접 개입을 고려한다.",
+      "content": "[원전 및 학술기관 해설]\n미어샤이머·왈트(2016)의 역외균형 전략은 미국의 서반구 우위를 유지하면서 유럽·동북아·페르시아만 등 중요 지역에 단일 강대국의 패권이 형성되는 것을 방지하는 데 초점을 둔다. 평상시 역내 국가들의 균형행동을 우선 활용하되 유력한 지역패권국의 출현 시 미국의 대응 역할이 확대될 수 있다.\n\n[확인된 원문 발췌]\n“Offshore balancing is a realist grand strategy”\n\n[수험적 분석·추론]\n대외 개입 전체에 대한 단순한 고립주의나 언제나 군사개입을 부정하는 구상과 구별해야 한다. 어떤 조건에서 역외개입을 유지하고 언제 역내개입으로 전환하는지 제시할 것.",
+      "examPoints": [
+        "전략 목표→주요 지역→역내 균형 유인→개입 조건→강점·한계 순서",
+        "미국의 대외개입 축소와 고립주의를 동의어로 쓰지 않음"
+      ],
+      "relatedIds": [
+        "ir-exam-2026-q1",
+        "ir-theory-mearsheimer-offensive-2001"
+      ],
+      "sources": [
+        {
+          "label": "Mearsheimer & Walt (2016), Foreign Affairs (Harvard Belfer Center)",
+          "url": "https://www.belfercenter.org/publication/case-offshore-balancing-superior-us-grand-strategy"
+        },
+        {
+          "label": "University of Oxford 강연 소개",
+          "url": "https://www.politics.ox.ac.uk/podcast/case-offshore-balancing"
+        }
+      ],
+      "verified": true,
+      "verificationStatus": "원전 논문·학술기관 소개에서 주요 주장 확인",
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "이론: 정의→전제→인과기제→예측→적용→한계",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "역외균형 전략의 목적·공간 범위"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "역내 균형 동원과 예외적 개입 조건"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "안보비용 및 지역패권 억제의 전략적 기대"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "미국 대전략의 비교 적용"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "고립주의와의 구별 및 개입조건의 현실적 문제"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
+      }
+    },
+    {
+      "id": "ir-theory-carr-harmony-1939",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "theoryArea": "현실주의",
+      "title": "E. H. 카: 이익의 조화와 이상주의 비판",
+      "originalTitle": "The Twenty Years' Crisis, 1919–1939",
+      "author": "E. H. Carr",
+      "year": 1939,
+      "keywords": [
+        "이익의 조화",
+        "이상주의",
+        "현실주의",
+        "전간기"
+      ],
+      "summary": "카는 전간기 국제정치의 이상주의적 가정과 현실적 권력관계의 괴리를 검토한다. ‘이익의 조화’ 비판은 기존 질서와 권력의 역할을 함께 검토할 때 이해할 수 있다.",
+      "content": "[검증된 서지 및 출판사 설명]\n1939년 출판된 『The Twenty Years' Crisis』는 전간기의 이상주의·현실주의, 권력의 분포와 국제질서를 다루는 국제정치학의 대표적 원전이다. 구글 도서 서지에서 'The Harmony of Interests'라는 장 제목을 확인할 수 있다.\n\n[직접 인용 제한]\n원전 본문 전체를 확인하지 못해 카가 ‘이익의 조화’를 비판한 정확한 영문 문장과 문단은 아직 확인되지 않습니다. 단행본의 설명을 원문 인용인 것처럼 제시하지 않는다.\n\n[수험용 검토]\n① 이익의 조화를 전제한 주장 특정 ② 기존 지배적 이해관계가 보편적 이익으로 제시되는 방식 분석 ③ 현실주의의 비판 논리 ④ 그 비판의 적용 한계 순으로 논증한다. ②~④는 별도 원전 대조가 필요한 분석적 프레임이다.",
+      "examPoints": [
+        "이익의 조화 정의를 제시하되 직접 원문 문구는 검증 전까지 인용하지 않음",
+        "이상주의적 명제의 설명과 현실주의적 비판을 분리"
+      ],
+      "relatedIds": [
+        "ir-exam-2026-q1"
+      ],
+      "sources": [
+        {
+          "label": "Carr, The Twenty Years' Crisis, Palgrave Macmillan 서지",
+          "url": "https://link.springer.com/book/10.1057/978-1-349-95076-8"
+        },
+        {
+          "label": "원전 판본의 공개 목차",
+          "url": "https://books.google.com/books/about/The_Twenty_Years_Crisis_1919_1939.html?id=hmWT_e_V3xUC"
+        }
+      ],
+      "verified": false,
+      "verificationStatus": "출판사·서지 수준 확인, 해당 장 본문 인용과 논증의 세부 내용 미대조",
+      "answerGuide": {
+        "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
+        "model": "이론: 정의→전제→인과기제→예측→적용→한계",
+        "steps": [
+          {
+            "heading": "1. 문제와 기본 개념",
+            "body": "이상주의가 상정한 ‘이익의 조화’의 개념(본문 직접 대조 필요)"
+          },
+          {
+            "heading": "2. 핵심 인과기제",
+            "body": "권력분포와 이해관계의 불평등을 검토"
+          },
+          {
+            "heading": "3. 주요 예측·결과",
+            "body": "전간기 국제질서에서 이상주의의 설명 한계"
+          },
+          {
+            "heading": "4. 사안 적용",
+            "body": "현대 자유주의 질서 위기와의 비교 기준"
+          },
+          {
+            "heading": "5. 한계와 평가",
+            "body": "유추와 실제 시대별 인과관계를 혼동하지 않기"
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "문제의 요구에 맞는 개념·전제 3점",
+              "핵심 기제 4점",
+              "사안 적용 또는 비판 3점"
+            ]
+          },
+          {
+            "points": 15,
+            "sections": [
+              "개념·전제 4점",
+              "인과기제와 주장 5점",
+              "사례 적용 4점",
+              "한계 또는 평가 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "개념 및 비교기준 4점",
+              "주요 주장과 인과기제 8점",
+              "사례 적용 또는 두 이론 비교 6점",
+              "평가 2점"
+            ]
+          }
+        ],
+        "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
       }
     }
   ],
