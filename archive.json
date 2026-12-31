@@ -5644,6 +5644,126 @@
           "url": "https://history.state.gov/milestones/1969-1976/detente"
         }
       ]
+    },
+    {
+      "id": "ir-theory-fearon-1995",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "title": "전쟁의 합리주의적 설명: 사적 정보와 신뢰할 수 있는 약속",
+      "year": 1995,
+      "author": "James D. Fearon",
+      "originalTitle": "Rationalist explanations for war (International Organization 49(3), 1995)",
+      "summary": "전쟁의 비용에도 협상이 실패하는 이유를 사적 정보와 기만 유인, 신뢰할 수 있는 약속의 곤란에서 검토한다.",
+      "keywords": [
+        "협상이론",
+        "전쟁원인",
+        "정보비대칭",
+        "공약문제"
+      ],
+      "content": "[확인된 학술자료에 근거한 설명]\n학술지 초록은 상호 선호 가능한 평화적 합의가 존재할 수 있음에도 협상이 실패하는 두 핵심 기제를 설명한다.\n\n[원문 발췌] “states have both private information about capabilities and resolve and the incentive to misrepresent it”\n위 문장은 원문 그대로의 짧은 인용이며, 앞선 한국어 설명은 독립적으로 작성한 학습 요약입니다.\n\n[제한사항] 사용자가 지정한 한국어 단행본의 해당 장·쪽수 및 고유 서술은 확인되지 않았습니다.",
+      "examPoints": [
+        "전쟁의 발생을 선호 충돌만으로 설명하지 말고 정보비대칭과 공약 신뢰성 문제를 분석할 것."
+      ],
+      "verified": true,
+      "verificationStatus": "제시한 원문 학술지/출판사 자료 범위에서 확인",
+      "sources": [
+        {
+          "label": "James D. Fearon, Rationalist explanations for war (International Organization 49(3), 1995)",
+          "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/rationalist-explanations-for-war/E3B716A4034C11ECF8CE8732BC2F80DD"
+        }
+      ]
+    },
+    {
+      "id": "ir-theory-krasner-1982",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "title": "국제레짐의 개념과 제도적 조정",
+      "year": 1982,
+      "author": "Stephen D. Krasner",
+      "originalTitle": "Structural causes and regime consequences: regimes as intervening variables (International Organization 36(2), 1982)",
+      "summary": "국제레짐을 특정 쟁점 영역에서 행위자들의 기대를 수렴시키는 원칙·규범·규칙·의사결정절차의 집합으로 다룬다.",
+      "keywords": [
+        "국제레짐",
+        "규범",
+        "규칙",
+        "신자유제도주의"
+      ],
+      "content": "[확인된 학술자료에 근거한 설명]\n학술지 논문의 초록에 수록된 정의의 일부를 인용하였다. 또한 레짐을 기본 원인과 행동·결과 사이의 매개변수로 보는 관점을 설명한다.\n\n[원문 발췌] “International regimes are defined as principles, norms, rules, and decisionmaking procedures”\n위 문장은 원문 그대로의 짧은 인용이며, 앞선 한국어 설명은 독립적으로 작성한 학습 요약입니다.\n\n[제한사항] 사용자가 지정한 한국어 단행본의 해당 장·쪽수 및 고유 서술은 확인되지 않았습니다.",
+      "examPoints": [
+        "국제제도의 포괄적 조직 형태와 개별 쟁점 영역의 레짐을 구별할 것."
+      ],
+      "verified": true,
+      "verificationStatus": "제시한 원문 학술지/출판사 자료 범위에서 확인",
+      "sources": [
+        {
+          "label": "Stephen D. Krasner, Structural causes and regime consequences: regimes as intervening variables (International Organization 36(2), 1982)",
+          "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/structural-causes-and-regime-consequences-regimes-as-intervening-variables/19A9938FE30759F777EA8EDC38BF1227"
+        }
+      ]
+    },
+    {
+      "id": "ir-ipe-krasner-trade-1976",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "title": "국가권력과 국제무역의 개방성",
+      "year": 1976,
+      "author": "Stephen D. Krasner",
+      "originalTitle": "State Power and the Structure of International Trade (World Politics 28(3), 1976)",
+      "summary": "국제무역의 개방도가 국가 간 권력분포 및 국가목표와 연결되어 있다는 국제정치경제적 접근.",
+      "keywords": [
+        "국제정치경제",
+        "무역개방",
+        "패권",
+        "국가권력"
+      ],
+      "content": "[확인된 학술자료에 근거한 설명]\n학술지 초록은 국가는 국민소득·정치적 권력·사회적 안정·경제성장 등의 국가목표를 추구하며, 잠재적 경제력의 패권적 분포에서 무역 개방성이 높아질 가능성을 분석한다고 제시한다.\n\n[원문 발췌] “The structure of international trade, identified by the degree of openness for the movement of goods”\n위 문장은 원문 그대로의 짧은 인용이며, 앞선 한국어 설명은 독립적으로 작성한 학습 요약입니다.\n\n[제한사항] 사용자가 지정한 한국어 단행본의 해당 장·쪽수 및 고유 서술은 확인되지 않았습니다.",
+      "examPoints": [
+        "자유무역의 개방도를 단지 경제적 효율성으로 설명하지 말고 국가 간 세력 분포와 연결할 것."
+      ],
+      "verified": true,
+      "verificationStatus": "제시한 원문 학술지/출판사 자료 범위에서 확인",
+      "sources": [
+        {
+          "label": "Stephen D. Krasner, State Power and the Structure of International Trade (World Politics 28(3), 1976)",
+          "url": "https://www.cambridge.org/core/journals/world-politics/article/abs/state-power-and-the-structure-of-international-trade/222E367C675FA60A270126989FD132BD"
+        }
+      ]
+    },
+    {
+      "id": "ir-ipe-keohane-nye-1977",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "title": "복합상호의존과 국제정치경제",
+      "year": 1977,
+      "author": "Robert O. Keohane · Joseph S. Nye",
+      "originalTitle": "Power and Interdependence: World Politics in Transition (1977)",
+      "summary": "국가 사이의 여러 연결통로, 쟁점의 위계 문제, 군사력 역할의 조건부 제한을 통해 상호의존적 국제관계를 논한다.",
+      "keywords": [
+        "국제정치경제",
+        "상호의존",
+        "복합상호의존",
+        "비국가행위자"
+      ],
+      "content": "[확인된 학술자료에 근거한 설명]\nCambridge University Press의 서지·학술자료와 Pearson의 국제정치학 교육자료에서 주요 논점을 확인하였다. 개별 학자 원문을 직접 확인한 것이 아니므로 저자 원문 문구를 의역한 인용문은 작성하지 않았다.\n\n[직접 원문 인용] 확인된 자료의 특정 문구가 없어 원문 인용은 생략했습니다.\n\n[제한사항] 사용자가 지정한 한국어 단행본의 해당 장·쪽수 및 고유 서술은 확인되지 않았습니다.",
+      "examPoints": [
+        "안보·군사관계에서의 모든 국가쌍에 복합상호의존의 조건을 기계적으로 적용하지 말 것."
+      ],
+      "verified": true,
+      "verificationStatus": "제시한 원문 학술지/출판사 자료 범위에서 확인",
+      "sources": [
+        {
+          "label": "Robert O. Keohane · Joseph S. Nye, Power and Interdependence: World Politics in Transition (1977)",
+          "url": "https://www.cambridge.org/core/books/abs/why-govern/bibliography/98CC514B4375B566FC44BC3BC32B00CA"
+        }
+      ]
     }
   ]
 }
