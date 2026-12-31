@@ -1672,7 +1672,7 @@
     if(Array.isArray(item.examGuidance?.parts)){
       item.examGuidance.parts.forEach((part,i)=>{
         const div=el("div","exam-part-analysis");
-        div.append(el("h4","",(i+1)+") "+part.points+"점 · "+(part.pattern||"서술")));
+        div.append(el("h4","",(i+1)+") "+(part.points==null?"배점 미확인":part.points+"점")+" · "+(part.pattern||"서술")));
         div.append(el("p","",part.task||""));
         const ul=el("ol");
         (part.outline||[]).forEach(line=>ul.append(el("li","",line)));
