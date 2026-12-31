@@ -6538,7 +6538,7 @@
       "id": "ir-ipe-krasner-trade-1976",
       "type": "concept",
       "subject": "국제정치학",
-      "category": "국제정치이론",
+      "category": "국제정치경제",
       "subsection": "이론",
       "title": "국가권력과 국제무역의 개방성",
       "year": 1976,
@@ -6626,7 +6626,7 @@
       "id": "ir-ipe-keohane-nye-1977",
       "type": "concept",
       "subject": "국제정치학",
-      "category": "국제정치이론",
+      "category": "국제정치경제",
       "subsection": "이론",
       "title": "복합상호의존과 국제정치경제",
       "year": 1977,
@@ -7697,7 +7697,7 @@
       "id": "ir-theory-ipe-three-perspectives",
       "type": "concept",
       "subject": "국제정치학",
-      "category": "국제정치이론",
+      "category": "국제정치경제",
       "subsection": "이론",
       "theoryArea": "국제정치경제",
       "title": "국제정치경제의 주요 이념적 관점",
@@ -7798,7 +7798,7 @@
       "id": "ir-theory-ipe-trade-currency",
       "type": "concept",
       "subject": "국제정치학",
-      "category": "국제정치이론",
+      "category": "국제정치경제",
       "subsection": "이론",
       "theoryArea": "국제정치경제",
       "title": "국제정치경제의 핵심 쟁점: 무역·통화·금융·투자",
@@ -10976,7 +10976,7 @@
   ],
   "examCoverage": {
     "checkedAt": "2026-12-31",
-    "officialExamPortal": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmDtl.do?pstId=4740",
+    "officialExamPortal": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do",
     "verified": [
       {
         "year": 2025,
@@ -11007,7 +11007,32 @@
         "source": "https://www.youtube.com/watch?v=8l2_-xD00Nk"
       }
     ],
-    "notChecked": "2013~2019년 전수 조사 미완료. 2021·2022·2024년은 문제지 게시 확인, 내용 원본 대조 미완료. 2020년 재수록본 텍스트 확인(이미지 미대조), 2023·2025·2026년 재게시본 확인(정부 원본 미대조)."
+    "notChecked": "2013~2019년 전수 조사 미완료. 2021·2022·2024년은 문제지 게시 확인, 내용 원본 대조 미완료. 2020년 재수록본 텍스트 확인(이미지 미대조), 2023·2025·2026년 재게시본 확인(정부 원본 미대조).",
+    "officialPortalAccess": "공식 서술형 문제 목록 웹페이지 접속 성공. 2023~2026 외교관후보자 시험 게시물 확인. 해당 첨부파일 다운로드 URL은 현재 접근 도구에서 확인되지 않아 원본 PDF 다운로드·열람 미완료.",
+    "officialPublicationListings": [
+      {
+        "year": 2026,
+        "status": "공식 목록에서 해당 연도 외교관후보자 제2차시험 게시물 확인",
+        "pdfDownloaded": false
+      },
+      {
+        "year": 2025,
+        "status": "공식 목록에서 해당 연도 외교관후보자 제2차시험 게시물 확인",
+        "pdfDownloaded": false
+      },
+      {
+        "year": 2024,
+        "status": "공식 목록에서 해당 연도 외교관후보자 제2차시험 게시물 확인",
+        "pdfDownloaded": false
+      },
+      {
+        "year": 2023,
+        "status": "공식 목록에서 해당 연도 외교관후보자 제2차시험 게시물 확인",
+        "pdfDownloaded": false
+      }
+    ],
+    "sourceSeparation": "공식 문제지 게시물 존재 확인, 문제지 파일 직접 열람, 비공식 재게시본의 문항 확인, 공식 채점기준 확인은 각각 별개 단계로 관리.",
+    "lastChecked": "2026-12-31"
   },
   "examTheoryLinks": [
     {
@@ -11109,5 +11134,15 @@
   "studyIntegrity": {
     "note": "모든 학습자료의 이론-기출 연결은 공식 채점기준이 아닌 수험적 매핑이며, 원문 미대조 기출은 검증 필요로 표시.",
     "lastReviewedAt": "2026-12-31"
+  },
+  "syllabus": {
+    "internationalPolitics": {
+      "branches": [
+        "국제정치이론",
+        "국제정치경제",
+        "외교사"
+      ],
+      "description": "국제정치경제는 국제정치학 아래 독립 자료 분류로 표시. 시험 기출은 국제정치학 최상위 기출 탭에서 연도별로 통합 관리."
+    }
   }
 }
