@@ -5314,7 +5314,9 @@
         "ir-exam-2023-q1",
         "ir-exam-2025-q2",
         "ir-exam-2025-q3",
-        "ir-exam-2020-q1"
+        "ir-exam-2020-q1",
+        "ir-exam-2021-q1",
+        "ir-exam-2024-q2"
       ],
       "verified": true,
       "verificationStatus": "제시한 학술지·출판사 자료 범위에서 확인. 지정 한국어 수험교재 본문 대조는 미완료",
@@ -5411,7 +5413,10 @@
       "examPoints": [
         "상호 군비증강을 단순한 공격의사 증거로 보지 말고 공세·방어 균형과 상대 의도 식별 가능성을 분리해 논증."
       ],
-      "relatedIds": [],
+      "relatedIds": [
+        "ir-exam-2021-q2",
+        "ir-exam-2024-q2"
+      ],
       "verified": true,
       "verificationStatus": "제시한 학술지·출판사 자료 범위에서 확인. 지정 한국어 수험교재 본문 대조는 미완료",
       "sources": [
@@ -5598,7 +5603,8 @@
       ],
       "relatedIds": [
         "ir-exam-2023-q1",
-        "ir-exam-2025-q3"
+        "ir-exam-2025-q3",
+        "ir-exam-2022-q2"
       ],
       "verified": true,
       "verificationStatus": "제시한 학술지·출판사 자료 범위에서 확인. 지정 한국어 수험교재 본문 대조는 미완료",
@@ -6532,7 +6538,10 @@
           }
         ],
         "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
-      }
+      },
+      "relatedIds": [
+        "ir-exam-2022-q2"
+      ]
     },
     {
       "id": "ir-ipe-krasner-trade-1976",
@@ -6834,7 +6843,8 @@
       "verified": true,
       "verificationStatus": "Cambridge University Press 학술지 초록과 Princeton University Press 서지 대조",
       "relatedIds": [
-        "ir-theory-mearsheimer-offensive-2001"
+        "ir-theory-mearsheimer-offensive-2001",
+        "ir-exam-2024-q1"
       ],
       "answerGuide": {
         "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
@@ -6934,7 +6944,9 @@
           "url": "https://www.kmi.re.kr/library/10140/contents/6077994"
         }
       ],
-      "relatedIds": [],
+      "relatedIds": [
+        "ir-exam-2021-q2"
+      ],
       "answerGuide": {
         "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
         "model": "이론: 정의→전제→인과기제→예측→적용→한계",
@@ -7035,7 +7047,8 @@
       ],
       "relatedIds": [
         "ir-exam-2025-q2",
-        "ir-exam-2020-q1"
+        "ir-exam-2020-q1",
+        "ir-exam-2022-q1"
       ],
       "answerGuide": {
         "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
@@ -7434,7 +7447,8 @@
         }
       ],
       "relatedIds": [
-        "ir-exam-2026-q3"
+        "ir-exam-2026-q3",
+        "ir-exam-2024-q2"
       ],
       "answerGuide": {
         "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
@@ -7636,7 +7650,9 @@
           "url": "https://library.kaist.ac.kr/search/ctlgSearch/posesn/view.do?bibctrlno=266505&ty=B"
         }
       ],
-      "relatedIds": [],
+      "relatedIds": [
+        "ir-exam-2021-q1"
+      ],
       "answerGuide": {
         "status": "수험생 답안 작성용 추천 구조(공식 채점기준 아님)",
         "model": "이론: 정의→전제→인과기제→예측→적용→한계",
@@ -10703,7 +10719,8 @@
       ],
       "relatedIds": [
         "ir-theory-allison-three-models",
-        "ir-theory-kahneman-tversky-prospect-1979"
+        "ir-theory-kahneman-tversky-prospect-1979",
+        "ir-exam-2021-q1"
       ],
       "verified": true,
       "verificationStatus": "출판사 설명 범위 확인, 원전 문단 인용 및 개별 역사사례 검증은 미완료",
@@ -11271,7 +11288,11 @@
       "category": "기출",
       "year": 2021,
       "questionNumber": "제1문",
-      "relatedIds": [],
+      "relatedIds": [
+        "ir-theory-waltz-1979",
+        "ir-theory-power-transition",
+        "ir-theory-jervis-perception-1976"
+      ],
       "sources": [
         {
           "label": "공식 문제지 게시 목록(원본 PDF의 공식 배포처)",
@@ -11361,7 +11382,10 @@
       "category": "기출",
       "year": 2021,
       "questionNumber": "제2문",
-      "relatedIds": [],
+      "relatedIds": [
+        "ir-theory-jervis-1978",
+        "ir-theory-vanevera-offense-defense"
+      ],
       "sources": [
         {
           "label": "공식 문제지 게시 목록(원본 PDF의 공식 배포처)",
@@ -11530,7 +11554,9 @@
       "category": "기출",
       "year": 2022,
       "questionNumber": "제1문",
-      "relatedIds": [],
+      "relatedIds": [
+        "ir-theory-walt-balance-threat"
+      ],
       "sources": [
         {
           "label": "공식 문제지 게시 목록(원본 PDF의 공식 배포처)",
@@ -11616,7 +11642,10 @@
       "category": "기출",
       "year": 2022,
       "questionNumber": "제2문",
-      "relatedIds": [],
+      "relatedIds": [
+        "ir-theory-keohane-1984",
+        "ir-theory-krasner-1982"
+      ],
       "sources": [
         {
           "label": "공식 문제지 게시 목록(원본 PDF의 공식 배포처)",
@@ -11785,7 +11814,9 @@
       "category": "기출",
       "year": 2024,
       "questionNumber": "제1문",
-      "relatedIds": [],
+      "relatedIds": [
+        "ir-theory-deudney-ikenberry-1999"
+      ],
       "sources": [
         {
           "label": "공식 문제지 게시 목록(원본 PDF의 공식 배포처)",
@@ -11875,7 +11906,11 @@
       "category": "기출",
       "year": 2024,
       "questionNumber": "제2문",
-      "relatedIds": [],
+      "relatedIds": [
+        "ir-theory-allison-three-models",
+        "ir-theory-waltz-1979",
+        "ir-theory-jervis-1978"
+      ],
       "sources": [
         {
           "label": "공식 문제지 게시 목록(원본 PDF의 공식 배포처)",
@@ -17376,6 +17411,71 @@
       "theoryId": "ir-history-paris-1919",
       "examId": "ir-exam-2023-q3",
       "connection": "문제의 개념·적용과 연결되는 이론(수험적 매핑; 공식 정답의 학설 특정 아님)"
+    },
+    {
+      "theoryId": "ir-theory-waltz-1979",
+      "examId": "ir-exam-2020-q1",
+      "connection": "원본 문제지에 등장한 개념과 연계되는 추가 학습 자료. 대표 원전·분석수준 적합성은 답안에서 별도 확인해야 함."
+    },
+    {
+      "theoryId": "ir-theory-waltz-1979",
+      "examId": "ir-exam-2021-q1",
+      "connection": "원본 문제지에 등장한 개념과 연계되는 추가 학습 자료. 대표 원전·분석수준 적합성은 답안에서 별도 확인해야 함."
+    },
+    {
+      "theoryId": "ir-theory-power-transition",
+      "examId": "ir-exam-2021-q1",
+      "connection": "원본 문제지에 등장한 개념과 연계되는 추가 학습 자료. 대표 원전·분석수준 적합성은 답안에서 별도 확인해야 함."
+    },
+    {
+      "theoryId": "ir-theory-jervis-1978",
+      "examId": "ir-exam-2021-q2",
+      "connection": "원본 문제지에 등장한 개념과 연계되는 추가 학습 자료. 대표 원전·분석수준 적합성은 답안에서 별도 확인해야 함."
+    },
+    {
+      "theoryId": "ir-theory-vanevera-offense-defense",
+      "examId": "ir-exam-2021-q2",
+      "connection": "원본 문제지에 등장한 개념과 연계되는 추가 학습 자료. 대표 원전·분석수준 적합성은 답안에서 별도 확인해야 함."
+    },
+    {
+      "theoryId": "ir-theory-jervis-perception-1976",
+      "examId": "ir-exam-2021-q1",
+      "connection": "원본 문제지에 등장한 개념과 연계되는 추가 학습 자료. 대표 원전·분석수준 적합성은 답안에서 별도 확인해야 함."
+    },
+    {
+      "theoryId": "ir-theory-walt-balance-threat",
+      "examId": "ir-exam-2022-q1",
+      "connection": "원본 문제지에 등장한 개념과 연계되는 추가 학습 자료. 대표 원전·분석수준 적합성은 답안에서 별도 확인해야 함."
+    },
+    {
+      "theoryId": "ir-theory-keohane-1984",
+      "examId": "ir-exam-2022-q2",
+      "connection": "원본 문제지에 등장한 개념과 연계되는 추가 학습 자료. 대표 원전·분석수준 적합성은 답안에서 별도 확인해야 함."
+    },
+    {
+      "theoryId": "ir-theory-deudney-ikenberry-1999",
+      "examId": "ir-exam-2024-q1",
+      "connection": "원본 문제지에 등장한 개념과 연계되는 추가 학습 자료. 대표 원전·분석수준 적합성은 답안에서 별도 확인해야 함."
+    },
+    {
+      "theoryId": "ir-theory-allison-three-models",
+      "examId": "ir-exam-2024-q2",
+      "connection": "원본 문제지에 등장한 개념과 연계되는 추가 학습 자료. 대표 원전·분석수준 적합성은 답안에서 별도 확인해야 함."
+    },
+    {
+      "theoryId": "ir-theory-waltz-1979",
+      "examId": "ir-exam-2024-q2",
+      "connection": "원본 문제지에 등장한 개념과 연계되는 추가 학습 자료. 대표 원전·분석수준 적합성은 답안에서 별도 확인해야 함."
+    },
+    {
+      "theoryId": "ir-theory-jervis-1978",
+      "examId": "ir-exam-2024-q2",
+      "connection": "원본 문제지에 등장한 개념과 연계되는 추가 학습 자료. 대표 원전·분석수준 적합성은 답안에서 별도 확인해야 함."
+    },
+    {
+      "theoryId": "ir-theory-krasner-1982",
+      "examId": "ir-exam-2022-q2",
+      "connection": "원본 문제지에 등장한 개념과 연계되는 추가 학습 자료. 대표 원전·분석수준 적합성은 답안에서 별도 확인해야 함."
     }
   ],
   "studyIntegrity": {
