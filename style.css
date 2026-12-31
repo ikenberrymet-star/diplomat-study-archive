@@ -3101,3 +3101,22 @@ dialog.modal[open] {
 .exam-analysis-theme p,.exam-analysis-theme li{font-size:13px;line-height:1.7}
 .exam-link-disclaimer{font-size:12px;color:#64748b}
 .related-study-button{margin:4px;padding:7px 10px;text-align:left}
+
+
+/* Sourced and review-labelled detailed international law cases */
+.case-detailed-study{margin:24px 0;padding:20px;border:1px solid #d5dee8;border-radius:8px;background:#fafdff;line-height:1.75}
+.case-detailed-title{margin:0 0 12px;font-size:19px;color:#193a5e}
+.case-detailed-disclaimer,.case-detailed-caveat{margin:10px 0;padding:10px 13px;border-left:3px solid #bb9b5a;background:#fff8eb;color:#694e24;font-size:13px}
+.case-detailed-warning{border-left:3px solid #b65b55;background:#fff1ee;padding:10px 13px;color:#803c38;font-size:13px}
+.case-detailed-narrative{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:15px 0}
+.case-detailed-piece{background:#fff;padding:14px;border:1px solid #e0e6ed;border-radius:6px}
+.case-detailed-piece h4{font-size:15px;margin:0 0 7px;color:#193a5e}
+.case-detailed-piece p{margin:0;font-size:14px;white-space:pre-wrap}
+.case-detailed-steps,.case-detailed-holdings,.case-detailed-media,.case-detailed-verification{margin:10px 0;padding:12px 14px;border:1px solid #d6e0ea;border-radius:6px;background:#fff}
+.case-detailed-steps summary,.case-detailed-holdings summary,.case-detailed-media summary,.case-detailed-verification summary{cursor:pointer;font-weight:700;color:#214568}
+.case-detailed-timeline{padding-left:23px}
+.case-detailed-timeline li{margin:12px 0;font-size:14px}
+.case-detailed-timeline li p{margin:3px 0;white-space:pre-wrap}
+.case-detailed-holdings li,.case-detailed-media li{margin:9px 0;font-size:14px}
+.case-media-status{font-size:12px;color:#697689}
+@media(max-width:650px){.case-detailed-study{padding:14px}.case-detailed-narrative{grid-template-columns:1fr}}
