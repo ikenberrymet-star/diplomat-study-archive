@@ -15047,7 +15047,9 @@
       "relatedIds": [
         "ir-theory-keohane-1984",
         "ir-theory-waltz-1979",
-        "ir-theory-deudney-ikenberry-1999"
+        "ir-theory-deudney-ikenberry-1999",
+        "ir-relative-gains-snidal-1991",
+        "ir-bargaining-fearon-1998"
       ],
       "verified": true,
       "verificationStatus": "첨부 원본 문제지 대문항·배점 대조 완료. 기존 수험용 해설·목차는 공식 채점기준 아님.",
@@ -16181,7 +16183,9 @@
       "relatedIds": [
         "ir-theory-waltz-1979",
         "ir-theory-wendt-1992",
-        "ir-theory-keohane-1984"
+        "ir-theory-keohane-1984",
+        "ir-democratic-peace-oneal-russett-1999",
+        "ir-norm-lifecycle-finnemore-sikkink-1998"
       ],
       "verified": true,
       "verificationStatus": "첨부 원본 문제지 대문항·배점 대조 완료. 기존 수험용 해설·목차는 공식 채점기준 아님.",
@@ -16867,7 +16871,9 @@
       ],
       "relatedIds": [
         "ir-theory-waltz-1979",
-        "ir-theory-walt-balance-threat"
+        "ir-theory-walt-balance-threat",
+        "ir-audience-cost-fearon-1994",
+        "ir-autocratic-audience-weeks-2008"
       ],
       "verified": true,
       "verificationStatus": "첨부 원본 문제지 대문항·배점 대조 완료. 기존 수험용 해설·목차는 공식 채점기준 아님.",
@@ -17019,7 +17025,8 @@
       ],
       "relatedIds": [
         "ir-theory-putnam-1988",
-        "ir-theory-axelrod-cooperation"
+        "ir-theory-axelrod-cooperation",
+        "ir-bargaining-fearon-1998"
       ],
       "verified": true,
       "verificationStatus": "첨부 원본 문제지 대문항·배점 대조 완료. 기존 수험용 해설·목차는 공식 채점기준 아님.",
@@ -17305,7 +17312,8 @@
       "relatedIds": [
         "ir-theory-waltz-1979",
         "ir-theory-power-transition",
-        "ir-theory-jervis-perception-1976"
+        "ir-theory-jervis-perception-1976",
+        "ir-audience-cost-fearon-1994"
       ],
       "sources": [
         {
@@ -17829,7 +17837,10 @@
       "year": 2024,
       "questionNumber": "제1문",
       "relatedIds": [
-        "ir-theory-deudney-ikenberry-1999"
+        "ir-theory-deudney-ikenberry-1999",
+        "ir-liberal-order-challenges-2021",
+        "ir-sovereignty-paris-2020",
+        "ir-order-coconstitution-tourinho-2021"
       ],
       "sources": [
         {
@@ -22903,6 +22914,717 @@
           }
         ]
       }
+    },
+    {
+      "id": "ir-democratic-peace-oneal-russett-1999",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "theoryArea": "자유주의·국제제도",
+      "title": "민주평화·경제상호의존·국제기구의 칸트적 평화",
+      "author": "John R. Oneal · Bruce Russett",
+      "year": 1999,
+      "originalTitle": "The Kantian Peace: The Pacific Benefits of Democracy, Interdependence, and International Organizations, 1885–1992",
+      "summary": "민주주의, 상호의존, 국제기구가 국가 간 군사분쟁의 가능성과 연결되는 경로를 경험적으로 검토한다.",
+      "keywords": [
+        "자유주의·국제제도",
+        "민주평화",
+        "경제상호의존",
+        "국제기구",
+        "칸트적 평화"
+      ],
+      "content": "[확인된 학술적 근거]\nWorld Politics의 연구는 1885~1992년 자료로 민주주의·상호의존·국제기구의 분쟁 억제와 연관된 통계적 결과를 제시한다.\n\n[인과기제의 수험적 재구성·추론]\n세 요소를 구별해 양국 관계의 제도적·경제적·정치적 유인과 연결해 해석한다. 이것을 모든 민주국가가 전쟁을 하지 않는다는 결정론으로 확대하지 않는다.\n\n[설명의 범위·한계]\n관찰된 통계관계와 특정 전쟁의 인과판단은 구별해야 한다.\n\n[직접 원문 인용]\n학술지의 정확한 원문 문장을 별도로 확인하여 선택하지 않은 항목에서는 저자의 문장을 임의로 인용하지 않았습니다.\n\n[지정 한국어 교재의 확인 범위]\n관련 교재의 공개 목차와 학습 범위만 참고하였습니다. 해당 교재의 본문을 직접 읽거나 발췌한 자료는 아닙니다.",
+      "examPoints": [
+        "2023년 현실주의와 제도적 평화론 비교에서 민주평화의 경험적 주장·대안기제를 적고 러시아-우크라이나에 기계적으로 적용하지 않는다."
+      ],
+      "bookConnections": [
+        "세계정치론",
+        "현대국제관계이론과 한국"
+      ],
+      "verified": true,
+      "verificationStatus": "제시한 학술지의 논문 서지·초록에 한하여 확인됨. 학술논문 전문·한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "John R. Oneal · Bruce Russett, The Kantian Peace: The Pacific Benefits of Democracy, Interdependence, and International Organizations, 1885–1992 (1999)",
+          "url": "https://www.cambridge.org/core/journals/world-politics/article/abs/kantian-peace-the-pacific-benefits-of-democracy-interdependence-and-international-organizations-18851992/0BBD01FABBCAC18888792829960BEDD6"
+        }
+      ],
+      "relatedIds": [
+        "ir-exam-2023-q1"
+      ],
+      "answerGuide": {
+        "status": "외교관후보자 논술형 답안 작성용 재구성(공식 채점기준 아님)",
+        "model": "개념·전제 → 인과기제 → 조건부 예측 → 제시문 사례 적용 → 설명 범위·반론",
+        "steps": [
+          {
+            "heading": "Ⅰ. 이론의 전제와 설명 범위",
+            "body": "민주주의, 상호의존, 국제기구가 국가 간 군사분쟁의 가능성과 연결되는 경로를 경험적으로 검토한다."
+          },
+          {
+            "heading": "Ⅱ. 주요 근거 및 인과기제",
+            "body": "세 요소를 구별해 양국 관계의 제도적·경제적·정치적 유인과 연결해 해석한다. 이것을 모든 민주국가가 전쟁을 하지 않는다는 결정론으로 확대하지 않는다."
+          },
+          {
+            "heading": "Ⅲ. 실제 기출에 적용하는 방식",
+            "body": "2023년 현실주의와 제도적 평화론 비교에서 민주평화의 경험적 주장·대안기제를 적고 러시아-우크라이나에 기계적으로 적용하지 않는다."
+          },
+          {
+            "heading": "Ⅳ. 반론·한계 및 결론",
+            "body": "관찰된 통계관계와 특정 전쟁의 인과판단은 구별해야 한다."
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "학설·원전·기본 전제 3점(작성 비중 예시)",
+              "핵심 기제·문항 적용 5점",
+              "한계 및 결론 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "쟁점·비교기준 4점",
+              "인과기제 및 이론 비교 8점",
+              "사례 적용 6점",
+              "한계·결론 2점"
+            ]
+          }
+        ],
+        "notes": "제시 점수는 공식 채점기준이 아니라 분량 배분 예시입니다. 지문에서 요구하지 않는 항목은 줄이거나 생략합니다."
+      }
+    },
+    {
+      "id": "ir-norm-lifecycle-finnemore-sikkink-1998",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "theoryArea": "구성주의·규범",
+      "title": "국제규범의 생애주기와 확산",
+      "author": "Martha Finnemore · Kathryn Sikkink",
+      "year": 1998,
+      "originalTitle": "International Norm Dynamics and Political Change",
+      "summary": "국제규범의 출현·확산·내면화라는 단계적 변화의 가능성을 설명한다.",
+      "keywords": [
+        "구성주의·규범",
+        "국제규범",
+        "생애주기"
+      ],
+      "content": "[확인된 학술적 근거]\n국제기구 학술지 International Organization(1998)의 초록은 규범의 등장, 연쇄적 확산(norm cascades), 내면화라는 3단계와 서로 다른 기제를 제시한다.\n\n[인과기제의 수험적 재구성·추론]\n규범 기업가의 제안, 다른 행위자의 수용, 관행화의 과정을 확인하고 시기별 변화를 논증한다.\n\n[설명의 범위·한계]\n세 단계의 실제 존재 여부는 사안별 자료 확인이 필요하며 규범이 항상 같은 순서·속도로 확산된다고 단정하지 않는다.\n\n[직접 원문 인용]\n학술지의 정확한 원문 문장을 별도로 확인하여 선택하지 않은 항목에서는 저자의 문장을 임의로 인용하지 않았습니다.\n\n[지정 한국어 교재의 확인 범위]\n관련 교재의 공개 목차와 학습 범위만 참고하였습니다. 해당 교재의 본문을 직접 읽거나 발췌한 자료는 아닙니다.",
+      "examPoints": [
+        "구성주의 답안에서는 물질적 권력뿐 아니라 정당성·정체성·규범의 형성 과정을 구분하여 제시한다."
+      ],
+      "bookConnections": [
+        "왈츠 이후",
+        "현대국제관계이론과 한국"
+      ],
+      "verified": true,
+      "verificationStatus": "제시한 학술지의 논문 서지·초록에 한하여 확인됨. 학술논문 전문·한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "Martha Finnemore · Kathryn Sikkink, International Norm Dynamics and Political Change (1998)",
+          "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/international-norm-dynamics-and-political-change/0A55ECBCC9E87EA49586E776EED8DB57"
+        }
+      ],
+      "relatedIds": [
+        "ir-exam-2023-q1"
+      ],
+      "answerGuide": {
+        "status": "외교관후보자 논술형 답안 작성용 재구성(공식 채점기준 아님)",
+        "model": "개념·전제 → 인과기제 → 조건부 예측 → 제시문 사례 적용 → 설명 범위·반론",
+        "steps": [
+          {
+            "heading": "Ⅰ. 이론의 전제와 설명 범위",
+            "body": "국제규범의 출현·확산·내면화라는 단계적 변화의 가능성을 설명한다."
+          },
+          {
+            "heading": "Ⅱ. 주요 근거 및 인과기제",
+            "body": "규범 기업가의 제안, 다른 행위자의 수용, 관행화의 과정을 확인하고 시기별 변화를 논증한다."
+          },
+          {
+            "heading": "Ⅲ. 실제 기출에 적용하는 방식",
+            "body": "구성주의 답안에서는 물질적 권력뿐 아니라 정당성·정체성·규범의 형성 과정을 구분하여 제시한다."
+          },
+          {
+            "heading": "Ⅳ. 반론·한계 및 결론",
+            "body": "세 단계의 실제 존재 여부는 사안별 자료 확인이 필요하며 규범이 항상 같은 순서·속도로 확산된다고 단정하지 않는다."
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "학설·원전·기본 전제 3점(작성 비중 예시)",
+              "핵심 기제·문항 적용 5점",
+              "한계 및 결론 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "쟁점·비교기준 4점",
+              "인과기제 및 이론 비교 8점",
+              "사례 적용 6점",
+              "한계·결론 2점"
+            ]
+          }
+        ],
+        "notes": "제시 점수는 공식 채점기준이 아니라 분량 배분 예시입니다. 지문에서 요구하지 않는 항목은 줄이거나 생략합니다."
+      }
+    },
+    {
+      "id": "ir-audience-cost-fearon-1994",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "theoryArea": "외교정책결정",
+      "title": "청중비용과 위기 외교의 신호",
+      "author": "James D. Fearon",
+      "year": 1994,
+      "originalTitle": "Domestic Political Audiences and the Escalation of International Disputes",
+      "summary": "국제위기에서 공개적 위협 이후 후퇴할 경우의 국내 정치적 비용이 대외신호의 신뢰성에 미치는 영향을 모형화한다.",
+      "keywords": [
+        "외교정책결정",
+        "청중비용과 위기 외교"
+      ],
+      "content": "[확인된 학술적 근거]\nAmerican Political Science Review(1994)에서 지도자의 공개적 대결·후퇴 선택과 국내 청중비용을 연결한 위기협상 모형을 제시한다.\n\n[인과기제의 수험적 재구성·추론]\n대외 신호의 공개성→후퇴의 국내비용→상대국의 결의에 관한 정보·협상전략으로 연결한다.\n\n[설명의 범위·한계]\n청중비용의 크기가 모든 민주국가에서 동일하다는 주장은 입증되지 않았으며, 실제 국내 정치제도·책임구조를 확인해야 한다.\n\n[직접 원문 인용]\n학술지의 정확한 원문 문장을 별도로 확인하여 선택하지 않은 항목에서는 저자의 문장을 임의로 인용하지 않았습니다.\n\n[지정 한국어 교재의 확인 범위]\n관련 교재의 공개 목차와 학습 범위만 참고하였습니다. 해당 교재의 본문을 직접 읽거나 발췌한 자료는 아닙니다.",
+      "examPoints": [
+        "동맹 신뢰성이나 위기관리에서 군사능력과 신호의 신뢰성을 구별한다."
+      ],
+      "bookConnections": [
+        "현대외교정책론"
+      ],
+      "verified": true,
+      "verificationStatus": "제시한 학술지의 논문 서지·초록에 한하여 확인됨. 학술논문 전문·한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "James D. Fearon, Domestic Political Audiences and the Escalation of International Disputes (1994)",
+          "url": "https://www.cambridge.org/core/journals/american-political-science-review/article/abs/domestic-political-audiences-and-the-escalation-of-international-disputes/D22E7DE87C4CFBC436AAB3CFE7505962"
+        }
+      ],
+      "relatedIds": [
+        "ir-exam-2020-q1",
+        "ir-exam-2021-q1"
+      ],
+      "answerGuide": {
+        "status": "외교관후보자 논술형 답안 작성용 재구성(공식 채점기준 아님)",
+        "model": "개념·전제 → 인과기제 → 조건부 예측 → 제시문 사례 적용 → 설명 범위·반론",
+        "steps": [
+          {
+            "heading": "Ⅰ. 이론의 전제와 설명 범위",
+            "body": "국제위기에서 공개적 위협 이후 후퇴할 경우의 국내 정치적 비용이 대외신호의 신뢰성에 미치는 영향을 모형화한다."
+          },
+          {
+            "heading": "Ⅱ. 주요 근거 및 인과기제",
+            "body": "대외 신호의 공개성→후퇴의 국내비용→상대국의 결의에 관한 정보·협상전략으로 연결한다."
+          },
+          {
+            "heading": "Ⅲ. 실제 기출에 적용하는 방식",
+            "body": "동맹 신뢰성이나 위기관리에서 군사능력과 신호의 신뢰성을 구별한다."
+          },
+          {
+            "heading": "Ⅳ. 반론·한계 및 결론",
+            "body": "청중비용의 크기가 모든 민주국가에서 동일하다는 주장은 입증되지 않았으며, 실제 국내 정치제도·책임구조를 확인해야 한다."
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "학설·원전·기본 전제 3점(작성 비중 예시)",
+              "핵심 기제·문항 적용 5점",
+              "한계 및 결론 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "쟁점·비교기준 4점",
+              "인과기제 및 이론 비교 8점",
+              "사례 적용 6점",
+              "한계·결론 2점"
+            ]
+          }
+        ],
+        "notes": "제시 점수는 공식 채점기준이 아니라 분량 배분 예시입니다. 지문에서 요구하지 않는 항목은 줄이거나 생략합니다."
+      }
+    },
+    {
+      "id": "ir-autocratic-audience-weeks-2008",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "theoryArea": "외교정책결정",
+      "title": "비민주체제의 청중비용과 신호 신뢰성",
+      "author": "Jessica L. Weeks",
+      "year": 2008,
+      "originalTitle": "Autocratic Audience Costs: Regime Type and Signaling Resolve",
+      "summary": "청중비용이 민주주의에만 존재한다는 단순한 설명을 비판하고 권위주의 체제 내부의 책임성에 주목한다.",
+      "keywords": [
+        "외교정책결정",
+        "비민주체제",
+        "청중비용과 신호 신뢰성"
+      ],
+      "content": "[확인된 학술적 근거]\nInternational Organization의 논문 초록은 비민주적 지도자도 국내적으로 책임을 질 수 있으므로 청중비용을 발생시킬 수 있다고 주장한다.\n\n[인과기제의 수험적 재구성·추론]\n정권 형태라는 이분법 대신 실제 국내 책임성의 존재와 대외 신호의 신뢰성 연결을 검토한다.\n\n[설명의 범위·한계]\n비민주국가 모두가 같은 정치적 책임 구조를 갖는다고 단정할 수 없다.\n\n[직접 원문 인용]\n학술지의 정확한 원문 문장을 별도로 확인하여 선택하지 않은 항목에서는 저자의 문장을 임의로 인용하지 않았습니다.\n\n[지정 한국어 교재의 확인 범위]\n관련 교재의 공개 목차와 학습 범위만 참고하였습니다. 해당 교재의 본문을 직접 읽거나 발췌한 자료는 아닙니다.",
+      "examPoints": [
+        "피어런의 전통적 청중비용 모형을 비판·보완할 때 구조적 조건의 이질성을 보여준다."
+      ],
+      "bookConnections": [
+        "현대외교정책론"
+      ],
+      "verified": true,
+      "verificationStatus": "제시한 학술지의 논문 서지·초록에 한하여 확인됨. 학술논문 전문·한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "Jessica L. Weeks, Autocratic Audience Costs: Regime Type and Signaling Resolve (2008)",
+          "url": "https://www.cambridge.org/core/journals/international-organization/article/autocratic-audience-costs-regime-type-and-signaling-resolve/3EB4447D7E4584B523BFA6D5AC1542D3"
+        }
+      ],
+      "relatedIds": [
+        "ir-exam-2020-q1"
+      ],
+      "answerGuide": {
+        "status": "외교관후보자 논술형 답안 작성용 재구성(공식 채점기준 아님)",
+        "model": "개념·전제 → 인과기제 → 조건부 예측 → 제시문 사례 적용 → 설명 범위·반론",
+        "steps": [
+          {
+            "heading": "Ⅰ. 이론의 전제와 설명 범위",
+            "body": "청중비용이 민주주의에만 존재한다는 단순한 설명을 비판하고 권위주의 체제 내부의 책임성에 주목한다."
+          },
+          {
+            "heading": "Ⅱ. 주요 근거 및 인과기제",
+            "body": "정권 형태라는 이분법 대신 실제 국내 책임성의 존재와 대외 신호의 신뢰성 연결을 검토한다."
+          },
+          {
+            "heading": "Ⅲ. 실제 기출에 적용하는 방식",
+            "body": "피어런의 전통적 청중비용 모형을 비판·보완할 때 구조적 조건의 이질성을 보여준다."
+          },
+          {
+            "heading": "Ⅳ. 반론·한계 및 결론",
+            "body": "비민주국가 모두가 같은 정치적 책임 구조를 갖는다고 단정할 수 없다."
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "학설·원전·기본 전제 3점(작성 비중 예시)",
+              "핵심 기제·문항 적용 5점",
+              "한계 및 결론 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "쟁점·비교기준 4점",
+              "인과기제 및 이론 비교 8점",
+              "사례 적용 6점",
+              "한계·결론 2점"
+            ]
+          }
+        ],
+        "notes": "제시 점수는 공식 채점기준이 아니라 분량 배분 예시입니다. 지문에서 요구하지 않는 항목은 줄이거나 생략합니다."
+      }
+    },
+    {
+      "id": "ir-relative-gains-snidal-1991",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "theoryArea": "현실주의",
+      "title": "상대적 이득과 국제협력의 범위조건",
+      "author": "Duncan Snidal",
+      "year": 1991,
+      "originalTitle": "Relative Gains and the Pattern of International Cooperation",
+      "summary": "상대적 이득에 대한 우려가 국제협력을 언제 저해하는지 행위자 수·게임구조에 따라 분석한다.",
+      "keywords": [
+        "현실주의",
+        "상대적 이득과 국제협력",
+        "범위조건"
+      ],
+      "content": "[확인된 학술적 근거]\nAmerican Political Science Review(1991)는 2행위자 상황에서 상대적 이득의 제약이 중요할 수 있으나 그 효과는 초기 절대이득 게임의 성격 및 참여자 수에 따라 달라진다고 설명한다.\n\n[인과기제의 수험적 재구성·추론]\n상대적 이득 우려→협력 기대이익 비교→게임구조·참여자수의 조건부 효과를 구분한다.\n\n[설명의 범위·한계]\n현실주의는 언제나 협력이 불가능하다는 과도한 결론을 피한다.\n\n[직접 원문 인용]\n학술지의 정확한 원문 문장을 별도로 확인하여 선택하지 않은 항목에서는 저자의 문장을 임의로 인용하지 않았습니다.\n\n[지정 한국어 교재의 확인 범위]\n관련 교재의 공개 목차와 학습 범위만 참고하였습니다. 해당 교재의 본문을 직접 읽거나 발췌한 자료는 아닙니다.",
+      "examPoints": [
+        "2025년 AIIB 문항에서 미국의 상대적 영향력 우려라는 추론을 국제제도 형성 논거와 대조하는 데 활용한다."
+      ],
+      "bookConnections": [
+        "왈츠 이후",
+        "세계정치론"
+      ],
+      "verified": true,
+      "verificationStatus": "제시한 학술지의 논문 서지·초록에 한하여 확인됨. 학술논문 전문·한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "Duncan Snidal, Relative Gains and the Pattern of International Cooperation (1991)",
+          "url": "https://www.cambridge.org/core/journals/american-political-science-review/article/abs/relative-gains-and-the-pattern-of-international-cooperation/F5DB4E89F37D6327942690EE7ACCE411"
+        }
+      ],
+      "relatedIds": [
+        "ir-exam-2025-q3"
+      ],
+      "answerGuide": {
+        "status": "외교관후보자 논술형 답안 작성용 재구성(공식 채점기준 아님)",
+        "model": "개념·전제 → 인과기제 → 조건부 예측 → 제시문 사례 적용 → 설명 범위·반론",
+        "steps": [
+          {
+            "heading": "Ⅰ. 이론의 전제와 설명 범위",
+            "body": "상대적 이득에 대한 우려가 국제협력을 언제 저해하는지 행위자 수·게임구조에 따라 분석한다."
+          },
+          {
+            "heading": "Ⅱ. 주요 근거 및 인과기제",
+            "body": "상대적 이득 우려→협력 기대이익 비교→게임구조·참여자수의 조건부 효과를 구분한다."
+          },
+          {
+            "heading": "Ⅲ. 실제 기출에 적용하는 방식",
+            "body": "2025년 AIIB 문항에서 미국의 상대적 영향력 우려라는 추론을 국제제도 형성 논거와 대조하는 데 활용한다."
+          },
+          {
+            "heading": "Ⅳ. 반론·한계 및 결론",
+            "body": "현실주의는 언제나 협력이 불가능하다는 과도한 결론을 피한다."
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "학설·원전·기본 전제 3점(작성 비중 예시)",
+              "핵심 기제·문항 적용 5점",
+              "한계 및 결론 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "쟁점·비교기준 4점",
+              "인과기제 및 이론 비교 8점",
+              "사례 적용 6점",
+              "한계·결론 2점"
+            ]
+          }
+        ],
+        "notes": "제시 점수는 공식 채점기준이 아니라 분량 배분 예시입니다. 지문에서 요구하지 않는 항목은 줄이거나 생략합니다."
+      }
+    },
+    {
+      "id": "ir-bargaining-fearon-1998",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "theoryArea": "자유주의·국제제도",
+      "title": "국제협력의 협상문제와 이행문제",
+      "author": "James D. Fearon",
+      "year": 1998,
+      "originalTitle": "Bargaining, Enforcement, and International Cooperation",
+      "summary": "협정 체결 이전의 조건 협상과 체결 이후 이행 문제는 구별되며 서로 영향을 주고받을 수 있다.",
+      "keywords": [
+        "자유주의·국제제도",
+        "국제협력",
+        "협상문제",
+        "이행문제"
+      ],
+      "content": "[확인된 학술적 근거]\nInternational Organization(1998)의 초록은 장래 반복상호작용이 이행을 쉽게 할 수 있으나 협상 단계에서는 더 유리한 조건을 얻기 위한 지연 유인을 높일 수 있다고 설명한다.\n\n[인과기제의 수험적 재구성·추론]\n합의조건을 둘러싼 배분 협상→이행 약속·집행→반복관계가 두 단계에 미치는 상반된 효과를 제시한다.\n\n[설명의 범위·한계]\n긴 미래의 그림자가 반드시 협상을 빠르게 타결시킨다는 주장은 피한다.\n\n[직접 원문 인용]\n학술지의 정확한 원문 문장을 별도로 확인하여 선택하지 않은 항목에서는 저자의 문장을 임의로 인용하지 않았습니다.\n\n[지정 한국어 교재의 확인 범위]\n관련 교재의 공개 목차와 학습 범위만 참고하였습니다. 해당 교재의 본문을 직접 읽거나 발췌한 자료는 아닙니다.",
+      "examPoints": [
+        "협력 논술에서 협정의 성립·집행을 동일시하지 않는 문단을 추가할 수 있다."
+      ],
+      "bookConnections": [
+        "왈츠 이후"
+      ],
+      "verified": true,
+      "verificationStatus": "제시한 학술지의 논문 서지·초록에 한하여 확인됨. 학술논문 전문·한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "James D. Fearon, Bargaining, Enforcement, and International Cooperation (1998)",
+          "url": "https://www.cambridge.org/core/journals/international-organization/article/bargaining-enforcement-and-international-cooperation/3727432034BAB2B45A0660D92670B3D3"
+        }
+      ],
+      "relatedIds": [
+        "ir-exam-2020-q2",
+        "ir-exam-2025-q3"
+      ],
+      "answerGuide": {
+        "status": "외교관후보자 논술형 답안 작성용 재구성(공식 채점기준 아님)",
+        "model": "개념·전제 → 인과기제 → 조건부 예측 → 제시문 사례 적용 → 설명 범위·반론",
+        "steps": [
+          {
+            "heading": "Ⅰ. 이론의 전제와 설명 범위",
+            "body": "협정 체결 이전의 조건 협상과 체결 이후 이행 문제는 구별되며 서로 영향을 주고받을 수 있다."
+          },
+          {
+            "heading": "Ⅱ. 주요 근거 및 인과기제",
+            "body": "합의조건을 둘러싼 배분 협상→이행 약속·집행→반복관계가 두 단계에 미치는 상반된 효과를 제시한다."
+          },
+          {
+            "heading": "Ⅲ. 실제 기출에 적용하는 방식",
+            "body": "협력 논술에서 협정의 성립·집행을 동일시하지 않는 문단을 추가할 수 있다."
+          },
+          {
+            "heading": "Ⅳ. 반론·한계 및 결론",
+            "body": "긴 미래의 그림자가 반드시 협상을 빠르게 타결시킨다는 주장은 피한다."
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "학설·원전·기본 전제 3점(작성 비중 예시)",
+              "핵심 기제·문항 적용 5점",
+              "한계 및 결론 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "쟁점·비교기준 4점",
+              "인과기제 및 이론 비교 8점",
+              "사례 적용 6점",
+              "한계·결론 2점"
+            ]
+          }
+        ],
+        "notes": "제시 점수는 공식 채점기준이 아니라 분량 배분 예시입니다. 지문에서 요구하지 않는 항목은 줄이거나 생략합니다."
+      }
+    },
+    {
+      "id": "ir-liberal-order-challenges-2021",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "theoryArea": "자유주의·국제제도",
+      "title": "자유주의 국제질서의 내부·외부 도전",
+      "author": "David A. Lake · Lisa L. Martin · Thomas Risse",
+      "year": 2021,
+      "originalTitle": "Challenges to the Liberal Order: Reflections on International Organization",
+      "summary": "자유주의 국제질서의 제도적 성격과 내부 정치경제적 긴장·외부 도전을 구분한다.",
+      "keywords": [
+        "자유주의·국제제도",
+        "자유주",
+        "국제질서",
+        "외부 도전"
+      ],
+      "content": "[확인된 학술적 근거]\nInternational Organization(2021) 서론은 질서의 자유주의적·국제적·질서적 특성을 정의하면서 자유주의 질서의 내적 정치경제 긴장과 외부 도전이 결합함을 분석한다.\n\n[인과기제의 수험적 재구성·추론]\n자유주의 질서를 정의→내적 분배·정치갈등→대외 경쟁·외부 도전→질서 지속·변화 전망으로 논증한다.\n\n[설명의 범위·한계]\n자유주의 국제질서의 과거와 현재를 동질적인 하나의 제도로 가정하지 않는다.\n\n[직접 원문 인용]\n학술지의 정확한 원문 문장을 별도로 확인하여 선택하지 않은 항목에서는 저자의 문장을 임의로 인용하지 않았습니다.\n\n[지정 한국어 교재의 확인 범위]\n관련 교재의 공개 목차와 학습 범위만 참고하였습니다. 해당 교재의 본문을 직접 읽거나 발췌한 자료는 아닙니다.",
+      "examPoints": [
+        "2024년 아이켄베리와 자유주의 질서의 도전요인을 설명하는 문항의 반론·평가에 활용한다."
+      ],
+      "bookConnections": [
+        "세계정치론",
+        "외교상상력"
+      ],
+      "verified": true,
+      "verificationStatus": "제시한 학술지의 논문 서지·초록에 한하여 확인됨. 학술논문 전문·한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "David A. Lake · Lisa L. Martin · Thomas Risse, Challenges to the Liberal Order: Reflections on International Organization (2021)",
+          "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/challenges-to-the-liberal-order-reflections-on-international-organization/2FE0E2621F702D1DD02929526703AED3"
+        }
+      ],
+      "relatedIds": [
+        "ir-exam-2024-q1"
+      ],
+      "answerGuide": {
+        "status": "외교관후보자 논술형 답안 작성용 재구성(공식 채점기준 아님)",
+        "model": "개념·전제 → 인과기제 → 조건부 예측 → 제시문 사례 적용 → 설명 범위·반론",
+        "steps": [
+          {
+            "heading": "Ⅰ. 이론의 전제와 설명 범위",
+            "body": "자유주의 국제질서의 제도적 성격과 내부 정치경제적 긴장·외부 도전을 구분한다."
+          },
+          {
+            "heading": "Ⅱ. 주요 근거 및 인과기제",
+            "body": "자유주의 질서를 정의→내적 분배·정치갈등→대외 경쟁·외부 도전→질서 지속·변화 전망으로 논증한다."
+          },
+          {
+            "heading": "Ⅲ. 실제 기출에 적용하는 방식",
+            "body": "2024년 아이켄베리와 자유주의 질서의 도전요인을 설명하는 문항의 반론·평가에 활용한다."
+          },
+          {
+            "heading": "Ⅳ. 반론·한계 및 결론",
+            "body": "자유주의 국제질서의 과거와 현재를 동질적인 하나의 제도로 가정하지 않는다."
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "학설·원전·기본 전제 3점(작성 비중 예시)",
+              "핵심 기제·문항 적용 5점",
+              "한계 및 결론 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "쟁점·비교기준 4점",
+              "인과기제 및 이론 비교 8점",
+              "사례 적용 6점",
+              "한계·결론 2점"
+            ]
+          }
+        ],
+        "notes": "제시 점수는 공식 채점기준이 아니라 분량 배분 예시입니다. 지문에서 요구하지 않는 항목은 줄이거나 생략합니다."
+      }
+    },
+    {
+      "id": "ir-sovereignty-paris-2020",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "theoryArea": "구성주의·규범",
+      "title": "주권 규범의 경쟁과 국제질서",
+      "author": "Roland Paris",
+      "year": 2020,
+      "originalTitle": "The Right to Dominate: How Old Ideas About Sovereignty Pose New Challenges for World Order",
+      "summary": "주권이 단일한 고정 개념이 아니라 역사적으로 다른 형태의 정당화 담론과 긴장관계에 있음을 연구한다.",
+      "keywords": [
+        "구성주의·규범",
+        "주권 규범",
+        "경쟁과 국제질서"
+      ],
+      "content": "[확인된 학술적 근거]\nInternational Organization(2020) 초록은 서구적 법적 주권평등·불간섭 개념과 초법적·유기체적 주권 담론의 부활을 구별하여 국제질서에 미치는 함의를 분석한다.\n\n[인과기제의 수험적 재구성·추론]\n주권담론의 정의→규범의 역사적 기원→행위자별 정당화 방식→국제질서와 국제법의 구별로 논증한다.\n\n[설명의 범위·한계]\n국가의 공식 주장과 그 주장의 법적 정당성을 같은 의미로 취급하지 않는다.\n\n[직접 원문 인용]\n학술지의 정확한 원문 문장을 별도로 확인하여 선택하지 않은 항목에서는 저자의 문장을 임의로 인용하지 않았습니다.\n\n[지정 한국어 교재의 확인 범위]\n관련 교재의 공개 목차와 학습 범위만 참고하였습니다. 해당 교재의 본문을 직접 읽거나 발췌한 자료는 아닙니다.",
+      "examPoints": [
+        "구성주의 및 자유주의 질서 위기 답안의 대안적 해석에 적합하다."
+      ],
+      "bookConnections": [
+        "변환의 세계정치"
+      ],
+      "verified": true,
+      "verificationStatus": "제시한 학술지의 논문 서지·초록에 한하여 확인됨. 학술논문 전문·한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "Roland Paris, The Right to Dominate: How Old Ideas About Sovereignty Pose New Challenges for World Order (2020)",
+          "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/right-to-dominate-how-old-ideas-about-sovereignty-pose-new-challenges-for-world-order/3D4EB48595DF87E7BCB0853BA997573E"
+        }
+      ],
+      "relatedIds": [
+        "ir-exam-2024-q1"
+      ],
+      "answerGuide": {
+        "status": "외교관후보자 논술형 답안 작성용 재구성(공식 채점기준 아님)",
+        "model": "개념·전제 → 인과기제 → 조건부 예측 → 제시문 사례 적용 → 설명 범위·반론",
+        "steps": [
+          {
+            "heading": "Ⅰ. 이론의 전제와 설명 범위",
+            "body": "주권이 단일한 고정 개념이 아니라 역사적으로 다른 형태의 정당화 담론과 긴장관계에 있음을 연구한다."
+          },
+          {
+            "heading": "Ⅱ. 주요 근거 및 인과기제",
+            "body": "주권담론의 정의→규범의 역사적 기원→행위자별 정당화 방식→국제질서와 국제법의 구별로 논증한다."
+          },
+          {
+            "heading": "Ⅲ. 실제 기출에 적용하는 방식",
+            "body": "구성주의 및 자유주의 질서 위기 답안의 대안적 해석에 적합하다."
+          },
+          {
+            "heading": "Ⅳ. 반론·한계 및 결론",
+            "body": "국가의 공식 주장과 그 주장의 법적 정당성을 같은 의미로 취급하지 않는다."
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "학설·원전·기본 전제 3점(작성 비중 예시)",
+              "핵심 기제·문항 적용 5점",
+              "한계 및 결론 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "쟁점·비교기준 4점",
+              "인과기제 및 이론 비교 8점",
+              "사례 적용 6점",
+              "한계·결론 2점"
+            ]
+          }
+        ],
+        "notes": "제시 점수는 공식 채점기준이 아니라 분량 배분 예시입니다. 지문에서 요구하지 않는 항목은 줄이거나 생략합니다."
+      }
+    },
+    {
+      "id": "ir-order-coconstitution-tourinho-2021",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "theoryArea": "구성주의·규범",
+      "title": "국제질서 형성과 약소국의 규범적 영향",
+      "author": "Marcos Tourinho",
+      "year": 2021,
+      "originalTitle": "The Co-Constitution of Order",
+      "summary": "국제질서의 규범적 형성을 강대국 중심의 일방적 확산으로만 설명하는 입장을 비판한다.",
+      "keywords": [
+        "구성주의·규범",
+        "국제질서 형성과 약소국",
+        "규범적 영향"
+      ],
+      "content": "[확인된 학술적 근거]\nInternational Organization(2021)은 상대적으로 약한 행위자들도 규범에 대한 분권적 경합과 실천을 통해 국제질서를 공동 구성할 수 있다는 분석 틀을 제시한다.\n\n[인과기제의 수험적 재구성·추론]\n규범의 생성과 경합→약소국의 동원·연합→제도·규범의 변화라는 가능성을 검토한다.\n\n[설명의 범위·한계]\n모든 약소국이 동일한 규범적 영향력을 행사한다고 단정하지 않는다.\n\n[직접 원문 인용]\n학술지의 정확한 원문 문장을 별도로 확인하여 선택하지 않은 항목에서는 저자의 문장을 임의로 인용하지 않았습니다.\n\n[지정 한국어 교재의 확인 범위]\n관련 교재의 공개 목차와 학습 범위만 참고하였습니다. 해당 교재의 본문을 직접 읽거나 발췌한 자료는 아닙니다.",
+      "examPoints": [
+        "강대국 패권과 제도적 질서 논의를 비교할 때 주변 행위자의 기여라는 대안 설명을 제시한다."
+      ],
+      "bookConnections": [
+        "변환의 세계정치"
+      ],
+      "verified": true,
+      "verificationStatus": "제시한 학술지의 논문 서지·초록에 한하여 확인됨. 학술논문 전문·한국어 교재 본문 대조 미완료",
+      "sources": [
+        {
+          "label": "Marcos Tourinho, The Co-Constitution of Order (2021)",
+          "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/coconstitution-of-order/B937991845E7987A6CAA7C861BA96C84"
+        }
+      ],
+      "relatedIds": [
+        "ir-exam-2024-q1"
+      ],
+      "answerGuide": {
+        "status": "외교관후보자 논술형 답안 작성용 재구성(공식 채점기준 아님)",
+        "model": "개념·전제 → 인과기제 → 조건부 예측 → 제시문 사례 적용 → 설명 범위·반론",
+        "steps": [
+          {
+            "heading": "Ⅰ. 이론의 전제와 설명 범위",
+            "body": "국제질서의 규범적 형성을 강대국 중심의 일방적 확산으로만 설명하는 입장을 비판한다."
+          },
+          {
+            "heading": "Ⅱ. 주요 근거 및 인과기제",
+            "body": "규범의 생성과 경합→약소국의 동원·연합→제도·규범의 변화라는 가능성을 검토한다."
+          },
+          {
+            "heading": "Ⅲ. 실제 기출에 적용하는 방식",
+            "body": "강대국 패권과 제도적 질서 논의를 비교할 때 주변 행위자의 기여라는 대안 설명을 제시한다."
+          },
+          {
+            "heading": "Ⅳ. 반론·한계 및 결론",
+            "body": "모든 약소국이 동일한 규범적 영향력을 행사한다고 단정하지 않는다."
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "학설·원전·기본 전제 3점(작성 비중 예시)",
+              "핵심 기제·문항 적용 5점",
+              "한계 및 결론 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "쟁점·비교기준 4점",
+              "인과기제 및 이론 비교 8점",
+              "사례 적용 6점",
+              "한계·결론 2점"
+            ]
+          }
+        ],
+        "notes": "제시 점수는 공식 채점기준이 아니라 분량 배분 예시입니다. 지문에서 요구하지 않는 항목은 줄이거나 생략합니다."
+      }
     }
   ],
   "theoryComparisons": [
@@ -23490,6 +24212,61 @@
       "theoryId": "ir-theory-krasner-1982",
       "examId": "ir-exam-2022-q2",
       "connection": "원본 문제지에 등장한 개념과 연계되는 추가 학습 자료. 대표 원전·분석수준 적합성은 답안에서 별도 확인해야 함."
+    },
+    {
+      "theoryId": "ir-democratic-peace-oneal-russett-1999",
+      "examId": "ir-exam-2023-q1",
+      "connection": "관련 학설과 기출 논점의 수험용 연결; 공식 정답의 학설 지정이 아님"
+    },
+    {
+      "theoryId": "ir-norm-lifecycle-finnemore-sikkink-1998",
+      "examId": "ir-exam-2023-q1",
+      "connection": "관련 학설과 기출 논점의 수험용 연결; 공식 정답의 학설 지정이 아님"
+    },
+    {
+      "theoryId": "ir-audience-cost-fearon-1994",
+      "examId": "ir-exam-2020-q1",
+      "connection": "관련 학설과 기출 논점의 수험용 연결; 공식 정답의 학설 지정이 아님"
+    },
+    {
+      "theoryId": "ir-audience-cost-fearon-1994",
+      "examId": "ir-exam-2021-q1",
+      "connection": "관련 학설과 기출 논점의 수험용 연결; 공식 정답의 학설 지정이 아님"
+    },
+    {
+      "theoryId": "ir-autocratic-audience-weeks-2008",
+      "examId": "ir-exam-2020-q1",
+      "connection": "관련 학설과 기출 논점의 수험용 연결; 공식 정답의 학설 지정이 아님"
+    },
+    {
+      "theoryId": "ir-relative-gains-snidal-1991",
+      "examId": "ir-exam-2025-q3",
+      "connection": "관련 학설과 기출 논점의 수험용 연결; 공식 정답의 학설 지정이 아님"
+    },
+    {
+      "theoryId": "ir-bargaining-fearon-1998",
+      "examId": "ir-exam-2020-q2",
+      "connection": "관련 학설과 기출 논점의 수험용 연결; 공식 정답의 학설 지정이 아님"
+    },
+    {
+      "theoryId": "ir-bargaining-fearon-1998",
+      "examId": "ir-exam-2025-q3",
+      "connection": "관련 학설과 기출 논점의 수험용 연결; 공식 정답의 학설 지정이 아님"
+    },
+    {
+      "theoryId": "ir-liberal-order-challenges-2021",
+      "examId": "ir-exam-2024-q1",
+      "connection": "관련 학설과 기출 논점의 수험용 연결; 공식 정답의 학설 지정이 아님"
+    },
+    {
+      "theoryId": "ir-sovereignty-paris-2020",
+      "examId": "ir-exam-2024-q1",
+      "connection": "관련 학설과 기출 논점의 수험용 연결; 공식 정답의 학설 지정이 아님"
+    },
+    {
+      "theoryId": "ir-order-coconstitution-tourinho-2021",
+      "examId": "ir-exam-2024-q1",
+      "connection": "관련 학설과 기출 논점의 수험용 연결; 공식 정답의 학설 지정이 아님"
     }
   ],
   "studyIntegrity": {
