@@ -14681,7 +14681,13 @@
       ],
       "relatedIds": [
         "ir-theory-ipe-three-perspectives",
-        "ir-theory-ipe-trade-currency"
+        "ir-theory-ipe-trade-currency",
+        "ipe-embedded-liberalism-ruggie-1982",
+        "ipe-rogowski-trade-coalitions-1989",
+        "ipe-tariff-tax-hansen-1990",
+        "ipe-retaliation-gawande-hansen-1999",
+        "ipe-gatt-wto-1947-1995",
+        "ipe-domestic-system-chaudoin-2015"
       ],
       "verified": true,
       "verificationStatus": "첨부 원본 문제지 대문항·배점 대조 완료. 기존 수험용 해설·목차는 공식 채점기준 아님.",
@@ -17666,7 +17672,13 @@
       "questionNumber": "제2문",
       "relatedIds": [
         "ir-theory-keohane-1984",
-        "ir-theory-krasner-1982"
+        "ir-theory-krasner-1982",
+        "ipe-hegemonic-stability-snidal-1985",
+        "ipe-embedded-liberalism-ruggie-1982",
+        "ipe-bretton-woods-1944",
+        "ipe-keynes-white-plans-1944",
+        "ipe-nixon-shock-1971",
+        "ipe-energy-oil-1973"
       ],
       "sources": [
         {
@@ -23625,6 +23637,890 @@
         ],
         "notes": "제시 점수는 공식 채점기준이 아니라 분량 배분 예시입니다. 지문에서 요구하지 않는 항목은 줄이거나 생략합니다."
       }
+    },
+    {
+      "id": "ipe-hegemonic-stability-snidal-1985",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치경제",
+      "subsection": "이론",
+      "theoryArea": "국제제도·패권·금융",
+      "title": "패권안정론: 공공재·강제와 자발적 지도력",
+      "author": "Duncan Snidal",
+      "year": 1985,
+      "originalTitle": "The Limits of Hegemonic Stability Theory",
+      "summary": "패권안정론은 패권국의 지도력과 국제협력의 성립·지속 간 관계를 다룬다.",
+      "keywords": [
+        "국제정치경제",
+        "패권안정론: 공공재",
+        "자발적 지도력"
+      ],
+      "content": "[확인된 자료와 사실]\nSnidal(1985)은 패권안정론의 강제적(coercive) 지도와 자발적(benevolent) 지도라는 서로 다른 갈래를 구별해야 하며, 공공재·집단행동에 관한 전제를 비판적으로 검토한다.\n\n[이론적 인과기제·독립적 수험용 설명]\n패권국의 비용 부담과 공공재 제공 → 협력 유인 → 무임승차·수혜의 분배 문제를 구별한다.\n\n[수험적 한계·반론]\n패권이 없으면 모든 협력이 불가능하다는 단정은 제도주의의 반론과 부딪힌다.\n\n[직접 원문 인용]\n공식 자료에서 문장별 원문을 직접 검증하지 않은 경우 저자의 특정 표현을 임의로 인용하지 않았습니다.\n\n[한국어 지정 교재]\n『국제정치경제의 이해』 및 지정된 국제정치경제 참고서의 공개 목차·분류만을 학습 범위의 기준으로 사용했습니다. 한국어 교재 본문을 직접 발췌하지 않았습니다.",
+      "examPoints": [
+        "2022년 패권안정론 문항에서는 안보질서의 안정과 경제공공재 제공을 구별하여 각 작동원리·한계를 비교한다."
+      ],
+      "relatedIds": [
+        "ir-exam-2022-q2"
+      ],
+      "bookConnections": [
+        "국제정치경제의 이해",
+        "20세기로부터의 유산",
+        "20세기의 유산, 21세기의 진로"
+      ],
+      "verified": true,
+      "verificationStatus": "명시한 학술논문 초록·공식 국제기구 또는 정부 역사자료에서 확인. 저자 원전 본문·지정 한국어 교재 전수대조 미완료",
+      "sources": [
+        {
+          "label": "The Limits of Hegemonic Stability Theory",
+          "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/limits-of-hegemonic-stability-theory/8E5D4F10ABA32BE7545EFBBC84EA7BFB"
+        }
+      ],
+      "answerGuide": {
+        "status": "수험용 예시 목차(공식 채점기준 아님)",
+        "model": "제도·모형의 전제 → 국가·국내 행위자의 이해 → 인과기제 → 사례 → 평가",
+        "steps": [
+          {
+            "heading": "Ⅰ. 문제의 기준과 기본 개념",
+            "body": "패권안정론은 패권국의 지도력과 국제협력의 성립·지속 간 관계를 다룬다."
+          },
+          {
+            "heading": "Ⅱ. 이해관계와 작동 기제",
+            "body": "패권국의 비용 부담과 공공재 제공 → 협력 유인 → 무임승차·수혜의 분배 문제를 구별한다."
+          },
+          {
+            "heading": "Ⅲ. 기출 및 제시문 적용",
+            "body": "2022년 패권안정론 문항에서는 안보질서의 안정과 경제공공재 제공을 구별하여 각 작동원리·한계를 비교한다."
+          },
+          {
+            "heading": "Ⅳ. 대안 설명·한계",
+            "body": "패권이 없으면 모든 협력이 불가능하다는 단정은 제도주의의 반론과 부딪힌다."
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "개념·모형의 전제 3점",
+              "작동기제·분배 또는 유인 5점",
+              "문항 사례·한계 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "문제 요구·비교기준 4점",
+              "인과기제 또는 모형 8점",
+              "사례·후생 및 정치적 영향 6점",
+              "한계 2점"
+            ]
+          }
+        ],
+        "notes": "소문항별 요구동사에 맞춰 분량을 조정할 것. 과목 사이에서 경제모형과 정치이론을 혼동하지 않는다."
+      }
+    },
+    {
+      "id": "ipe-embedded-liberalism-ruggie-1982",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치경제",
+      "subsection": "이론",
+      "theoryArea": "국제제도·패권·금융",
+      "title": "러기의 내재된 자유주의와 전후 국제경제질서",
+      "author": "John Gerard Ruggie",
+      "year": 1982,
+      "originalTitle": "International Regimes, Transactions, and Change: Embedded Liberalism in the Postwar Economic Order",
+      "summary": "전후 국제경제질서를 물질적 패권의 분포뿐 아니라 사회적으로 수용되는 국가·사회 관계와 함께 설명한다.",
+      "keywords": [
+        "국제정치경제",
+        "내재된 자유주의",
+        "전후 국제경제질서"
+      ],
+      "content": "[확인된 자료와 사실]\nRuggie(1982)는 국제레짐이 행위자의 공동 이해와 국가·사회 관계의 구성에 연결된다는 점을 강조하며, 전후 국제통화·무역레짐을 단순한 패권국 힘의 산물로 환원하는 설명을 비판한다.\n\n[이론적 인과기제·독립적 수험용 설명]\n국제경제 개방→국내 사회경제적 수용·정책자율성→국제레짐의 지속 조건을 연결하여 논증한다.\n\n[수험적 한계·반론]\n영국 패권기와 미국 패권기의 경제질서를 동일한 메커니즘으로 취급하면 안 된다.\n\n[직접 원문 인용]\n공식 자료에서 문장별 원문을 직접 검증하지 않은 경우 저자의 특정 표현을 임의로 인용하지 않았습니다.\n\n[한국어 지정 교재]\n『국제정치경제의 이해』 및 지정된 국제정치경제 참고서의 공개 목차·분류만을 학습 범위의 기준으로 사용했습니다. 한국어 교재 본문을 직접 발췌하지 않았습니다.",
+      "examPoints": [
+        "전후 국제경제제도·무역체제·패권안정론의 비교문항에서 국가·사회 관계가 제도구성에 끼치는 영향을 설명한다."
+      ],
+      "relatedIds": [
+        "ir-exam-2022-q2",
+        "ir-exam-2025-q1"
+      ],
+      "bookConnections": [
+        "국제정치경제의 이해",
+        "20세기로부터의 유산",
+        "20세기의 유산, 21세기의 진로"
+      ],
+      "verified": true,
+      "verificationStatus": "명시한 학술논문 초록·공식 국제기구 또는 정부 역사자료에서 확인. 저자 원전 본문·지정 한국어 교재 전수대조 미완료",
+      "sources": [
+        {
+          "label": "International Regimes, Transactions, and Change: Embedded Liberalism in the Postwar Economic Order",
+          "url": "https://www.cambridge.org/core/journals/international-organization/article/international-regimes-transactions-and-change-embedded-liberalism-in-the-postwar-economic-order/238A600FEFE7EDBC2DDAB30E6A28B4D9"
+        }
+      ],
+      "answerGuide": {
+        "status": "수험용 예시 목차(공식 채점기준 아님)",
+        "model": "제도·모형의 전제 → 국가·국내 행위자의 이해 → 인과기제 → 사례 → 평가",
+        "steps": [
+          {
+            "heading": "Ⅰ. 문제의 기준과 기본 개념",
+            "body": "전후 국제경제질서를 물질적 패권의 분포뿐 아니라 사회적으로 수용되는 국가·사회 관계와 함께 설명한다."
+          },
+          {
+            "heading": "Ⅱ. 이해관계와 작동 기제",
+            "body": "국제경제 개방→국내 사회경제적 수용·정책자율성→국제레짐의 지속 조건을 연결하여 논증한다."
+          },
+          {
+            "heading": "Ⅲ. 기출 및 제시문 적용",
+            "body": "전후 국제경제제도·무역체제·패권안정론의 비교문항에서 국가·사회 관계가 제도구성에 끼치는 영향을 설명한다."
+          },
+          {
+            "heading": "Ⅳ. 대안 설명·한계",
+            "body": "영국 패권기와 미국 패권기의 경제질서를 동일한 메커니즘으로 취급하면 안 된다."
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "개념·모형의 전제 3점",
+              "작동기제·분배 또는 유인 5점",
+              "문항 사례·한계 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "문제 요구·비교기준 4점",
+              "인과기제 또는 모형 8점",
+              "사례·후생 및 정치적 영향 6점",
+              "한계 2점"
+            ]
+          }
+        ],
+        "notes": "소문항별 요구동사에 맞춰 분량을 조정할 것. 과목 사이에서 경제모형과 정치이론을 혼동하지 않는다."
+      }
+    },
+    {
+      "id": "ipe-rogowski-trade-coalitions-1989",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치경제",
+      "subsection": "이론",
+      "theoryArea": "무역정책의 정치경제",
+      "title": "로고스키의 요소부존과 무역정책 정치연합",
+      "author": "Ronald Rogowski",
+      "year": 1989,
+      "originalTitle": "Commerce and Coalitions: How Trade Affects Domestic Political Alignments",
+      "summary": "무역 개방이 상대적으로 풍부한 생산요소와 희소한 생산요소의 이해관계에 상이한 영향을 줄 수 있으며, 이는 국내 정치연합의 형성에 연결된다.",
+      "keywords": [
+        "국제정치경제",
+        "로고스키",
+        "요소부존과 무역정책 정치연합"
+      ],
+      "content": "[확인된 자료와 사실]\nMidford(1993)의 International Organization 논문 초록은 Rogowski의 생산요소 부존 모형이 풍부한 요소 소유자의 자유무역 지지와 희소한 요소 소유자의 보호 요구를 설명한다고 검토한다.\n\n[이론적 인과기제·독립적 수험용 설명]\n무역 노출 변화→생산요소별 분배효과→이해집단의 정치연합이라는 인과경로를 제시한다.\n\n[수험적 한계·반론]\n요소의 이동성·다양성, 고도산업화 경제의 복잡성 때문에 단순 3요소 모형이 갖는 한계를 함께 설명한다.\n\n[직접 원문 인용]\n공식 자료에서 문장별 원문을 직접 검증하지 않은 경우 저자의 특정 표현을 임의로 인용하지 않았습니다.\n\n[한국어 지정 교재]\n『국제정치경제의 이해』 및 지정된 국제정치경제 참고서의 공개 목차·분류만을 학습 범위의 기준으로 사용했습니다. 한국어 교재 본문을 직접 발췌하지 않았습니다.",
+      "examPoints": [
+        "2025년 요소모형·산업부문모형 비교에서 무역의 분배효과를 국내정치 연합의 차이로 연결한다."
+      ],
+      "relatedIds": [
+        "ir-exam-2025-q1"
+      ],
+      "bookConnections": [
+        "국제정치경제의 이해",
+        "20세기로부터의 유산",
+        "20세기의 유산, 21세기의 진로"
+      ],
+      "verified": true,
+      "verificationStatus": "명시한 학술논문 초록·공식 국제기구 또는 정부 역사자료에서 확인. 저자 원전 본문·지정 한국어 교재 전수대조 미완료",
+      "sources": [
+        {
+          "label": "Commerce and Coalitions: How Trade Affects Domestic Political Alignments",
+          "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/international-trade-and-domestic-politics-improving-on-rogowskis-model-of-political-alignments/CDFC7B517A072A1C06239D7829263DA9"
+        }
+      ],
+      "answerGuide": {
+        "status": "수험용 예시 목차(공식 채점기준 아님)",
+        "model": "제도·모형의 전제 → 국가·국내 행위자의 이해 → 인과기제 → 사례 → 평가",
+        "steps": [
+          {
+            "heading": "Ⅰ. 문제의 기준과 기본 개념",
+            "body": "무역 개방이 상대적으로 풍부한 생산요소와 희소한 생산요소의 이해관계에 상이한 영향을 줄 수 있으며, 이는 국내 정치연합의 형성에 연결된다."
+          },
+          {
+            "heading": "Ⅱ. 이해관계와 작동 기제",
+            "body": "무역 노출 변화→생산요소별 분배효과→이해집단의 정치연합이라는 인과경로를 제시한다."
+          },
+          {
+            "heading": "Ⅲ. 기출 및 제시문 적용",
+            "body": "2025년 요소모형·산업부문모형 비교에서 무역의 분배효과를 국내정치 연합의 차이로 연결한다."
+          },
+          {
+            "heading": "Ⅳ. 대안 설명·한계",
+            "body": "요소의 이동성·다양성, 고도산업화 경제의 복잡성 때문에 단순 3요소 모형이 갖는 한계를 함께 설명한다."
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "개념·모형의 전제 3점",
+              "작동기제·분배 또는 유인 5점",
+              "문항 사례·한계 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "문제 요구·비교기준 4점",
+              "인과기제 또는 모형 8점",
+              "사례·후생 및 정치적 영향 6점",
+              "한계 2점"
+            ]
+          }
+        ],
+        "notes": "소문항별 요구동사에 맞춰 분량을 조정할 것. 과목 사이에서 경제모형과 정치이론을 혼동하지 않는다."
+      }
+    },
+    {
+      "id": "ipe-tariff-tax-hansen-1990",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치경제",
+      "subsection": "이론",
+      "theoryArea": "무역정책의 정치경제",
+      "title": "관세의 세입 기능과 보호무역의 정치경제",
+      "author": "John Mark Hansen",
+      "year": 1990,
+      "originalTitle": "Taxation and the Political Economy of the Tariff",
+      "summary": "관세의 세수 기능과 국내 집단별 분배효과가 보호무역정책의 형성에 영향을 준다는 역사적 분석.",
+      "keywords": [
+        "국제정치경제",
+        "세입 기능과 보호무역",
+        "정치경제"
+      ],
+      "content": "[확인된 자료와 사실]\nHansen(1990)은 1829~1940년 미국 관세정책을 분석하여 관세 세입 의존도와 부담·편익의 분배 구조가 보호관세 형성과 정치연합을 설명한다고 제시했다.\n\n[이론적 인과기제·독립적 수험용 설명]\n정부 재정의 관세 의존성→산업별 부담·편익→로비·정치적 선택이라는 설명구조로 정리한다.\n\n[수험적 한계·반론]\n오늘날 관세정책의 전부가 세입을 목적으로 한다는 일반화는 피한다.\n\n[직접 원문 인용]\n공식 자료에서 문장별 원문을 직접 검증하지 않은 경우 저자의 특정 표현을 임의로 인용하지 않았습니다.\n\n[한국어 지정 교재]\n『국제정치경제의 이해』 및 지정된 국제정치경제 참고서의 공개 목차·분류만을 학습 범위의 기준으로 사용했습니다. 한국어 교재 본문을 직접 발췌하지 않았습니다.",
+      "examPoints": [
+        "2025년 보호무역 편향과 집단행동 문제의 설명에서 재정적 유인이라는 대안 요인을 제시한다."
+      ],
+      "relatedIds": [
+        "ir-exam-2025-q1"
+      ],
+      "bookConnections": [
+        "국제정치경제의 이해",
+        "20세기로부터의 유산",
+        "20세기의 유산, 21세기의 진로"
+      ],
+      "verified": true,
+      "verificationStatus": "명시한 학술논문 초록·공식 국제기구 또는 정부 역사자료에서 확인. 저자 원전 본문·지정 한국어 교재 전수대조 미완료",
+      "sources": [
+        {
+          "label": "Taxation and the Political Economy of the Tariff",
+          "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/taxation-and-the-political-economy-of-the-tariff/862A74C3F04C078C3C4FEF3C556606FF"
+        }
+      ],
+      "answerGuide": {
+        "status": "수험용 예시 목차(공식 채점기준 아님)",
+        "model": "제도·모형의 전제 → 국가·국내 행위자의 이해 → 인과기제 → 사례 → 평가",
+        "steps": [
+          {
+            "heading": "Ⅰ. 문제의 기준과 기본 개념",
+            "body": "관세의 세수 기능과 국내 집단별 분배효과가 보호무역정책의 형성에 영향을 준다는 역사적 분석."
+          },
+          {
+            "heading": "Ⅱ. 이해관계와 작동 기제",
+            "body": "정부 재정의 관세 의존성→산업별 부담·편익→로비·정치적 선택이라는 설명구조로 정리한다."
+          },
+          {
+            "heading": "Ⅲ. 기출 및 제시문 적용",
+            "body": "2025년 보호무역 편향과 집단행동 문제의 설명에서 재정적 유인이라는 대안 요인을 제시한다."
+          },
+          {
+            "heading": "Ⅳ. 대안 설명·한계",
+            "body": "오늘날 관세정책의 전부가 세입을 목적으로 한다는 일반화는 피한다."
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "개념·모형의 전제 3점",
+              "작동기제·분배 또는 유인 5점",
+              "문항 사례·한계 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "문제 요구·비교기준 4점",
+              "인과기제 또는 모형 8점",
+              "사례·후생 및 정치적 영향 6점",
+              "한계 2점"
+            ]
+          }
+        ],
+        "notes": "소문항별 요구동사에 맞춰 분량을 조정할 것. 과목 사이에서 경제모형과 정치이론을 혼동하지 않는다."
+      }
+    },
+    {
+      "id": "ipe-retaliation-gawande-hansen-1999",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치경제",
+      "subsection": "이론",
+      "theoryArea": "무역정책의 정치경제",
+      "title": "무역보복과 전략적 협상",
+      "author": "Kishore Gawande · Wendy L. Hansen",
+      "year": 1999,
+      "originalTitle": "Retaliation, Bargaining, and the Pursuit of 'Free and Fair' Trade",
+      "summary": "무역장벽을 전략적 협상의 수단으로 사용할 경우 상대국의 보호무역 반응이 어떻게 바뀌는지를 경험적으로 연구한다.",
+      "keywords": [
+        "국제정치경제",
+        "무역보복과 전략적 협상"
+      ],
+      "content": "[확인된 자료와 사실]\nGawande·Hansen(1999)은 미국과 5개 선진 무역상대국의 양자 비관세장벽 데이터를 이용해 보복조치의 억지효과를 측정한다.\n\n[이론적 인과기제·독립적 수험용 설명]\n국내 정책·무역장벽→상대국 보복→상호 협상·장벽 조정의 게임 구조를 분석한다.\n\n[수험적 한계·반론]\n개별 관세전쟁이나 현대 국가의 의도를 본 연구가 직접 입증했다고 주장하지 않는다.\n\n[직접 원문 인용]\n공식 자료에서 문장별 원문을 직접 검증하지 않은 경우 저자의 특정 표현을 임의로 인용하지 않았습니다.\n\n[한국어 지정 교재]\n『국제정치경제의 이해』 및 지정된 국제정치경제 참고서의 공개 목차·분류만을 학습 범위의 기준으로 사용했습니다. 한국어 교재 본문을 직접 발췌하지 않았습니다.",
+      "examPoints": [
+        "국제정치경제 답안에서 무역장벽의 국내요인과 국가 간 전략상호작용을 구별한다."
+      ],
+      "relatedIds": [
+        "ir-exam-2025-q1"
+      ],
+      "bookConnections": [
+        "국제정치경제의 이해",
+        "20세기로부터의 유산",
+        "20세기의 유산, 21세기의 진로"
+      ],
+      "verified": true,
+      "verificationStatus": "명시한 학술논문 초록·공식 국제기구 또는 정부 역사자료에서 확인. 저자 원전 본문·지정 한국어 교재 전수대조 미완료",
+      "sources": [
+        {
+          "label": "Retaliation, Bargaining, and the Pursuit of 'Free and Fair' Trade",
+          "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/retaliation-bargaining-and-the-pursuit-of-free-and-fair-trade/CB6A0FD008A098A08A0B4990CE205A83"
+        }
+      ],
+      "answerGuide": {
+        "status": "수험용 예시 목차(공식 채점기준 아님)",
+        "model": "제도·모형의 전제 → 국가·국내 행위자의 이해 → 인과기제 → 사례 → 평가",
+        "steps": [
+          {
+            "heading": "Ⅰ. 문제의 기준과 기본 개념",
+            "body": "무역장벽을 전략적 협상의 수단으로 사용할 경우 상대국의 보호무역 반응이 어떻게 바뀌는지를 경험적으로 연구한다."
+          },
+          {
+            "heading": "Ⅱ. 이해관계와 작동 기제",
+            "body": "국내 정책·무역장벽→상대국 보복→상호 협상·장벽 조정의 게임 구조를 분석한다."
+          },
+          {
+            "heading": "Ⅲ. 기출 및 제시문 적용",
+            "body": "국제정치경제 답안에서 무역장벽의 국내요인과 국가 간 전략상호작용을 구별한다."
+          },
+          {
+            "heading": "Ⅳ. 대안 설명·한계",
+            "body": "개별 관세전쟁이나 현대 국가의 의도를 본 연구가 직접 입증했다고 주장하지 않는다."
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "개념·모형의 전제 3점",
+              "작동기제·분배 또는 유인 5점",
+              "문항 사례·한계 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "문제 요구·비교기준 4점",
+              "인과기제 또는 모형 8점",
+              "사례·후생 및 정치적 영향 6점",
+              "한계 2점"
+            ]
+          }
+        ],
+        "notes": "소문항별 요구동사에 맞춰 분량을 조정할 것. 과목 사이에서 경제모형과 정치이론을 혼동하지 않는다."
+      }
+    },
+    {
+      "id": "ipe-bretton-woods-1944",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치경제",
+      "subsection": "이론",
+      "theoryArea": "국제경제질서의 역사",
+      "title": "브레턴우즈 회의와 IMF·세계은행 설립",
+      "author": "John Maynard Keynes · Harry Dexter White / 국제경제제도",
+      "year": 1944,
+      "originalTitle": "Bretton Woods Conference and Articles of Agreement",
+      "summary": "1944년 44개국 대표가 회의해 전후 국제통화·금융협력의 제도적 틀을 설계했다.",
+      "keywords": [
+        "국제정치경제",
+        "브레턴우즈 회의",
+        "IMF",
+        "세계은행 설립"
+      ],
+      "content": "[확인된 자료와 사실]\n세계은행 공식 역사에 따르면 1944년 7월 회의는 국제통화기금(IMF)과 국제부흥개발은행(IBRD)의 협정문 초안을 산출했다.\n\n[이론적 인과기제·독립적 수험용 설명]\n전간기 국제경제 불안정→국제통화협력 필요→제도 설립과 회원국의 조정이라는 흐름으로 서술한다.\n\n[수험적 한계·반론]\n회의의 합의와 기관의 실제 출범 시점, IMF와 IBRD의 역할을 혼동하지 않는다.\n\n[직접 원문 인용]\n공식 자료에서 문장별 원문을 직접 검증하지 않은 경우 저자의 특정 표현을 임의로 인용하지 않았습니다.\n\n[한국어 지정 교재]\n『국제정치경제의 이해』 및 지정된 국제정치경제 참고서의 공개 목차·분류만을 학습 범위의 기준으로 사용했습니다. 한국어 교재 본문을 직접 발췌하지 않았습니다.",
+      "examPoints": [
+        "패권안정론과 내재된 자유주의를 비교할 때 전후 제도 설립의 역사적 배경 사례로 활용한다."
+      ],
+      "relatedIds": [
+        "ir-exam-2022-q2"
+      ],
+      "bookConnections": [
+        "국제정치경제의 이해",
+        "20세기로부터의 유산",
+        "20세기의 유산, 21세기의 진로"
+      ],
+      "verified": true,
+      "verificationStatus": "명시한 학술논문 초록·공식 국제기구 또는 정부 역사자료에서 확인. 저자 원전 본문·지정 한국어 교재 전수대조 미완료",
+      "sources": [
+        {
+          "label": "Bretton Woods Conference and Articles of Agreement",
+          "url": "https://www.worldbank.org/en/archive/history/exhibits/Bretton-Woods-and-the-Birth-of-the-World-Bank"
+        }
+      ],
+      "answerGuide": {
+        "status": "수험용 예시 목차(공식 채점기준 아님)",
+        "model": "제도·모형의 전제 → 국가·국내 행위자의 이해 → 인과기제 → 사례 → 평가",
+        "steps": [
+          {
+            "heading": "Ⅰ. 문제의 기준과 기본 개념",
+            "body": "1944년 44개국 대표가 회의해 전후 국제통화·금융협력의 제도적 틀을 설계했다."
+          },
+          {
+            "heading": "Ⅱ. 이해관계와 작동 기제",
+            "body": "전간기 국제경제 불안정→국제통화협력 필요→제도 설립과 회원국의 조정이라는 흐름으로 서술한다."
+          },
+          {
+            "heading": "Ⅲ. 기출 및 제시문 적용",
+            "body": "패권안정론과 내재된 자유주의를 비교할 때 전후 제도 설립의 역사적 배경 사례로 활용한다."
+          },
+          {
+            "heading": "Ⅳ. 대안 설명·한계",
+            "body": "회의의 합의와 기관의 실제 출범 시점, IMF와 IBRD의 역할을 혼동하지 않는다."
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "개념·모형의 전제 3점",
+              "작동기제·분배 또는 유인 5점",
+              "문항 사례·한계 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "문제 요구·비교기준 4점",
+              "인과기제 또는 모형 8점",
+              "사례·후생 및 정치적 영향 6점",
+              "한계 2점"
+            ]
+          }
+        ],
+        "notes": "소문항별 요구동사에 맞춰 분량을 조정할 것. 과목 사이에서 경제모형과 정치이론을 혼동하지 않는다."
+      }
+    },
+    {
+      "id": "ipe-keynes-white-plans-1944",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치경제",
+      "subsection": "이론",
+      "theoryArea": "국제경제질서의 역사",
+      "title": "케인스안·화이트안의 국제통화질서 설계 비교",
+      "author": "John Maynard Keynes · Harry Dexter White",
+      "year": 1944,
+      "originalTitle": "IMF historical overview of Bretton Woods negotiations",
+      "summary": "제2차 세계대전 중 영국과 미국은 상이한 전후 국제통화질서 설계안을 제시했다.",
+      "keywords": [
+        "국제정치경제",
+        "케인스안",
+        "화이트안",
+        "국제통화질서 설계 비교"
+      ],
+      "content": "[확인된 자료와 사실]\nIMF 출판물은 케인스의 국제수지 적자·흑자국의 대칭적 조정부담 및 국제결제통화인 방코르(bancor) 구상과 화이트의 상대적으로 규모가 작은 IMF안을 구별한다.\n\n[이론적 인과기제·독립적 수험용 설명]\n국제수지 조정 부담의 분배·국제유동성 공급·국내 정책자율성을 비교기준으로 사용한다.\n\n[수험적 한계·반론]\n실현되지 않은 케인스 구상을 브레턴우즈의 실제 제도와 동일시하지 않는다.\n\n[직접 원문 인용]\n공식 자료에서 문장별 원문을 직접 검증하지 않은 경우 저자의 특정 표현을 임의로 인용하지 않았습니다.\n\n[한국어 지정 교재]\n『국제정치경제의 이해』 및 지정된 국제정치경제 참고서의 공개 목차·분류만을 학습 범위의 기준으로 사용했습니다. 한국어 교재 본문을 직접 발췌하지 않았습니다.",
+      "examPoints": [
+        "국제통화체제의 형성, 패권국의 협상력과 국제제도 설계의 이해관계를 대비한다."
+      ],
+      "relatedIds": [
+        "ir-exam-2022-q2"
+      ],
+      "bookConnections": [
+        "국제정치경제의 이해",
+        "20세기로부터의 유산",
+        "20세기의 유산, 21세기의 진로"
+      ],
+      "verified": true,
+      "verificationStatus": "명시한 학술논문 초록·공식 국제기구 또는 정부 역사자료에서 확인. 저자 원전 본문·지정 한국어 교재 전수대조 미완료",
+      "sources": [
+        {
+          "label": "IMF historical overview of Bretton Woods negotiations",
+          "url": "https://www.elibrary.imf.org/view/book/9781513514277/ch001.xml"
+        }
+      ],
+      "answerGuide": {
+        "status": "수험용 예시 목차(공식 채점기준 아님)",
+        "model": "제도·모형의 전제 → 국가·국내 행위자의 이해 → 인과기제 → 사례 → 평가",
+        "steps": [
+          {
+            "heading": "Ⅰ. 문제의 기준과 기본 개념",
+            "body": "제2차 세계대전 중 영국과 미국은 상이한 전후 국제통화질서 설계안을 제시했다."
+          },
+          {
+            "heading": "Ⅱ. 이해관계와 작동 기제",
+            "body": "국제수지 조정 부담의 분배·국제유동성 공급·국내 정책자율성을 비교기준으로 사용한다."
+          },
+          {
+            "heading": "Ⅲ. 기출 및 제시문 적용",
+            "body": "국제통화체제의 형성, 패권국의 협상력과 국제제도 설계의 이해관계를 대비한다."
+          },
+          {
+            "heading": "Ⅳ. 대안 설명·한계",
+            "body": "실현되지 않은 케인스 구상을 브레턴우즈의 실제 제도와 동일시하지 않는다."
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "개념·모형의 전제 3점",
+              "작동기제·분배 또는 유인 5점",
+              "문항 사례·한계 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "문제 요구·비교기준 4점",
+              "인과기제 또는 모형 8점",
+              "사례·후생 및 정치적 영향 6점",
+              "한계 2점"
+            ]
+          }
+        ],
+        "notes": "소문항별 요구동사에 맞춰 분량을 조정할 것. 과목 사이에서 경제모형과 정치이론을 혼동하지 않는다."
+      }
+    },
+    {
+      "id": "ipe-nixon-shock-1971",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치경제",
+      "subsection": "이론",
+      "theoryArea": "국제경제질서의 역사",
+      "title": "닉슨 쇼크와 브레턴우즈 고정환율체제의 붕괴",
+      "author": "미국 재무부·주요 선진국 정책당국",
+      "year": 1971,
+      "originalTitle": "Nixon and the End of the Bretton Woods System, 1971–1973",
+      "summary": "1971년 미국의 조치 이후 달러-금 교환을 전제로 한 브레턴우즈 고정환율질서가 변화했다.",
+      "keywords": [
+        "국제정치경제",
+        "닉슨 쇼크",
+        "브레턴우즈 고정환율체제"
+      ],
+      "content": "[확인된 자료와 사실]\n미국 국무부 역사국은 1971년 8월 닉슨의 신경제정책과 이후 스미스소니언 협정, 1973년 변동환율로의 전환 과정을 설명한다.\n\n[이론적 인과기제·독립적 수험용 설명]\n국제수지 불균형·달러의 국제적 공급과 금 보유의 문제→금태환 중단→국제통화 협상과 환율체제 변화로 정리한다.\n\n[수험적 한계·반론]\n1971년에 모든 국가의 고정환율제가 즉시 일괄 폐지된 것처럼 단순화하지 않는다.\n\n[직접 원문 인용]\n공식 자료에서 문장별 원문을 직접 검증하지 않은 경우 저자의 특정 표현을 임의로 인용하지 않았습니다.\n\n[한국어 지정 교재]\n『국제정치경제의 이해』 및 지정된 국제정치경제 참고서의 공개 목차·분류만을 학습 범위의 기준으로 사용했습니다. 한국어 교재 본문을 직접 발췌하지 않았습니다.",
+      "examPoints": [
+        "국제경제의 제도 변화는 일회적 사건이 아닌 조정 협상 과정이라는 점을 서술한다."
+      ],
+      "relatedIds": [
+        "ir-exam-2022-q2"
+      ],
+      "bookConnections": [
+        "국제정치경제의 이해",
+        "20세기로부터의 유산",
+        "20세기의 유산, 21세기의 진로"
+      ],
+      "verified": true,
+      "verificationStatus": "명시한 학술논문 초록·공식 국제기구 또는 정부 역사자료에서 확인. 저자 원전 본문·지정 한국어 교재 전수대조 미완료",
+      "sources": [
+        {
+          "label": "Nixon and the End of the Bretton Woods System, 1971–1973",
+          "url": "https://history.state.gov/milestones/1969-1976/nixon-shock"
+        }
+      ],
+      "answerGuide": {
+        "status": "수험용 예시 목차(공식 채점기준 아님)",
+        "model": "제도·모형의 전제 → 국가·국내 행위자의 이해 → 인과기제 → 사례 → 평가",
+        "steps": [
+          {
+            "heading": "Ⅰ. 문제의 기준과 기본 개념",
+            "body": "1971년 미국의 조치 이후 달러-금 교환을 전제로 한 브레턴우즈 고정환율질서가 변화했다."
+          },
+          {
+            "heading": "Ⅱ. 이해관계와 작동 기제",
+            "body": "국제수지 불균형·달러의 국제적 공급과 금 보유의 문제→금태환 중단→국제통화 협상과 환율체제 변화로 정리한다."
+          },
+          {
+            "heading": "Ⅲ. 기출 및 제시문 적용",
+            "body": "국제경제의 제도 변화는 일회적 사건이 아닌 조정 협상 과정이라는 점을 서술한다."
+          },
+          {
+            "heading": "Ⅳ. 대안 설명·한계",
+            "body": "1971년에 모든 국가의 고정환율제가 즉시 일괄 폐지된 것처럼 단순화하지 않는다."
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "개념·모형의 전제 3점",
+              "작동기제·분배 또는 유인 5점",
+              "문항 사례·한계 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "문제 요구·비교기준 4점",
+              "인과기제 또는 모형 8점",
+              "사례·후생 및 정치적 영향 6점",
+              "한계 2점"
+            ]
+          }
+        ],
+        "notes": "소문항별 요구동사에 맞춰 분량을 조정할 것. 과목 사이에서 경제모형과 정치이론을 혼동하지 않는다."
+      }
+    },
+    {
+      "id": "ipe-gatt-wto-1947-1995",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치경제",
+      "subsection": "이론",
+      "theoryArea": "국제경제질서의 역사",
+      "title": "GATT에서 WTO로의 국제무역질서 변화",
+      "author": "GATT 체약당사국 · WTO 회원국",
+      "year": 1995,
+      "originalTitle": "WTO: Understanding the WTO; GATT/WTO Chronology",
+      "summary": "1947년 GATT 서명에서 1995년 WTO 출범까지 무역협력의 규칙과 제도적 틀이 변천하였다.",
+      "keywords": [
+        "국제정치경제",
+        "GATT에서 WTO로",
+        "국제무역질서 변화"
+      ],
+      "content": "[확인된 자료와 사실]\nWTO 공식 자료에 따르면 GATT는 1947년 서명되었고 WTO는 우루과이라운드(1986~1994년)의 결과로 1995년 1월 1일 출범하였다.\n\n[이론적 인과기제·독립적 수험용 설명]\n교역장벽 감축·무역규범 설정→협상 라운드→기구의 제도화 및 분쟁해결이라는 흐름을 검토한다.\n\n[수험적 한계·반론]\nGATT 서명 연도(1947), 적용·다자무역체제 출범 연도(1948), WTO 출범(1995)을 구별한다.\n\n[직접 원문 인용]\n공식 자료에서 문장별 원문을 직접 검증하지 않은 경우 저자의 특정 표현을 임의로 인용하지 않았습니다.\n\n[한국어 지정 교재]\n『국제정치경제의 이해』 및 지정된 국제정치경제 참고서의 공개 목차·분류만을 학습 범위의 기준으로 사용했습니다. 한국어 교재 본문을 직접 발췌하지 않았습니다.",
+      "examPoints": [
+        "국제무역의 정치적 협력, 국제제도 강화와 이해집단 간 갈등을 비교하는 사례로 활용한다."
+      ],
+      "relatedIds": [
+        "ir-exam-2025-q1"
+      ],
+      "bookConnections": [
+        "국제정치경제의 이해",
+        "20세기로부터의 유산",
+        "20세기의 유산, 21세기의 진로"
+      ],
+      "verified": true,
+      "verificationStatus": "명시한 학술논문 초록·공식 국제기구 또는 정부 역사자료에서 확인. 저자 원전 본문·지정 한국어 교재 전수대조 미완료",
+      "sources": [
+        {
+          "label": "WTO: Understanding the WTO; GATT/WTO Chronology",
+          "url": "https://www.wto.org/english/theWTo_e/whatis_e/tif_e/fact1_e.htm"
+        }
+      ],
+      "answerGuide": {
+        "status": "수험용 예시 목차(공식 채점기준 아님)",
+        "model": "제도·모형의 전제 → 국가·국내 행위자의 이해 → 인과기제 → 사례 → 평가",
+        "steps": [
+          {
+            "heading": "Ⅰ. 문제의 기준과 기본 개념",
+            "body": "1947년 GATT 서명에서 1995년 WTO 출범까지 무역협력의 규칙과 제도적 틀이 변천하였다."
+          },
+          {
+            "heading": "Ⅱ. 이해관계와 작동 기제",
+            "body": "교역장벽 감축·무역규범 설정→협상 라운드→기구의 제도화 및 분쟁해결이라는 흐름을 검토한다."
+          },
+          {
+            "heading": "Ⅲ. 기출 및 제시문 적용",
+            "body": "국제무역의 정치적 협력, 국제제도 강화와 이해집단 간 갈등을 비교하는 사례로 활용한다."
+          },
+          {
+            "heading": "Ⅳ. 대안 설명·한계",
+            "body": "GATT 서명 연도(1947), 적용·다자무역체제 출범 연도(1948), WTO 출범(1995)을 구별한다."
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "개념·모형의 전제 3점",
+              "작동기제·분배 또는 유인 5점",
+              "문항 사례·한계 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "문제 요구·비교기준 4점",
+              "인과기제 또는 모형 8점",
+              "사례·후생 및 정치적 영향 6점",
+              "한계 2점"
+            ]
+          }
+        ],
+        "notes": "소문항별 요구동사에 맞춰 분량을 조정할 것. 과목 사이에서 경제모형과 정치이론을 혼동하지 않는다."
+      }
+    },
+    {
+      "id": "ipe-energy-oil-1973",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치경제",
+      "subsection": "이론",
+      "theoryArea": "국제경제질서의 역사",
+      "title": "1973년 석유 금수와 에너지의 국제정치경제",
+      "author": "OPEC 아랍 산유국 · 미국 정책당국",
+      "year": 1973,
+      "originalTitle": "Oil Embargo, 1973–1974",
+      "summary": "중동전쟁 이후 아랍 산유국의 석유 금수·감산은 산유국과 소비국의 정치경제적 관계에 큰 변화를 야기하였다.",
+      "keywords": [
+        "국제정치경제",
+        "1973년 석유 금수",
+        "에너지",
+        "국제정치경제"
+      ],
+      "content": "[확인된 자료와 사실]\n미국 국무부 역사국은 1973년 중동전쟁, 미국의 이스라엘 지원, 아랍 OPEC 회원국의 금수·생산 감축, 세계 유가·경제적 파급을 연결하여 설명한다.\n\n[이론적 인과기제·독립적 수험용 설명]\n자원 공급의 집중과 상호의존→정치적 금수·가격 충격→수입국의 안보·경제 정책 조정이라는 기제로 서술한다.\n\n[수험적 한계·반론]\n금수와 원유 가격 상승 전체의 원인을 동일시하지 않고 기존 가격협상·달러 요인 등 복수 원인을 검토한다.\n\n[직접 원문 인용]\n공식 자료에서 문장별 원문을 직접 검증하지 않은 경우 저자의 특정 표현을 임의로 인용하지 않았습니다.\n\n[한국어 지정 교재]\n『국제정치경제의 이해』 및 지정된 국제정치경제 참고서의 공개 목차·분류만을 학습 범위의 기준으로 사용했습니다. 한국어 교재 본문을 직접 발췌하지 않았습니다.",
+      "examPoints": [
+        "자원안보·비대칭 상호의존과 경제제재의 외교정책 효과를 구별한다."
+      ],
+      "relatedIds": [
+        "ir-exam-2022-q2"
+      ],
+      "bookConnections": [
+        "국제정치경제의 이해",
+        "20세기로부터의 유산",
+        "20세기의 유산, 21세기의 진로"
+      ],
+      "verified": true,
+      "verificationStatus": "명시한 학술논문 초록·공식 국제기구 또는 정부 역사자료에서 확인. 저자 원전 본문·지정 한국어 교재 전수대조 미완료",
+      "sources": [
+        {
+          "label": "Oil Embargo, 1973–1974",
+          "url": "https://history.state.gov/milestones/1969-1976/oil-embargo"
+        }
+      ],
+      "answerGuide": {
+        "status": "수험용 예시 목차(공식 채점기준 아님)",
+        "model": "제도·모형의 전제 → 국가·국내 행위자의 이해 → 인과기제 → 사례 → 평가",
+        "steps": [
+          {
+            "heading": "Ⅰ. 문제의 기준과 기본 개념",
+            "body": "중동전쟁 이후 아랍 산유국의 석유 금수·감산은 산유국과 소비국의 정치경제적 관계에 큰 변화를 야기하였다."
+          },
+          {
+            "heading": "Ⅱ. 이해관계와 작동 기제",
+            "body": "자원 공급의 집중과 상호의존→정치적 금수·가격 충격→수입국의 안보·경제 정책 조정이라는 기제로 서술한다."
+          },
+          {
+            "heading": "Ⅲ. 기출 및 제시문 적용",
+            "body": "자원안보·비대칭 상호의존과 경제제재의 외교정책 효과를 구별한다."
+          },
+          {
+            "heading": "Ⅳ. 대안 설명·한계",
+            "body": "금수와 원유 가격 상승 전체의 원인을 동일시하지 않고 기존 가격협상·달러 요인 등 복수 원인을 검토한다."
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "개념·모형의 전제 3점",
+              "작동기제·분배 또는 유인 5점",
+              "문항 사례·한계 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "문제 요구·비교기준 4점",
+              "인과기제 또는 모형 8점",
+              "사례·후생 및 정치적 영향 6점",
+              "한계 2점"
+            ]
+          }
+        ],
+        "notes": "소문항별 요구동사에 맞춰 분량을 조정할 것. 과목 사이에서 경제모형과 정치이론을 혼동하지 않는다."
+      }
+    },
+    {
+      "id": "ipe-domestic-system-chaudoin-2015",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치경제",
+      "subsection": "이론",
+      "theoryArea": "무역정책의 정치경제",
+      "title": "국내정치와 국제체제 변수의 상호작용",
+      "author": "Stephen Chaudoin · Helen V. Milner · Xun Pang",
+      "year": 2015,
+      "originalTitle": "International Systems and Domestic Politics",
+      "summary": "세계화 환경에서 국내정치 변수와 국제체제적 변수가 결합해 국가의 무역정책·대외행동에 영향을 줄 수 있음을 분석한다.",
+      "keywords": [
+        "국제정치경제",
+        "국내정치",
+        "국제체제 변수",
+        "상호작용"
+      ],
+      "content": "[확인된 자료와 사실]\nInternational Organization(2015)은 국내·국제 변수 간 상호작용을 분류하고, 개발도상국의 무역정책과 정치체제에 관한 경험적 분석을 연구사례로 제시한다.\n\n[이론적 인과기제·독립적 수험용 설명]\n분석수준(국내/국제)→상호작용 변수→정책결과 및 반사실적 비교를 분리한다.\n\n[수험적 한계·반론]\n국내정치의 영향이 체제구조를 완전히 대체한다고 보는 오류를 피한다.\n\n[직접 원문 인용]\n공식 자료에서 문장별 원문을 직접 검증하지 않은 경우 저자의 특정 표현을 임의로 인용하지 않았습니다.\n\n[한국어 지정 교재]\n『국제정치경제의 이해』 및 지정된 국제정치경제 참고서의 공개 목차·분류만을 학습 범위의 기준으로 사용했습니다. 한국어 교재 본문을 직접 발췌하지 않았습니다.",
+      "examPoints": [
+        "2025년 무역정책 정치경제 문항의 이익집단·제도·국제환경 설명수준을 통합적으로 검토한다."
+      ],
+      "relatedIds": [
+        "ir-exam-2025-q1"
+      ],
+      "bookConnections": [
+        "국제정치경제의 이해",
+        "20세기로부터의 유산",
+        "20세기의 유산, 21세기의 진로"
+      ],
+      "verified": true,
+      "verificationStatus": "명시한 학술논문 초록·공식 국제기구 또는 정부 역사자료에서 확인. 저자 원전 본문·지정 한국어 교재 전수대조 미완료",
+      "sources": [
+        {
+          "label": "International Systems and Domestic Politics",
+          "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/international-systems-and-domestic-politics-linking-complex-interactions-with-empirical-models-in-international-relations/44F4C102F8DB4B1B82F318503CD52CCC"
+        }
+      ],
+      "answerGuide": {
+        "status": "수험용 예시 목차(공식 채점기준 아님)",
+        "model": "제도·모형의 전제 → 국가·국내 행위자의 이해 → 인과기제 → 사례 → 평가",
+        "steps": [
+          {
+            "heading": "Ⅰ. 문제의 기준과 기본 개념",
+            "body": "세계화 환경에서 국내정치 변수와 국제체제적 변수가 결합해 국가의 무역정책·대외행동에 영향을 줄 수 있음을 분석한다."
+          },
+          {
+            "heading": "Ⅱ. 이해관계와 작동 기제",
+            "body": "분석수준(국내/국제)→상호작용 변수→정책결과 및 반사실적 비교를 분리한다."
+          },
+          {
+            "heading": "Ⅲ. 기출 및 제시문 적용",
+            "body": "2025년 무역정책 정치경제 문항의 이익집단·제도·국제환경 설명수준을 통합적으로 검토한다."
+          },
+          {
+            "heading": "Ⅳ. 대안 설명·한계",
+            "body": "국내정치의 영향이 체제구조를 완전히 대체한다고 보는 오류를 피한다."
+          }
+        ],
+        "pointAllocationExamples": [
+          {
+            "points": 10,
+            "sections": [
+              "개념·모형의 전제 3점",
+              "작동기제·분배 또는 유인 5점",
+              "문항 사례·한계 2점"
+            ]
+          },
+          {
+            "points": 20,
+            "sections": [
+              "문제 요구·비교기준 4점",
+              "인과기제 또는 모형 8점",
+              "사례·후생 및 정치적 영향 6점",
+              "한계 2점"
+            ]
+          }
+        ],
+        "notes": "소문항별 요구동사에 맞춰 분량을 조정할 것. 과목 사이에서 경제모형과 정치이론을 혼동하지 않는다."
+      }
     }
   ],
   "theoryComparisons": [
@@ -24267,6 +25163,66 @@
       "theoryId": "ir-order-coconstitution-tourinho-2021",
       "examId": "ir-exam-2024-q1",
       "connection": "관련 학설과 기출 논점의 수험용 연결; 공식 정답의 학설 지정이 아님"
+    },
+    {
+      "theoryId": "ipe-hegemonic-stability-snidal-1985",
+      "examId": "ir-exam-2022-q2",
+      "connection": "국제정치경제 기출 논점의 연구·사례 배경 연결(공식 정답 지정 아님)"
+    },
+    {
+      "theoryId": "ipe-embedded-liberalism-ruggie-1982",
+      "examId": "ir-exam-2022-q2",
+      "connection": "국제정치경제 기출 논점의 연구·사례 배경 연결(공식 정답 지정 아님)"
+    },
+    {
+      "theoryId": "ipe-embedded-liberalism-ruggie-1982",
+      "examId": "ir-exam-2025-q1",
+      "connection": "국제정치경제 기출 논점의 연구·사례 배경 연결(공식 정답 지정 아님)"
+    },
+    {
+      "theoryId": "ipe-rogowski-trade-coalitions-1989",
+      "examId": "ir-exam-2025-q1",
+      "connection": "국제정치경제 기출 논점의 연구·사례 배경 연결(공식 정답 지정 아님)"
+    },
+    {
+      "theoryId": "ipe-tariff-tax-hansen-1990",
+      "examId": "ir-exam-2025-q1",
+      "connection": "국제정치경제 기출 논점의 연구·사례 배경 연결(공식 정답 지정 아님)"
+    },
+    {
+      "theoryId": "ipe-retaliation-gawande-hansen-1999",
+      "examId": "ir-exam-2025-q1",
+      "connection": "국제정치경제 기출 논점의 연구·사례 배경 연결(공식 정답 지정 아님)"
+    },
+    {
+      "theoryId": "ipe-bretton-woods-1944",
+      "examId": "ir-exam-2022-q2",
+      "connection": "국제정치경제 기출 논점의 연구·사례 배경 연결(공식 정답 지정 아님)"
+    },
+    {
+      "theoryId": "ipe-keynes-white-plans-1944",
+      "examId": "ir-exam-2022-q2",
+      "connection": "국제정치경제 기출 논점의 연구·사례 배경 연결(공식 정답 지정 아님)"
+    },
+    {
+      "theoryId": "ipe-nixon-shock-1971",
+      "examId": "ir-exam-2022-q2",
+      "connection": "국제정치경제 기출 논점의 연구·사례 배경 연결(공식 정답 지정 아님)"
+    },
+    {
+      "theoryId": "ipe-gatt-wto-1947-1995",
+      "examId": "ir-exam-2025-q1",
+      "connection": "국제정치경제 기출 논점의 연구·사례 배경 연결(공식 정답 지정 아님)"
+    },
+    {
+      "theoryId": "ipe-energy-oil-1973",
+      "examId": "ir-exam-2022-q2",
+      "connection": "국제정치경제 기출 논점의 연구·사례 배경 연결(공식 정답 지정 아님)"
+    },
+    {
+      "theoryId": "ipe-domestic-system-chaudoin-2015",
+      "examId": "ir-exam-2025-q1",
+      "connection": "국제정치경제 기출 논점의 연구·사례 배경 연결(공식 정답 지정 아님)"
     }
   ],
   "studyIntegrity": {
