@@ -1,10 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T00:00:00Z",
+  "updatedAt": "2026-12-31T22:26:47Z",
   "items": [
     {
+      "id": "ifans-38f9a4ca3b18eac6",
       "source": "ifans",
-      "sourceName": "외교안보연구소",
+      "sourceName": "국립외교원",
       "title": "국립외교원 「2027 국제정세전망」 발간",
       "summary": "한반도 정세·주요국 정세·지역별 정세·글로벌 이슈와 거버넌스를 다룬 연간 전망 자료. 발간 소개로 연결하며, 연구진 개인 견해와 기관 공식 입장을 구분해야 합니다.",
       "publishedAt": "2026-12-22T00:00:00Z",
@@ -15,12 +16,115 @@
         "국제질서",
         "외교"
       ],
-      "id": "curated-ifans-2026-1",
       "collectedAt": "2026-12-31T00:00:00Z"
     },
     {
+      "id": "sejong-0a06f554df86584c",
+      "source": "sejong",
+      "sourceName": "세종연구소 정책브리프",
+      "title": "[세종정책브리프 2026-34] 2026년 미국 중간선거 이후 트럼프 행정부의 대북정책 전망과 한국의 대응",
+      "summary": "세종연구소 이성윤 연구위원의 정책브리프. 미국 대북정책과 한국의 대응을 다룬 연구.",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "url": "https://www.sejong.org/web/boad/1/egoread.php?bd=3&pg=1&seq=13319",
+      "keywords": [
+        "대북정책",
+        "미국",
+        "한미관계"
+      ],
+      "collectedAt": "2026-12-31T00:00:00Z"
+    },
+    {
+      "id": "sejong-f63fa21ee281d577",
+      "source": "sejong",
+      "sourceName": "세종연구소 정책브리프",
+      "title": "[세종정책브리프 2026-30] 북한 대외정책의 재편과 주요국 관계의 변화: 북중·중러·북미관계와 대남정책을 중심으로",
+      "summary": "",
+      "publishedAt": "2026-11-23T00:00:00Z",
+      "url": "https://www.sejong.org/web/boad/1/egoread.php?bd=3&pg=1&seq=13281",
+      "keywords": [],
+      "collectedAt": "2026-12-31T22:26:47Z"
+    },
+    {
+      "id": "sejong-268e8aab8887aeab",
+      "source": "sejong",
+      "sourceName": "세종연구소 정책브리프",
+      "title": "[세종정책브리프 2026-28] 차기 북·미정상회담에 대한 전략적 고찰: 관련국의 이해관계와 초기 합의의 성립 조건",
+      "summary": "",
+      "publishedAt": "2026-11-02T00:00:00Z",
+      "url": "https://www.sejong.org/web/boad/1/egoread.php?bd=3&pg=1&seq=13214",
+      "keywords": [],
+      "collectedAt": "2026-12-31T22:26:47Z"
+    },
+    {
+      "id": "sejong-12d4dad8bee8c7d1",
+      "source": "sejong",
+      "sourceName": "세종연구소 정책브리프",
+      "title": "[세종정책브리프 2026-27] 미국의 이란전 파병 요구와 한국의 선택",
+      "summary": "",
+      "publishedAt": "2026-10-12T00:00:00Z",
+      "url": "https://www.sejong.org/web/boad/1/egoread.php?bd=3&pg=1&seq=13183",
+      "keywords": [],
+      "collectedAt": "2026-12-31T22:26:47Z"
+    },
+    {
+      "id": "sejong-047de7e180d74a12",
+      "source": "sejong",
+      "sourceName": "세종연구소 정책브리프",
+      "title": "[세종정책브리프 2026-26] 국가 우주안보 전략 수립의 필요성과 과제: 전략의 방향성과 이슈를 중심으로",
+      "summary": "",
+      "publishedAt": "2026-10-02T00:00:00Z",
+      "url": "https://www.sejong.org/web/boad/1/egoread.php?bd=3&pg=1&seq=13172",
+      "keywords": [],
+      "collectedAt": "2026-12-31T22:26:47Z"
+    },
+    {
+      "id": "sejong-a3767756a05c31f9",
+      "source": "sejong",
+      "sourceName": "세종연구소 정책브리프",
+      "title": "[세종정책브리프 2026-25] 중국 반도체 굴기의 현황과 한국의 대응 과제",
+      "summary": "",
+      "publishedAt": "2026-09-14T00:00:00Z",
+      "url": "https://www.sejong.org/web/boad/1/egoread.php?bd=3&pg=1&seq=13141",
+      "keywords": [],
+      "collectedAt": "2026-12-31T22:26:47Z"
+    },
+    {
+      "id": "sejong-03840a3d0e08662c",
+      "source": "sejong",
+      "sourceName": "세종연구소 정책브리프",
+      "title": "[세종정책브리프 2026-24] 미국 중간선거 동향 및 대외정책 변화 가능성",
+      "summary": "",
+      "publishedAt": "2026-08-21T00:00:00Z",
+      "url": "https://www.sejong.org/web/boad/1/egoread.php?bd=3&pg=2&seq=13108",
+      "keywords": [],
+      "collectedAt": "2026-12-31T22:26:47Z"
+    },
+    {
+      "id": "sejong-8172173c469a3571",
+      "source": "sejong",
+      "sourceName": "세종연구소 정책브리프",
+      "title": "[세종정책브리프 2026-23] 제2차 한미일호 확장억제 대화의 정책적 함의: 한국의 승리이론과 동시분쟁을 중심으로",
+      "summary": "",
+      "publishedAt": "2026-08-12T00:00:00Z",
+      "url": "https://www.sejong.org/web/boad/1/egoread.php?bd=3&pg=2&seq=13100",
+      "keywords": [],
+      "collectedAt": "2026-12-31T22:26:47Z"
+    },
+    {
+      "id": "sejong-738f9234424bfab2",
+      "source": "sejong",
+      "sourceName": "세종연구소 정책브리프",
+      "title": "[세종정책브리프 2026-22] 미중 지정학적 경쟁 시대 '끼인 국가' 한국의 지전략 탐색",
+      "summary": "",
+      "publishedAt": "2026-07-03T00:00:00Z",
+      "url": "https://www.sejong.org/web/boad/1/egoread.php?bd=3&pg=2&seq=13030",
+      "keywords": [],
+      "collectedAt": "2026-12-31T22:26:47Z"
+    },
+    {
+      "id": "asan-e478e6024175f4c2",
       "source": "asan",
-      "sourceName": "아산정책연구원",
+      "sourceName": "아산정책연구원 이슈브리프",
       "title": "한국의 드론 안보: 드론 전쟁의 보편화와 우리의 대응",
       "summary": "양욱 연구위원의 아산정책연구원 이슈브리프. 현대전의 드론 운용과 한국 안보전략에 대한 연구.",
       "publishedAt": "2026-05-27T00:00:00Z",
@@ -30,23 +134,62 @@
         "전쟁",
         "안보전략"
       ],
-      "id": "curated-asan-2026-2",
       "collectedAt": "2026-12-31T00:00:00Z"
     },
     {
+      "id": "sejong-8edb7c9e8ef1d71b",
       "source": "sejong",
-      "sourceName": "세종연구소",
-      "title": "[세종정책브리프 2026-34] 2026년 미국 중간선거 이후 트럼프 행정부의 대북정책 전망과 한국의 대응",
-      "summary": "세종연구소 이성윤 연구위원의 정책브리프. 미국 대북정책과 한국의 대응을 다룬 연구.",
-      "publishedAt": "2026-12-14T00:00:00Z",
-      "url": "https://www.sejong.org/web/boad/1/egoread.php?bd=3&itm=&pg=1&seq=13319&txt=",
-      "keywords": [
-        "대북정책",
-        "미국",
-        "한미관계"
-      ],
-      "id": "curated-sejong-2026-3",
-      "collectedAt": "2026-12-31T00:00:00Z"
+      "sourceName": "세종연구소 정책브리프",
+      "title": "[세종정책브리프 2026-21] 이란전쟁을 통해 바라본 중국과 러시아의 對중동 전략 변화 가능성",
+      "summary": "",
+      "publishedAt": "2026-05-13T00:00:00Z",
+      "url": "https://www.sejong.org/web/boad/1/egoread.php?bd=3&pg=2&seq=12937",
+      "keywords": [],
+      "collectedAt": "2026-12-31T22:26:47Z"
+    },
+    {
+      "id": "sejong-7c69a6d9ed6e7dad",
+      "source": "sejong",
+      "sourceName": "세종연구소 정책브리프",
+      "title": "[세종정책브리프 2026-20] 2026년 북한의 대내외 정책 기조와 한국의 대응 방향",
+      "summary": "",
+      "publishedAt": "2026-04-27T00:00:00Z",
+      "url": "https://www.sejong.org/web/boad/1/egoread.php?bd=3&pg=2&seq=12904",
+      "keywords": [],
+      "collectedAt": "2026-12-31T22:26:47Z"
+    },
+    {
+      "id": "sejong-6fdbbd69409fce58",
+      "source": "sejong",
+      "sourceName": "세종연구소 정책브리프",
+      "title": "[세종정책브리프 2026-18] 미·이스라엘 대이란 군사작전의 함의: 전장의 변화와 동맹의 역할",
+      "summary": "",
+      "publishedAt": "2026-04-13T00:00:00Z",
+      "url": "https://www.sejong.org/web/boad/1/egoread.php?bd=3&pg=2&seq=12883",
+      "keywords": [],
+      "collectedAt": "2026-12-31T22:26:47Z"
+    },
+    {
+      "id": "sejong-78fa65510ac5686a",
+      "source": "sejong",
+      "sourceName": "세종연구소 정책브리프",
+      "title": "[세종정책브리프 2026-17] 미국의 원자력법과 한·미 원자력 협력 방향",
+      "summary": "",
+      "publishedAt": "2026-04-10T00:00:00Z",
+      "url": "https://www.sejong.org/web/boad/1/egoread.php?bd=3&pg=2&seq=12871",
+      "keywords": [],
+      "collectedAt": "2026-12-31T22:26:47Z"
+    },
+    {
+      "id": "sejong-0d66bd9a92fc4b9b",
+      "source": "sejong",
+      "sourceName": "세종연구소 정책브리프",
+      "title": "[세종정책브리프 2026-15] 에너지 안보를 위한 \"민수용 농축\" 옵션과 추진전략",
+      "summary": "",
+      "publishedAt": "2026-04-06T00:00:00Z",
+      "url": "https://www.sejong.org/web/boad/1/egoread.php?bd=3&pg=2&seq=12858",
+      "keywords": [],
+      "collectedAt": "2026-12-31T22:26:47Z"
     }
   ]
 }
