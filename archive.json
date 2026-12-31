@@ -11410,7 +11410,35 @@
       "theoryBranch": "구조적 현실주의·권력정치",
       "researchType": "현실주의",
       "citationLine": "Kenneth N. Waltz (1979), Theory of International Politics (1979).",
-      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)"
+      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "케네스 월츠(Kenneth N. Waltz)는 1979년 『Theory of International Politics』에서 국가의 개별적 성향에 관한 설명을 넘어 국제체제의 구조가 반복적인 국가행동의 유형에 미치는 영향을 분석한다. 국제체제는 상위정부가 부재하는 무정부적 질서이며, 국가 간 능력 분포가 체제적 제약을 형성한다. 따라서 특정 국제분쟁의 발생을 이 이론으로 검토하려면 체제 수준의 제약과 개별 정부의 결정요인을 구분해야 한다. 이하에서는 구조적 현실주의의 기본 전제와 설명 기제를 제시하고, 실제 기출 사례에 적용할 때의 설명력과 한계를 살펴본다.",
+        "verifiedBasis": "[원전 및 출판사 확인]\nWaveland Press는 월츠 이론이 특정 국가의 모든 행위를 예언하려는 이론이 아니라 국제정치에서의 일반적 행동 유형을 체제적 수준에서 설명하는 연구라고 소개한다. 무정부성과 능력 분포는 대표적 핵심 변수다.\n\n[답안 주의]\n국가별 지도자의 구체적 의사결정과 체제적 제약을 한 인과수준에 섞지 말 것.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "Kenneth N. Waltz (1979), Theory of International Politics (1979). 단행본·공식 보고서(해당 자료에 따라 확인)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "국제체제의 무정부성과 국가 간 능력 분포를 중심으로 국제정치의 반복적 패턴을 설명하는 체제 수준 접근."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "체제 구조와 상호경쟁이 국가의 행동 선택에 제약을 가한다."
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "개별 지도자의 심리나 특정 정책결정 절차를 직접 설명하는 모형으로 확대하지 않는다."
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "체제 수준 설명과 국가별 외교정책 설명을 혼동하지 말 것."
+        }
+      ]
     },
     {
       "id": "ir-theory-jervis-1978",
@@ -11503,7 +11531,35 @@
       "theoryBranch": "안보딜레마·전략·분쟁",
       "researchType": "현실주의",
       "citationLine": "Robert Jervis (1978), Cooperation under the Security Dilemma (World Politics 30(2), 1978).",
-      "workType": "학술논문 또는 관련 출판물(서지 참조)"
+      "workType": "학술논문 또는 관련 출판물(서지 참조)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "Robert Jervis는 1978년 발표된 『Cooperation under the Security Dilemma (World Politics 30(2), 1978)』에서 한 국가의 안보 증진 정책이 타국의 안보를 약화시킬 수 있으며, 공세·방어의 상대적 우위 및 식별 가능성이 협력 전망에 영향을 준다 이 논의를 서술형 문제에 적용하려면 핵심 개념을 정의한 뒤 설명의 원인과 결과가 연결되는 과정을 명시해야 한다. 특히 상호 군비증강을 단순한 공격의사 증거로 보지 말고 공세·방어 균형과 상대 의도 식별 가능성을 분리해 논증. 이하에서는 해당 연구의 설명 범위와 논증 기제를 검토하고 관련 기출에 활용할 수 있는 쟁점 및 설명의 한계를 논한다.",
+        "verifiedBasis": "아래 원전·학술지 초록과 기존 요약에서 확인된 연구대상 및 수험적 추론을 구분해 재구성했습니다. 실제 저자가 작성한 문장이나 공식 모범답안이 아닙니다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "Robert Jervis (1978), Cooperation under the Security Dilemma (World Politics 30(2), 1978). 학술논문 또는 관련 출판물(서지 참조)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "한 국가의 안보 증진 정책이 타국의 안보를 약화시킬 수 있으며, 공세·방어의 상대적 우위 및 식별 가능성이 협력 전망에 영향을 준다."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "독립변수·작동기제·행위자 동기"
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "반론·범위조건 및 다른 분석수준의 한계"
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "상호 군비증강을 단순한 공격의사 증거로 보지 말고 공세·방어 균형과 상대 의도 식별 가능성을 분리해 논증."
+        }
+      ]
     },
     {
       "id": "ir-theory-wendt-1992",
@@ -11607,7 +11663,35 @@
       "theoryBranch": "정체성·무정부성의 사회적 구성",
       "researchType": "구성주의",
       "citationLine": "Alexander Wendt (1992), Anarchy is what states make of it (International Organization 46(2), 1992).",
-      "workType": "학술논문 또는 관련 출판물(서지 참조)"
+      "workType": "학술논문 또는 관련 출판물(서지 참조)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "알렉산더 웬트(Alexander Wendt)는 1992년 논문 「Anarchy is What States Make of It」에서 국제체제의 무정부성이 국가 관계에 미치는 효과가 상호작용과 정체성의 형성 과정에서 달라질 수 있다는 문제를 제기한다. 국제정치의 경쟁과 협력을 물질적 능력의 분포만으로 설명하는 데 그치지 않고 행위자 간 기대와 인식의 사회적 형성에 주목한다. 이하에서는 이 접근을 월츠의 구조적 현실주의와 비교하고, 국가 간 적대적 관계의 변화에 적용할 수 있는 조건을 분석한다.",
+        "verifiedBasis": "[학술논문 확인 범위]\nWendt의 논문 제목은 ‘Anarchy is what states make of it’이며, 사회적 상호작용·학습을 통해 권력정치의 의미를 설명한다. 무정부상태 자체가 사라진다고 주장하는 것과는 다르다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "Alexander Wendt (1992), Anarchy is what states make of it (International Organization 46(2), 1992). 학술논문 또는 관련 출판물(서지 참조)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "무정부성이 특정 국가관계를 필연적으로 적대적으로 만든다는 해석을 비판하고 상호작용·학습·정체성의 역할을 강조한다."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "상호작용·학습 과정이 정체성·이익의 의미를 구성하고 국가 간 기대를 바꿀 수 있다."
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "상호작용과 정체성의 실제 변화를 입증할 자료 없이 특정 전쟁이나 동맹의 원인을 단정하지 않는다."
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "구조적 현실주의와 대비 시 무정부성 그 자체와 그 사회적 의미를 구별할 것."
+        }
+      ]
     },
     {
       "id": "ir-theory-keohane-1984",
@@ -11713,7 +11797,35 @@
       "theoryBranch": "신자유제도주의·레짐·협력",
       "researchType": "자유주의",
       "citationLine": "Robert O. Keohane (1984), After Hegemony: Cooperation and Discord in the World Political Economy (1984).",
-      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)"
+      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "로버트 코헤인(Robert O. Keohane)은 1984년 『After Hegemony: Cooperation and Discord in the World Political Economy』에서 강대국의 패권적 지위가 약화된 뒤에도 국가 간 협력이 유지될 수 있는 조건을 분석한다. 그의 신자유제도주의적 접근은 무정부적 국제체제에서도 국제레짐과 제도가 협력에 관여할 수 있다는 점에 주목한다. 따라서 AIIB와 같은 국제기구의 형성·유지 문제를 설명할 때 제도적 협력과 세력경쟁이라는 대안적 해석을 구별할 필요가 있다. 이하에서는 코헤인의 협력 논리와 그 범위조건을 논한다.",
+        "verifiedBasis": "[출판사 확인 범위]\nPrinceton University Press의 『After Hegemony』 설명에 따르면 연구 주제는 패권 이후의 협력·갈등과 국제레짐이다. 특정 조직이 반드시 협력만을 위해 설립되었다는 사례별 의도를 입증하는 자료는 아니다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "Robert O. Keohane (1984), After Hegemony: Cooperation and Discord in the World Political Economy (1984). 단행본·공식 보고서(해당 자료에 따라 확인)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "패권국의 지배가 약해져도 국제제도가 국가 간 분권적 협력을 유지하는 데 기여할 가능성을 설명한다."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "국제레짐과 제도가 협력의 구성·지속에 관여하는 조건을 분석한다."
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "국가의 상대적 이득·안보 문제를 부인하거나 모든 제도가 자동으로 협력을 낳는다고 단정하지 않는다."
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "패권안정론과 신자유제도주의를 비교할 때 패권의 지속 여부와 협력의 지속 가능성을 구별할 것."
+        }
+      ]
     },
     {
       "id": "ir-theory-putnam-1988",
@@ -11818,7 +11930,35 @@
       "theoryBranch": "외교정책결정·인지",
       "researchType": "기타·횡단접근",
       "citationLine": "Robert D. Putnam (1988), Diplomacy and domestic politics: the logic of two-level games (International Organization 42(3), 1988).",
-      "workType": "학술논문 또는 관련 출판물(서지 참조)"
+      "workType": "학술논문 또는 관련 출판물(서지 참조)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "로버트 퍼트남(Robert D. Putnam)은 1988년 「Diplomacy and Domestic Politics: The Logic of Two-Level Games」에서 대외 협상과 국내 비준 과정의 상호작용을 통해 국제합의의 성립을 설명한다. 국제적 합의가 이루어졌더라도 국내 정치적 승인 가능 범위가 좁으면 이행 또는 타결이 어려울 수 있다는 점에서, 외교정책의 결과는 두 수준의 협상으로 분석할 필요가 있다. 이하에서는 윈셋의 구조와 국내정치의 제약을 검토하고 구체 협상 사례에 적용한다.",
+        "verifiedBasis": "[학술논문 확인 범위]\n퍼트남(1988)은 대외협상(Level I)과 국내비준(Level II)의 관계를 분석한다. 특정 국가의 윈셋 크기는 사실근거 없이는 추정할 수 없다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "Robert D. Putnam (1988), Diplomacy and domestic politics: the logic of two-level games (International Organization 42(3), 1988). 학술논문 또는 관련 출판물(서지 참조)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "대외 협상과 국내 승인 과정이 결합되어 협상가의 선택과 합의 가능 범위에 영향을 준다는 모형."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "대외 협상가가 국제적 합의안을 조정하는 동시에 국내의 공식·비공식 승인을 고려한다."
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "개별 국가의 윈셋 크기와 정치행위자의 선호는 경험적 정보 없이 확정할 수 없다."
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "국제적 타결과 국내적 수용의 두 층위를 구별하고 비준 제약을 협상조건의 일부로 분석할 것."
+        }
+      ]
     },
     {
       "id": "ir-history-paris-1919",
@@ -12497,7 +12637,35 @@
       "theoryBranch": "분쟁·인간안보·안보화",
       "researchType": "기타·횡단접근",
       "citationLine": "James D. Fearon (1995), Rationalist explanations for war (International Organization 49(3), 1995).",
-      "workType": "학술논문 또는 관련 출판물(서지 참조)"
+      "workType": "학술논문 또는 관련 출판물(서지 참조)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "James D. Fearon는 1995년 발표된 『Rationalist explanations for war (International Organization 49(3), 1995)』에서 전쟁의 비용에도 협상이 실패하는 이유를 사적 정보와 기만 유인, 신뢰할 수 있는 약속의 곤란에서 검토한다 이 논의를 서술형 문제에 적용하려면 핵심 개념을 정의한 뒤 설명의 원인과 결과가 연결되는 과정을 명시해야 한다. 특히 전쟁의 발생을 선호 충돌만으로 설명하지 말고 정보비대칭과 공약 신뢰성 문제를 분석할 것. 이하에서는 해당 연구의 설명 범위와 논증 기제를 검토하고 관련 기출에 활용할 수 있는 쟁점 및 설명의 한계를 논한다.",
+        "verifiedBasis": "아래 원전·학술지 초록과 기존 요약에서 확인된 연구대상 및 수험적 추론을 구분해 재구성했습니다. 실제 저자가 작성한 문장이나 공식 모범답안이 아닙니다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "James D. Fearon (1995), Rationalist explanations for war (International Organization 49(3), 1995). 학술논문 또는 관련 출판물(서지 참조)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "전쟁의 비용에도 협상이 실패하는 이유를 사적 정보와 기만 유인, 신뢰할 수 있는 약속의 곤란에서 검토한다."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "독립변수·작동기제·행위자 동기"
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "반론·범위조건 및 다른 분석수준의 한계"
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "전쟁의 발생을 선호 충돌만으로 설명하지 말고 정보비대칭과 공약 신뢰성 문제를 분석할 것."
+        }
+      ]
     },
     {
       "id": "ir-theory-krasner-1982",
@@ -12590,7 +12758,35 @@
       "theoryBranch": "신자유제도주의·레짐·협력",
       "researchType": "국제레짐 분석(패러다임 간 논쟁)",
       "citationLine": "Stephen D. Krasner (1982), Structural causes and regime consequences: regimes as intervening variables (International Organization 36(2), 1982).",
-      "workType": "학술논문 또는 관련 출판물(서지 참조)"
+      "workType": "학술논문 또는 관련 출판물(서지 참조)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "Stephen D. Krasner는 1982년 발표된 『Structural causes and regime consequences: regimes as intervening variables (International Organization 36(2), 1982)』에서 국제레짐을 특정 쟁점 영역에서 행위자들의 기대를 수렴시키는 원칙·규범·규칙·의사결정절차의 집합으로 다룬다 이 논의를 서술형 문제에 적용하려면 핵심 개념을 정의한 뒤 설명의 원인과 결과가 연결되는 과정을 명시해야 한다. 특히 국제제도의 포괄적 조직 형태와 개별 쟁점 영역의 레짐을 구별할 것. 이하에서는 해당 연구의 설명 범위와 논증 기제를 검토하고 관련 기출에 활용할 수 있는 쟁점 및 설명의 한계를 논한다.",
+        "verifiedBasis": "아래 원전·학술지 초록과 기존 요약에서 확인된 연구대상 및 수험적 추론을 구분해 재구성했습니다. 실제 저자가 작성한 문장이나 공식 모범답안이 아닙니다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "Stephen D. Krasner (1982), Structural causes and regime consequences: regimes as intervening variables (International Organization 36(2), 1982). 학술논문 또는 관련 출판물(서지 참조)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "국제레짐을 특정 쟁점 영역에서 행위자들의 기대를 수렴시키는 원칙·규범·규칙·의사결정절차의 집합으로 다룬다."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "독립변수·작동기제·행위자 동기"
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "반론·범위조건 및 다른 분석수준의 한계"
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "국제제도의 포괄적 조직 형태와 개별 쟁점 영역의 레짐을 구별할 것."
+        }
+      ]
     },
     {
       "id": "ir-ipe-krasner-trade-1976",
@@ -12858,7 +13054,35 @@
       "theoryBranch": "구조적 현실주의·권력정치",
       "researchType": "현실주의",
       "citationLine": "John J. Mearsheimer (2001), The Tragedy of Great Power Politics.",
-      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)"
+      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "존 미어샤이머(John J. Mearsheimer)는 2001년 『The Tragedy of Great Power Politics』에서 무정부적 국제체제의 불확실성 아래 강대국이 왜 상대적 권력의 확대를 추구하는가를 분석한다. 국가의 궁극적 목표가 생존이라고 하더라도 타국의 장래 의도를 확실하게 알 수 없다는 조건은 권력 경쟁의 유인을 낳는다. 이처럼 공격적 현실주의는 강대국의 경쟁을 정책결정자의 호전성만으로 환원하지 않고 체제적 조건과 연결한다. 이하에서는 그 기본 가정·인과기제를 검토하고 자유주의적 질서 설명과의 차이를 논한다.",
+        "verifiedBasis": "[출판사 원전 소개]\n공격적 현실주의는 무정부성, 강대국의 공세적 군사능력, 상대 의도에 관한 불확실성, 생존 추구, 합리적 행위의 기본 전제를 연결한다. 생존이라는 목표가 반드시 현상유지만을 낳는 것은 아니라는 논증이 중심이다.\n\n[비교상 주의]\n국가가 실제로 무력행동을 선택했다는 결과만으로 그 정책을 공격적 현실주의의 경험적 입증이라고 단정하지 않는다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "John J. Mearsheimer (2001), The Tragedy of Great Power Politics. 단행본·공식 보고서(해당 자료에 따라 확인)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "미어샤이머의 공격적 현실주의는 국제체제의 무정부성과 타국 의도에 대한 불확실성 아래 강대국의 생존 추구가 권력 확대 경쟁으로 이어지는 기제를 설명한다."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "상대적 권력 확대 유인"
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "강대국의 모든 정책을 일률적으로 패권추구로 해석하지 않기"
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "무정부성과 상대의도 불확실성이라는 전제에서 권력 확대 유인이 어떻게 도출되는지 논리적으로 설명. 방어적 현실주의와 구별하여 단순 생존 목표와 상대적 힘 극대화 전략을 구별."
+        }
+      ]
     },
     {
       "id": "ir-theory-deudney-ikenberry-1999",
@@ -12959,7 +13183,35 @@
       "theoryBranch": "자유주의 국제질서·구조적 자유주의",
       "researchType": "자유주의",
       "citationLine": "Daniel Deudney · G. John Ikenberry (1999), The nature and sources of liberal international order.",
-      "workType": "학술논문 또는 관련 출판물(서지 참조)"
+      "workType": "학술논문 또는 관련 출판물(서지 참조)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "1999년 대니얼 듀드니(Daniel Deudney)와 G. 존 아이켄베리(G. John Ikenberry)는 공동논문 「The Nature and Sources of Liberal International Order」(Review of International Studies)에서 전후 자유주의 질서의 지속성을 설명한다. 이들은 서방 국가들의 안정적인 협력관계를 물질적 세력균형만으로 충분히 설명하기 어렵다는 문제를 제기하고, 안보적 상호구속, 미국의 침투적 패권, 부분적 주권국으로서의 강대국, 경제적 개방성, 시민적 정체성이라는 다섯 가지 구조적 특징의 결합을 강조한다. 오늘날 자유주의 국제질서가 정치·경제적 도전에 직면한 것은 사실이나, 그러한 변화만으로 제도적 질서의 설명력을 전면 부정할 수 있는지는 별도로 검토해야 한다. 이하에서는 이 공동논문이 제시한 구조적 자유주의의 핵심 요소와 유지 기제를 살펴보고 그 설명 범위를 평가한다.",
+        "verifiedBasis": "[공동논문에 직접 근거]\n이 저작은 아이켄베리 단독 저서가 아니다. 1999년 듀드니·아이켄베리 공동논문은 전후 서구 자유주의 질서를 안보적 상호구속(co-binding security institutions), 미국의 침투적 패권(penetrated American hegemony), 반주권적 또는 부분적 주권 강대국(semi-sovereign great powers), 경제적 개방성(economic openness), 시민적 정체성(civic identity)의 다섯 요소로 설명한다. 다섯 요소의 상호결합과 질서 지속성이 주된 연구대상이다.\n\n[서론의 평가적 연결: 수험생의 추론]\n최근의 국제질서 변화가 이론의 완전한 반증이 되는지는 내·외부 도전의 실제 증거, 질서 회원국 사이의 협력지속 여부, 제도적 구속의 효력에 따라 판단해야 한다. 특정 시점의 ‘현실주의 부상’이 다섯 요소의 모든 효과를 소멸시켰다고 서술하는 것은 논문 초록으로 입증되지 않는다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "Daniel Deudney · G. John Ikenberry (1999), The nature and sources of liberal international order. 학술논문 또는 관련 출판물(서지 참조)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "듀드니와 아이켄베리는 전후 자유주의 국제질서의 지속성을 다섯 가지 맞물린 구조적 특징을 통해 설명한다."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "패권과 제도가 상호 결합되는 질서의 유지 메커니즘"
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "일반적 자유주의 협력이론과 공동논문의 특정 대상·기제를 혼동하지 않기"
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "다섯 가지 자유주의 질서 구성요소를 분명히 구분하여 논증. 패권과 제도가 대립하는 개념이라고 단정하지 말고 패권의 제도화에 관한 논리를 검토."
+        }
+      ]
     },
     {
       "id": "ir-theory-vanevera-offense-defense",
@@ -13065,7 +13317,35 @@
       "theoryBranch": "안보딜레마·전략·분쟁",
       "researchType": "현실주의",
       "citationLine": "Stephen Van Evera (1999), Causes of War: Power and the Roots of Conflict.",
-      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)"
+      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "Stephen Van Evera는 1999년 발표된 『Causes of War: Power and the Roots of Conflict』와 관련된 연구에서 전쟁 위험과 관련해 공세의 유리함에 대한 인식·선제행동 유인·권력 변동·전략적 오판을 검토한다 이 논의를 서술형 문제에 적용하려면 핵심 개념을 정의한 뒤 설명의 원인과 결과가 연결되는 과정을 명시해야 한다. 특히 공세우위가 실제로 존재하는지와 지도자가 공세우위를 믿는지를 구별하고, 위기 불안정성의 원인으로 논증한다. 이하에서는 해당 연구의 설명 범위와 논증 기제를 검토하고 관련 기출에 활용할 수 있는 쟁점 및 설명의 한계를 논한다.",
+        "verifiedBasis": "아래 원전·학술지 초록과 기존 요약에서 확인된 연구대상 및 수험적 추론을 구분해 재구성했습니다. 실제 저자가 작성한 문장이나 공식 모범답안이 아닙니다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "Stephen Van Evera (1999), Causes of War: Power and the Roots of Conflict. 단행본·공식 보고서(해당 자료에 따라 확인)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "전쟁 위험과 관련해 공세의 유리함에 대한 인식·선제행동 유인·권력 변동·전략적 오판을 검토한다."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "독립변수·작동기제·행위자 동기"
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "반론·범위조건 및 다른 분석수준의 한계"
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "공세우위가 실제로 존재하는지와 지도자가 공세우위를 믿는지를 구별하고, 위기 불안정성의 원인으로 논증한다."
+        }
+      ]
     },
     {
       "id": "ir-theory-walt-balance-threat",
@@ -13184,7 +13464,35 @@
       "theoryBranch": "신고전적 현실주의·동맹",
       "researchType": "현실주의",
       "citationLine": "Stephen M. Walt (1987), The Origins of Alliances; Testing Theories of Alliance Formation (1988).",
-      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)"
+      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "Stephen M. Walt는 1987년 발표된 『The Origins of Alliances; Testing Theories of Alliance Formation (1988)』와 관련된 연구에서 동맹 선택을 설명할 때 상대국의 종합적 힘만이 아니라 위협 인식이 중요하다고 본다 이 논의를 서술형 문제에 적용하려면 핵심 개념을 정의한 뒤 설명의 원인과 결과가 연결되는 과정을 명시해야 한다. 특히 세력균형과 위협균형을 구분하고 총체적 힘 이외의 요소가 위협 판단에 관여함을 명시한다. 이하에서는 해당 연구의 설명 범위와 논증 기제를 검토하고 관련 기출에 활용할 수 있는 쟁점 및 설명의 한계를 논한다.",
+        "verifiedBasis": "아래 원전·학술지 초록과 기존 요약에서 확인된 연구대상 및 수험적 추론을 구분해 재구성했습니다. 실제 저자가 작성한 문장이나 공식 모범답안이 아닙니다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "Stephen M. Walt (1987), The Origins of Alliances; Testing Theories of Alliance Formation (1988). 단행본·공식 보고서(해당 자료에 따라 확인)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "동맹 선택을 설명할 때 상대국의 종합적 힘만이 아니라 위협 인식이 중요하다고 본다."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "네 요소가 위협 판단에 작용하고 그 위협에 대한 균형행동이 동맹 선택에 영향을 준다."
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "지리·공세능력·의도를 구분하여 사례별로 확인해야 하며 동맹 선택의 모든 동기를 설명한다는 주장은 피한다."
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "세력균형과 위협균형을 구분하고 총체적 힘 이외의 요소가 위협 판단에 관여함을 명시한다."
+        }
+      ]
     },
     {
       "id": "ir-theory-schweller-underbalancing",
@@ -13283,7 +13591,35 @@
       "theoryBranch": "신고전적 현실주의·동맹",
       "researchType": "현실주의",
       "citationLine": "Randall L. Schweller (2006), Unanswered Threats: Political Constraints on the Balance of Power.",
-      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)"
+      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "Randall L. Schweller는 2006년 발표된 『Unanswered Threats: Political Constraints on the Balance of Power』와 관련된 연구에서 외부 위협에 직면한 국가들이 예상되는 균형 행동을 하지 않는 현상을 국내정치 요인과 연결한다 이 논의를 서술형 문제에 적용하려면 핵심 개념을 정의한 뒤 설명의 원인과 결과가 연결되는 과정을 명시해야 한다. 특히 체제적 위협의 객관적 존재와 국내 자원동원·정책형성의 제약을 분리해 쓰고, 모든 국가의 균형행동을 전제하지 않는다. 이하에서는 해당 연구의 설명 범위와 논증 기제를 검토하고 관련 기출에 활용할 수 있는 쟁점 및 설명의 한계를 논한다.",
+        "verifiedBasis": "아래 원전·학술지 초록과 기존 요약에서 확인된 연구대상 및 수험적 추론을 구분해 재구성했습니다. 실제 저자가 작성한 문장이나 공식 모범답안이 아닙니다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "Randall L. Schweller (2006), Unanswered Threats: Political Constraints on the Balance of Power. 단행본·공식 보고서(해당 자료에 따라 확인)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "외부 위협에 직면한 국가들이 예상되는 균형 행동을 하지 않는 현상을 국내정치 요인과 연결한다."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "독립변수·작동기제·행위자 동기"
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "반론·범위조건 및 다른 분석수준의 한계"
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "체제적 위협의 객관적 존재와 국내 자원동원·정책형성의 제약을 분리해 쓰고, 모든 국가의 균형행동을 전제하지 않는다."
+        }
+      ]
     },
     {
       "id": "ir-theory-oye-cooperation",
@@ -13382,7 +13718,35 @@
       "theoryBranch": "신자유제도주의·레짐·협력",
       "researchType": "자유주의",
       "citationLine": "Kenneth A. Oye (1985), Explaining Cooperation under Anarchy: Hypotheses and Strategies.",
-      "workType": "학술논문 또는 관련 출판물(서지 참조)"
+      "workType": "학술논문 또는 관련 출판물(서지 참조)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "Kenneth A. Oye는 1985년 발표된 『Explaining Cooperation under Anarchy: Hypotheses and Strategies』에서 무정부 상태에서도 보수구조·미래의 그림자·행위자 수 등의 조건에 따라 협력의 발생 가능성이 달라질 수 있다 이 논의를 서술형 문제에 적용하려면 핵심 개념을 정의한 뒤 설명의 원인과 결과가 연결되는 과정을 명시해야 한다. 특히 국제협력은 무정부성 자체의 부재가 아니라 국가 간 전략적 조건의 변화에서도 등장할 수 있음을 논증한다. 이하에서는 해당 연구의 설명 범위와 논증 기제를 검토하고 관련 기출에 활용할 수 있는 쟁점 및 설명의 한계를 논한다.",
+        "verifiedBasis": "아래 원전·학술지 초록과 기존 요약에서 확인된 연구대상 및 수험적 추론을 구분해 재구성했습니다. 실제 저자가 작성한 문장이나 공식 모범답안이 아닙니다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "Kenneth A. Oye (1985), Explaining Cooperation under Anarchy: Hypotheses and Strategies. 학술논문 또는 관련 출판물(서지 참조)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "무정부 상태에서도 보수구조·미래의 그림자·행위자 수 등의 조건에 따라 협력의 발생 가능성이 달라질 수 있다."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "독립변수·작동기제·행위자 동기"
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "반론·범위조건 및 다른 분석수준의 한계"
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "국제협력은 무정부성 자체의 부재가 아니라 국가 간 전략적 조건의 변화에서도 등장할 수 있음을 논증한다."
+        }
+      ]
     },
     {
       "id": "ir-theory-walter-civilwar",
@@ -13486,7 +13850,35 @@
       "theoryBranch": "분쟁·인간안보·안보화",
       "researchType": "기타·횡단접근",
       "citationLine": "Barbara F. Walter (2002), Committing to Peace: The Successful Settlement of Civil Wars.",
-      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)"
+      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "Barbara F. Walter는 2002년 발표된 『Committing to Peace: The Successful Settlement of Civil Wars』와 관련된 연구에서 내전 당사자가 협상 합의를 실제로 이행하도록 만들기 위해서는 신뢰할 수 있는 안전보장과 제3자의 개입이 중요하다 이 논의를 서술형 문제에 적용하려면 핵심 개념을 정의한 뒤 설명의 원인과 결과가 연결되는 과정을 명시해야 한다. 특히 합의 도출과 합의 이행을 구별하고 내전 종결에서 공약문제의 역할을 논증한다. 이하에서는 해당 연구의 설명 범위와 논증 기제를 검토하고 관련 기출에 활용할 수 있는 쟁점 및 설명의 한계를 논한다.",
+        "verifiedBasis": "아래 원전·학술지 초록과 기존 요약에서 확인된 연구대상 및 수험적 추론을 구분해 재구성했습니다. 실제 저자가 작성한 문장이나 공식 모범답안이 아닙니다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "Barbara F. Walter (2002), Committing to Peace: The Successful Settlement of Civil Wars. 단행본·공식 보고서(해당 자료에 따라 확인)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "내전 당사자가 협상 합의를 실제로 이행하도록 만들기 위해서는 신뢰할 수 있는 안전보장과 제3자의 개입이 중요하다."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "독립변수·작동기제·행위자 동기"
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "반론·범위조건 및 다른 분석수준의 한계"
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "합의 도출과 합의 이행을 구별하고 내전 종결에서 공약문제의 역할을 논증한다."
+        }
+      ]
     },
     {
       "id": "ir-theory-allison-three-models",
@@ -13604,7 +13996,35 @@
       "theoryBranch": "외교정책결정·인지",
       "researchType": "기타·횡단접근",
       "citationLine": "Graham Allison · Philip Zelikow (1999), Essence of Decision: Explaining the Cuban Missile Crisis (2nd ed.).",
-      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)"
+      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "Graham Allison · Philip Zelikow는 1999년 발표된 『Essence of Decision: Explaining the Cuban Missile Crisis (2nd ed.)』와 관련된 연구에서 국가의 대외정책결정을 단일한 합리적 선택뿐 아니라 조직의 절차와 정부 내 정치적 상호작용의 관점에서 분석한다 이 논의를 서술형 문제에 적용하려면 핵심 개념을 정의한 뒤 설명의 원인과 결과가 연결되는 과정을 명시해야 한다. 특히 같은 역사적 결정에 대해 세 모형이 어떤 질문을 던지는지 구분하고, 설명 수준을 혼용하지 않는다. 이하에서는 해당 연구의 설명 범위와 논증 기제를 검토하고 관련 기출에 활용할 수 있는 쟁점 및 설명의 한계를 논한다.",
+        "verifiedBasis": "아래 원전·학술지 초록과 기존 요약에서 확인된 연구대상 및 수험적 추론을 구분해 재구성했습니다. 실제 저자가 작성한 문장이나 공식 모범답안이 아닙니다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "Graham Allison · Philip Zelikow (1999), Essence of Decision: Explaining the Cuban Missile Crisis (2nd ed.). 단행본·공식 보고서(해당 자료에 따라 확인)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "국가의 대외정책결정을 단일한 합리적 선택뿐 아니라 조직의 절차와 정부 내 정치적 상호작용의 관점에서 분석한다."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "합리적 행위자 모형, 조직행태 모형, 정부정치 모형의 설명 수준을 분리한다."
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "세 모형의 범위·예측을 특정 역사사례에 기계적으로 대입하거나 실제 결정 경과의 증거를 생략하지 않는다."
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "같은 역사적 결정에 대해 세 모형이 어떤 질문을 던지는지 구분하고, 설명 수준을 혼용하지 않는다."
+        }
+      ]
     },
     {
       "id": "ir-theory-axelrod-cooperation",
@@ -13705,7 +14125,35 @@
       "theoryBranch": "신자유제도주의·레짐·협력",
       "researchType": "자유주의",
       "citationLine": "Robert Axelrod (1981), The Emergence of Cooperation among Egoists.",
-      "workType": "학술논문 또는 관련 출판물(서지 참조)"
+      "workType": "학술논문 또는 관련 출판물(서지 참조)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "Robert Axelrod는 1981년 발표된 『The Emergence of Cooperation among Egoists』에서 중앙권위 없이 반복적으로 상호작용하는 행위자들 사이에서 상호주의적 협력이 생겨날 수 있는 조건을 분석한다 이 논의를 서술형 문제에 적용하려면 핵심 개념을 정의한 뒤 설명의 원인과 결과가 연결되는 과정을 명시해야 한다. 특히 일회 게임과 반복 게임을 분리하고 미래의 관계가 협력 유인에 미치는 영향을 논증한다. 이하에서는 해당 연구의 설명 범위와 논증 기제를 검토하고 관련 기출에 활용할 수 있는 쟁점 및 설명의 한계를 논한다.",
+        "verifiedBasis": "아래 원전·학술지 초록과 기존 요약에서 확인된 연구대상 및 수험적 추론을 구분해 재구성했습니다. 실제 저자가 작성한 문장이나 공식 모범답안이 아닙니다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "Robert Axelrod (1981), The Emergence of Cooperation among Egoists. 학술논문 또는 관련 출판물(서지 참조)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "중앙권위 없이 반복적으로 상호작용하는 행위자들 사이에서 상호주의적 협력이 생겨날 수 있는 조건을 분석한다."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "독립변수·작동기제·행위자 동기"
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "반론·범위조건 및 다른 분석수준의 한계"
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "일회 게임과 반복 게임을 분리하고 미래의 관계가 협력 유인에 미치는 영향을 논증한다."
+        }
+      ]
     },
     {
       "id": "ir-theory-power-transition",
@@ -13806,7 +14254,35 @@
       "theoryBranch": "신고전적 현실주의·동맹",
       "researchType": "현실주의",
       "citationLine": "A. F. K. Organski · Jacek Kugler (1980), The War Ledger; Politics Among Nations (Organski).",
-      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)"
+      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "A. F. K. Organski · Jacek Kugler는 1980년 발표된 『The War Ledger; Politics Among Nations (Organski)』와 관련된 연구에서 국제체제에서 우세국과 상승국의 힘 격차 축소가 전쟁 위험 분석의 중요한 변수라는 관점. 이 논의를 서술형 문제에 적용하려면 핵심 개념을 정의한 뒤 설명의 원인과 결과가 연결되는 과정을 명시해야 한다. 특히 세력균형론에서의 균형 안정 논리와 세력전이론에서의 힘의 근접성·지배질서 도전 조건을 구별한다. 전쟁을 필연적으로 예측하는 주장으로 단정하지 않는다. 이하에서는 해당 연구의 설명 범위와 논증 기제를 검토하고 관련 기출에 활용할 수 있는 쟁점 및 설명의 한계를 논한다.",
+        "verifiedBasis": "아래 원전·학술지 초록과 기존 요약에서 확인된 연구대상 및 수험적 추론을 구분해 재구성했습니다. 실제 저자가 작성한 문장이나 공식 모범답안이 아닙니다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "A. F. K. Organski · Jacek Kugler (1980), The War Ledger; Politics Among Nations (Organski). 단행본·공식 보고서(해당 자료에 따라 확인)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "국제체제에서 우세국과 상승국의 힘 격차 축소가 전쟁 위험 분석의 중요한 변수라는 관점."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "독립변수·작동기제·행위자 동기"
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "반론·범위조건 및 다른 분석수준의 한계"
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "세력균형론에서의 균형 안정 논리와 세력전이론에서의 힘의 근접성·지배질서 도전 조건을 구별한다. 전쟁을 필연적으로 예측하는 주장으로 단정하지 않는다."
+        }
+      ]
     },
     {
       "id": "ir-theory-ipe-three-perspectives",
@@ -15968,7 +16444,35 @@
       "theoryBranch": "외교정책결정·인지",
       "researchType": "기타·횡단접근",
       "citationLine": "Daniel Kahneman · Amos Tversky (1979), Prospect Theory: An Analysis of Decision under Risk.",
-      "workType": "학술논문 또는 관련 출판물(서지 참조)"
+      "workType": "학술논문 또는 관련 출판물(서지 참조)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "Daniel Kahneman · Amos Tversky는 1979년 발표된 『Prospect Theory: An Analysis of Decision under Risk』에서 이익·손실에 대한 준거점 의존성과 이익 영역의 위험회피·손실 영역의 위험추구 경향을 분석하는 행동적 의사결정 이론. 이 논의를 서술형 문제에 적용하려면 핵심 개념을 정의한 뒤 설명의 원인과 결과가 연결되는 과정을 명시해야 한다. 특히 준거점→손실/이익 영역 인식→위험태도→정책 선택 순서로 논증 관찰된 강경 정책만으로 손실 영역 진입과 위험추구를 역추론하지 않기 이하에서는 해당 연구의 설명 범위와 논증 기제를 검토하고 관련 기출에 활용할 수 있는 쟁점 및 설명의 한계를 논한다.",
+        "verifiedBasis": "아래 원전·학술지 초록과 기존 요약에서 확인된 연구대상 및 수험적 추론을 구분해 재구성했습니다. 실제 저자가 작성한 문장이나 공식 모범답안이 아닙니다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "Daniel Kahneman · Amos Tversky (1979), Prospect Theory: An Analysis of Decision under Risk. 학술논문 또는 관련 출판물(서지 참조)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "이익·손실에 대한 준거점 의존성과 이익 영역의 위험회피·손실 영역의 위험추구 경향을 분석하는 행동적 의사결정 이론."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "손실 인식→위험추구 유인의 가능성"
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "정책 결정자가 실제로 손실 영역에 있었다는 자료 없이 단정하지 않기"
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "준거점→손실/이익 영역 인식→위험태도→정책 선택 순서로 논증 관찰된 강경 정책만으로 손실 영역 진입과 위험추구를 역추론하지 않기"
+        }
+      ]
     },
     {
       "id": "ir-theory-mearsheimer-walt-offshore-2016",
@@ -16069,7 +16573,35 @@
       "theoryBranch": "안보딜레마·전략·분쟁",
       "researchType": "현실주의",
       "citationLine": "John J. Mearsheimer · Stephen M. Walt (2016), The Case for Offshore Balancing: A Superior U.S. Grand Strategy.",
-      "workType": "학술논문 또는 관련 출판물(서지 참조)"
+      "workType": "학술논문 또는 관련 출판물(서지 참조)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "John J. Mearsheimer · Stephen M. Walt는 2016년 발표된 『The Case for Offshore Balancing: A Superior U.S. Grand Strategy』에서 미어샤이머와 왈트가 제안한 미국 대전략으로, 역내 강대국을 1차 균형 담당자로 활용하고 특정 지역에서 패권국이 부상할 위험이 커질 경우 직접 개입을 고려한다 이 논의를 서술형 문제에 적용하려면 핵심 개념을 정의한 뒤 설명의 원인과 결과가 연결되는 과정을 명시해야 한다. 특히 전략 목표→주요 지역→역내 균형 유인→개입 조건→강점·한계 순서 미국의 대외개입 축소와 고립주의를 동의어로 쓰지 않음 이하에서는 해당 연구의 설명 범위와 논증 기제를 검토하고 관련 기출에 활용할 수 있는 쟁점 및 설명의 한계를 논한다.",
+        "verifiedBasis": "아래 원전·학술지 초록과 기존 요약에서 확인된 연구대상 및 수험적 추론을 구분해 재구성했습니다. 실제 저자가 작성한 문장이나 공식 모범답안이 아닙니다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "John J. Mearsheimer · Stephen M. Walt (2016), The Case for Offshore Balancing: A Superior U.S. Grand Strategy. 학술논문 또는 관련 출판물(서지 참조)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "미어샤이머와 왈트가 제안한 미국 대전략으로, 역내 강대국을 1차 균형 담당자로 활용하고 특정 지역에서 패권국이 부상할 위험이 커질 경우 직접 개입을 고려한다."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "역내 균형 동원과 예외적 개입 조건"
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "고립주의와의 구별 및 개입조건의 현실적 문제"
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "전략 목표→주요 지역→역내 균형 유인→개입 조건→강점·한계 순서 미국의 대외개입 축소와 고립주의를 동의어로 쓰지 않음"
+        }
+      ]
     },
     {
       "id": "ir-theory-carr-harmony-1939",
@@ -16168,7 +16700,35 @@
       "theoryBranch": "고전적 현실주의",
       "researchType": "현실주의",
       "citationLine": "E. H. Carr (1939), The Twenty Years' Crisis, 1919–1939.",
-      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)"
+      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "E. H. Carr는 1939년 발표된 『The Twenty Years' Crisis, 1919–1939』와 관련된 연구에서 카는 전간기 국제정치의 이상주의적 가정과 현실적 권력관계의 괴리를 검토한다. ‘이익의 조화’ 비판은 기존 질서와 권력의 역할을 함께 검토할 때 이해할 수 있다 이 논의를 서술형 문제에 적용하려면 핵심 개념을 정의한 뒤 설명의 원인과 결과가 연결되는 과정을 명시해야 한다. 특히 이익의 조화 정의를 제시하되 직접 원문 문구는 검증 전까지 인용하지 않음 이상주의적 명제의 설명과 현실주의적 비판을 분리 이하에서는 해당 연구의 설명 범위와 논증 기제를 검토하고 관련 기출에 활용할 수 있는 쟁점 및 설명의 한계를 논한다.",
+        "verifiedBasis": "아래 원전·학술지 초록과 기존 요약에서 확인된 연구대상 및 수험적 추론을 구분해 재구성했습니다. 실제 저자가 작성한 문장이나 공식 모범답안이 아닙니다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "E. H. Carr (1939), The Twenty Years' Crisis, 1919–1939. 단행본·공식 보고서(해당 자료에 따라 확인)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "카는 전간기 국제정치의 이상주의적 가정과 현실적 권력관계의 괴리를 검토한다. ‘이익의 조화’ 비판은 기존 질서와 권력의 역할을 함께 검토할 때 이해할 수 있다."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "권력분포와 이해관계의 불평등을 검토"
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "유추와 실제 시대별 인과관계를 혼동하지 않기"
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "이익의 조화 정의를 제시하되 직접 원문 문구는 검증 전까지 인용하지 않음 이상주의적 명제의 설명과 현실주의적 비판을 분리"
+        }
+      ]
     },
     {
       "id": "ir-exam-2023-q1",
@@ -16748,7 +17308,35 @@
       "theoryBranch": "분쟁·인간안보·안보화",
       "researchType": "기타·횡단접근",
       "citationLine": "UNDP (1994), Human Development Report 1994: New Dimensions of Human Security.",
-      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)"
+      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "UNDP는 1994년 발표된 『Human Development Report 1994: New Dimensions of Human Security』와 관련된 연구에서 UNDP의 1994년 인간개발보고서는 영토·무력 중심의 안보에 더해 사람과 지속가능한 인간개발을 중심으로 안보를 재구성할 것을 제안한다 이 논의를 서술형 문제에 적용하려면 핵심 개념을 정의한 뒤 설명의 원인과 결과가 연결되는 과정을 명시해야 한다. 특히 국가안보와 인간안보의 분석 대상 및 정책수단을 비교하고, 분쟁·빈곤의 상호작용을 별개의 인과경로로 설명. 이하에서는 해당 연구의 설명 범위와 논증 기제를 검토하고 관련 기출에 활용할 수 있는 쟁점 및 설명의 한계를 논한다.",
+        "verifiedBasis": "아래 원전·학술지 초록과 기존 요약에서 확인된 연구대상 및 수험적 추론을 구분해 재구성했습니다. 실제 저자가 작성한 문장이나 공식 모범답안이 아닙니다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "UNDP (1994), Human Development Report 1994: New Dimensions of Human Security. 단행본·공식 보고서(해당 자료에 따라 확인)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "UNDP의 1994년 인간개발보고서는 영토·무력 중심의 안보에 더해 사람과 지속가능한 인간개발을 중심으로 안보를 재구성할 것을 제안한다."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "국가안보와 인간안보의 분석 대상 및 정책수단을 비교하고, 분쟁·빈곤의 상호작용을 별개의 인과경로로 설명."
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "원전에서 검증된 일반 명제와 특정 현실 사례의 인과적 추론을 반드시 구분한다."
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "국가안보와 인간안보의 분석 대상 및 정책수단을 비교하고, 분쟁·빈곤의 상호작용을 별개의 인과경로로 설명."
+        }
+      ]
     },
     {
       "id": "ir-theory-copenhagen-securitization-1998",
@@ -16824,7 +17412,35 @@
       "theoryBranch": "분쟁·인간안보·안보화",
       "researchType": "기타·횡단접근",
       "citationLine": "Barry Buzan · Ole Wæver · Jaap de Wilde (1998), Security: A New Framework for Analysis.",
-      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)"
+      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "Barry Buzan · Ole Wæver · Jaap de Wilde는 1998년 발표된 『Security: A New Framework for Analysis』와 관련된 연구에서 코펜하겐 학파는 정치적 의제의 '안보화'를 일반적인 정치화와 구별하는 구성주의적 분석 방법을 제공한다 이 논의를 서술형 문제에 적용하려면 핵심 개념을 정의한 뒤 설명의 원인과 결과가 연결되는 과정을 명시해야 한다. 특히 안보화의 일반적 구조를 제시하고, 난민의 실제 위험성과 사회적으로 구성된 위협 담론을 혼동하지 않음. 이하에서는 해당 연구의 설명 범위와 논증 기제를 검토하고 관련 기출에 활용할 수 있는 쟁점 및 설명의 한계를 논한다.",
+        "verifiedBasis": "아래 원전·학술지 초록과 기존 요약에서 확인된 연구대상 및 수험적 추론을 구분해 재구성했습니다. 실제 저자가 작성한 문장이나 공식 모범답안이 아닙니다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "Barry Buzan · Ole Wæver · Jaap de Wilde (1998), Security: A New Framework for Analysis. 단행본·공식 보고서(해당 자료에 따라 확인)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "코펜하겐 학파는 정치적 의제의 '안보화'를 일반적인 정치화와 구별하는 구성주의적 분석 방법을 제공한다."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "안보화의 일반적 구조를 제시하고, 난민의 실제 위험성과 사회적으로 구성된 위협 담론을 혼동하지 않음."
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "원전에서 검증된 일반 명제와 특정 현실 사례의 인과적 추론을 반드시 구분한다."
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "안보화의 일반적 구조를 제시하고, 난민의 실제 위험성과 사회적으로 구성된 위협 담론을 혼동하지 않음."
+        }
+      ]
     },
     {
       "id": "ir-theory-jervis-perception-1976",
@@ -16909,7 +17525,35 @@
       "theoryBranch": "외교정책결정·인지",
       "researchType": "기타·횡단접근",
       "citationLine": "Robert Jervis (1976), Perception and Misperception in International Politics.",
-      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)"
+      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "Robert Jervis는 1976년 발표된 『Perception and Misperception in International Politics』와 관련된 연구에서 국제정치 행위자의 인지와 잘못된 인식이 정보 처리 및 외교적 판단에 미치는 영향을 분석한다 이 논의를 서술형 문제에 적용하려면 핵심 개념을 정의한 뒤 설명의 원인과 결과가 연결되는 과정을 명시해야 한다. 특히 분석수준을 개인·인지 수준으로 명확히 한 뒤 사전신념→정보처리→위협평가→결정 순서로 논증 상대국 지도자의 의도를 개인적 심리의 확정된 사실처럼 추측하지 않음 이하에서는 해당 연구의 설명 범위와 논증 기제를 검토하고 관련 기출에 활용할 수 있는 쟁점 및 설명의 한계를 논한다.",
+        "verifiedBasis": "아래 원전·학술지 초록과 기존 요약에서 확인된 연구대상 및 수험적 추론을 구분해 재구성했습니다. 실제 저자가 작성한 문장이나 공식 모범답안이 아닙니다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "Robert Jervis (1976), Perception and Misperception in International Politics. 단행본·공식 보고서(해당 자료에 따라 확인)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "국제정치 행위자의 인지와 잘못된 인식이 정보 처리 및 외교적 판단에 미치는 영향을 분석한다."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "사전 신념·기존 이미지 → 신호의 선택적 해석 또는 오인 가능성 → 위협 평가와 정책대안 선호에 미치는 영향을 연결한다."
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "국제체제의 능력 분포·조직 절차·국내정치 요인 등 다른 설명 수준을 별도로 비교한다."
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "분석수준을 개인·인지 수준으로 명확히 한 뒤 사전신념→정보처리→위협평가→결정 순서로 논증 상대국 지도자의 의도를 개인적 심리의 확정된 사실처럼 추측하지 않음"
+        }
+      ]
     },
     {
       "id": "ir-exam-2020-q1",
@@ -23148,7 +23792,35 @@
       "theoryBranch": "민주평화·상호의존",
       "researchType": "자유주의",
       "citationLine": "John R. Oneal · Bruce Russett (1999), The Kantian Peace: The Pacific Benefits of Democracy, Interdependence, and International Organizations, 1885–1992.",
-      "workType": "학술논문 또는 관련 출판물(서지 참조)"
+      "workType": "학술논문 또는 관련 출판물(서지 참조)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "John R. Oneal · Bruce Russett는 1999년 발표된 『The Kantian Peace: The Pacific Benefits of Democracy, Interdependence, and International Organizations, 1885–1992』에서 민주주의, 상호의존, 국제기구가 국가 간 군사분쟁의 가능성과 연결되는 경로를 경험적으로 검토한다 이 논의를 서술형 문제에 적용하려면 핵심 개념을 정의한 뒤 설명의 원인과 결과가 연결되는 과정을 명시해야 한다. 특히 2023년 현실주의와 제도적 평화론 비교에서 민주평화의 경험적 주장·대안기제를 적고 러시아-우크라이나에 기계적으로 적용하지 않는다. 이하에서는 해당 연구의 설명 범위와 논증 기제를 검토하고 관련 기출에 활용할 수 있는 쟁점 및 설명의 한계를 논한다.",
+        "verifiedBasis": "아래 원전·학술지 초록과 기존 요약에서 확인된 연구대상 및 수험적 추론을 구분해 재구성했습니다. 실제 저자가 작성한 문장이나 공식 모범답안이 아닙니다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "John R. Oneal · Bruce Russett (1999), The Kantian Peace: The Pacific Benefits of Democracy, Interdependence, and International Organizations, 1885–1992. 학술논문 또는 관련 출판물(서지 참조)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "민주주의, 상호의존, 국제기구가 국가 간 군사분쟁의 가능성과 연결되는 경로를 경험적으로 검토한다."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "세 요소를 구별해 양국 관계의 제도적·경제적·정치적 유인과 연결해 해석한다. 이것을 모든 민주국가가 전쟁을 하지 않는다는 결정론으로 확대하지 않는다."
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "관찰된 통계관계와 특정 전쟁의 인과판단은 구별해야 한다."
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "2023년 현실주의와 제도적 평화론 비교에서 민주평화의 경험적 주장·대안기제를 적고 러시아-우크라이나에 기계적으로 적용하지 않는다."
+        }
+      ]
     },
     {
       "id": "ir-norm-lifecycle-finnemore-sikkink-1998",
@@ -23232,7 +23904,35 @@
       "theoryBranch": "규범확산·주권·국제질서",
       "researchType": "구성주의",
       "citationLine": "Martha Finnemore · Kathryn Sikkink (1998), International Norm Dynamics and Political Change.",
-      "workType": "학술논문 또는 관련 출판물(서지 참조)"
+      "workType": "학술논문 또는 관련 출판물(서지 참조)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "Martha Finnemore · Kathryn Sikkink는 1998년 발표된 『International Norm Dynamics and Political Change』에서 국제규범의 출현·확산·내면화라는 단계적 변화의 가능성을 설명한다 이 논의를 서술형 문제에 적용하려면 핵심 개념을 정의한 뒤 설명의 원인과 결과가 연결되는 과정을 명시해야 한다. 특히 구성주의 답안에서는 물질적 권력뿐 아니라 정당성·정체성·규범의 형성 과정을 구분하여 제시한다. 이하에서는 해당 연구의 설명 범위와 논증 기제를 검토하고 관련 기출에 활용할 수 있는 쟁점 및 설명의 한계를 논한다.",
+        "verifiedBasis": "아래 원전·학술지 초록과 기존 요약에서 확인된 연구대상 및 수험적 추론을 구분해 재구성했습니다. 실제 저자가 작성한 문장이나 공식 모범답안이 아닙니다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "Martha Finnemore · Kathryn Sikkink (1998), International Norm Dynamics and Political Change. 학술논문 또는 관련 출판물(서지 참조)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "국제규범의 출현·확산·내면화라는 단계적 변화의 가능성을 설명한다."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "규범 기업가의 제안, 다른 행위자의 수용, 관행화의 과정을 확인하고 시기별 변화를 논증한다."
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "세 단계의 실제 존재 여부는 사안별 자료 확인이 필요하며 규범이 항상 같은 순서·속도로 확산된다고 단정하지 않는다."
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "구성주의 답안에서는 물질적 권력뿐 아니라 정당성·정체성·규범의 형성 과정을 구분하여 제시한다."
+        }
+      ]
     },
     {
       "id": "ir-audience-cost-fearon-1994",
@@ -23315,7 +24015,35 @@
       "theoryBranch": "외교정책결정·인지",
       "researchType": "기타·횡단접근",
       "citationLine": "James D. Fearon (1994), Domestic Political Audiences and the Escalation of International Disputes.",
-      "workType": "학술논문 또는 관련 출판물(서지 참조)"
+      "workType": "학술논문 또는 관련 출판물(서지 참조)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "James D. Fearon는 1994년 발표된 『Domestic Political Audiences and the Escalation of International Disputes』에서 국제위기에서 공개적 위협 이후 후퇴할 경우의 국내 정치적 비용이 대외신호의 신뢰성에 미치는 영향을 모형화한다 이 논의를 서술형 문제에 적용하려면 핵심 개념을 정의한 뒤 설명의 원인과 결과가 연결되는 과정을 명시해야 한다. 특히 동맹 신뢰성이나 위기관리에서 군사능력과 신호의 신뢰성을 구별한다. 이하에서는 해당 연구의 설명 범위와 논증 기제를 검토하고 관련 기출에 활용할 수 있는 쟁점 및 설명의 한계를 논한다.",
+        "verifiedBasis": "아래 원전·학술지 초록과 기존 요약에서 확인된 연구대상 및 수험적 추론을 구분해 재구성했습니다. 실제 저자가 작성한 문장이나 공식 모범답안이 아닙니다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "James D. Fearon (1994), Domestic Political Audiences and the Escalation of International Disputes. 학술논문 또는 관련 출판물(서지 참조)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "국제위기에서 공개적 위협 이후 후퇴할 경우의 국내 정치적 비용이 대외신호의 신뢰성에 미치는 영향을 모형화한다."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "대외 신호의 공개성→후퇴의 국내비용→상대국의 결의에 관한 정보·협상전략으로 연결한다."
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "청중비용의 크기가 모든 민주국가에서 동일하다는 주장은 입증되지 않았으며, 실제 국내 정치제도·책임구조를 확인해야 한다."
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "동맹 신뢰성이나 위기관리에서 군사능력과 신호의 신뢰성을 구별한다."
+        }
+      ]
     },
     {
       "id": "ir-autocratic-audience-weeks-2008",
@@ -23398,7 +24126,35 @@
       "theoryBranch": "외교정책결정·인지",
       "researchType": "기타·횡단접근",
       "citationLine": "Jessica L. Weeks (2008), Autocratic Audience Costs: Regime Type and Signaling Resolve.",
-      "workType": "학술논문 또는 관련 출판물(서지 참조)"
+      "workType": "학술논문 또는 관련 출판물(서지 참조)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "Jessica L. Weeks는 2008년 발표된 『Autocratic Audience Costs: Regime Type and Signaling Resolve』에서 청중비용이 민주주의에만 존재한다는 단순한 설명을 비판하고 권위주의 체제 내부의 책임성에 주목한다 이 논의를 서술형 문제에 적용하려면 핵심 개념을 정의한 뒤 설명의 원인과 결과가 연결되는 과정을 명시해야 한다. 특히 피어런의 전통적 청중비용 모형을 비판·보완할 때 구조적 조건의 이질성을 보여준다. 이하에서는 해당 연구의 설명 범위와 논증 기제를 검토하고 관련 기출에 활용할 수 있는 쟁점 및 설명의 한계를 논한다.",
+        "verifiedBasis": "아래 원전·학술지 초록과 기존 요약에서 확인된 연구대상 및 수험적 추론을 구분해 재구성했습니다. 실제 저자가 작성한 문장이나 공식 모범답안이 아닙니다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "Jessica L. Weeks (2008), Autocratic Audience Costs: Regime Type and Signaling Resolve. 학술논문 또는 관련 출판물(서지 참조)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "청중비용이 민주주의에만 존재한다는 단순한 설명을 비판하고 권위주의 체제 내부의 책임성에 주목한다."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "정권 형태라는 이분법 대신 실제 국내 책임성의 존재와 대외 신호의 신뢰성 연결을 검토한다."
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "비민주국가 모두가 같은 정치적 책임 구조를 갖는다고 단정할 수 없다."
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "피어런의 전통적 청중비용 모형을 비판·보완할 때 구조적 조건의 이질성을 보여준다."
+        }
+      ]
     },
     {
       "id": "ir-relative-gains-snidal-1991",
@@ -23482,7 +24238,35 @@
       "theoryBranch": "구조적 현실주의·권력정치",
       "researchType": "현실주의",
       "citationLine": "Duncan Snidal (1991), Relative Gains and the Pattern of International Cooperation.",
-      "workType": "학술논문 또는 관련 출판물(서지 참조)"
+      "workType": "학술논문 또는 관련 출판물(서지 참조)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "Duncan Snidal는 1991년 발표된 『Relative Gains and the Pattern of International Cooperation』에서 상대적 이득에 대한 우려가 국제협력을 언제 저해하는지 행위자 수·게임구조에 따라 분석한다 이 논의를 서술형 문제에 적용하려면 핵심 개념을 정의한 뒤 설명의 원인과 결과가 연결되는 과정을 명시해야 한다. 특히 2025년 AIIB 문항에서 미국의 상대적 영향력 우려라는 추론을 국제제도 형성 논거와 대조하는 데 활용한다. 이하에서는 해당 연구의 설명 범위와 논증 기제를 검토하고 관련 기출에 활용할 수 있는 쟁점 및 설명의 한계를 논한다.",
+        "verifiedBasis": "아래 원전·학술지 초록과 기존 요약에서 확인된 연구대상 및 수험적 추론을 구분해 재구성했습니다. 실제 저자가 작성한 문장이나 공식 모범답안이 아닙니다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "Duncan Snidal (1991), Relative Gains and the Pattern of International Cooperation. 학술논문 또는 관련 출판물(서지 참조)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "상대적 이득에 대한 우려가 국제협력을 언제 저해하는지 행위자 수·게임구조에 따라 분석한다."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "상대적 이득 우려→협력 기대이익 비교→게임구조·참여자수의 조건부 효과를 구분한다."
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "현실주의는 언제나 협력이 불가능하다는 과도한 결론을 피한다."
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "2025년 AIIB 문항에서 미국의 상대적 영향력 우려라는 추론을 국제제도 형성 논거와 대조하는 데 활용한다."
+        }
+      ]
     },
     {
       "id": "ir-bargaining-fearon-1998",
@@ -23567,7 +24351,35 @@
       "theoryBranch": "신자유제도주의·레짐·협력",
       "researchType": "자유주의",
       "citationLine": "James D. Fearon (1998), Bargaining, Enforcement, and International Cooperation.",
-      "workType": "학술논문 또는 관련 출판물(서지 참조)"
+      "workType": "학술논문 또는 관련 출판물(서지 참조)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "James D. Fearon는 1998년 발표된 『Bargaining, Enforcement, and International Cooperation』에서 협정 체결 이전의 조건 협상과 체결 이후 이행 문제는 구별되며 서로 영향을 주고받을 수 있다 이 논의를 서술형 문제에 적용하려면 핵심 개념을 정의한 뒤 설명의 원인과 결과가 연결되는 과정을 명시해야 한다. 특히 협력 논술에서 협정의 성립·집행을 동일시하지 않는 문단을 추가할 수 있다. 이하에서는 해당 연구의 설명 범위와 논증 기제를 검토하고 관련 기출에 활용할 수 있는 쟁점 및 설명의 한계를 논한다.",
+        "verifiedBasis": "아래 원전·학술지 초록과 기존 요약에서 확인된 연구대상 및 수험적 추론을 구분해 재구성했습니다. 실제 저자가 작성한 문장이나 공식 모범답안이 아닙니다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "James D. Fearon (1998), Bargaining, Enforcement, and International Cooperation. 학술논문 또는 관련 출판물(서지 참조)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "협정 체결 이전의 조건 협상과 체결 이후 이행 문제는 구별되며 서로 영향을 주고받을 수 있다."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "합의조건을 둘러싼 배분 협상→이행 약속·집행→반복관계가 두 단계에 미치는 상반된 효과를 제시한다."
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "긴 미래의 그림자가 반드시 협상을 빠르게 타결시킨다는 주장은 피한다."
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "협력 논술에서 협정의 성립·집행을 동일시하지 않는 문단을 추가할 수 있다."
+        }
+      ]
     },
     {
       "id": "ir-liberal-order-challenges-2021",
@@ -23652,7 +24464,35 @@
       "theoryBranch": "자유주의 국제질서·구조적 자유주의",
       "researchType": "자유주의",
       "citationLine": "David A. Lake · Lisa L. Martin · Thomas Risse (2021), Challenges to the Liberal Order: Reflections on International Organization.",
-      "workType": "학술논문 또는 관련 출판물(서지 참조)"
+      "workType": "학술논문 또는 관련 출판물(서지 참조)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "David A. Lake · Lisa L. Martin · Thomas Risse는 2021년 발표된 『Challenges to the Liberal Order: Reflections on International Organization』에서 자유주의 국제질서의 제도적 성격과 내부 정치경제적 긴장·외부 도전을 구분한다 이 논의를 서술형 문제에 적용하려면 핵심 개념을 정의한 뒤 설명의 원인과 결과가 연결되는 과정을 명시해야 한다. 특히 2024년 아이켄베리와 자유주의 질서의 도전요인을 설명하는 문항의 반론·평가에 활용한다. 이하에서는 해당 연구의 설명 범위와 논증 기제를 검토하고 관련 기출에 활용할 수 있는 쟁점 및 설명의 한계를 논한다.",
+        "verifiedBasis": "아래 원전·학술지 초록과 기존 요약에서 확인된 연구대상 및 수험적 추론을 구분해 재구성했습니다. 실제 저자가 작성한 문장이나 공식 모범답안이 아닙니다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "David A. Lake · Lisa L. Martin · Thomas Risse (2021), Challenges to the Liberal Order: Reflections on International Organization. 학술논문 또는 관련 출판물(서지 참조)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "자유주의 국제질서의 제도적 성격과 내부 정치경제적 긴장·외부 도전을 구분한다."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "자유주의 질서를 정의→내적 분배·정치갈등→대외 경쟁·외부 도전→질서 지속·변화 전망으로 논증한다."
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "자유주의 국제질서의 과거와 현재를 동질적인 하나의 제도로 가정하지 않는다."
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "2024년 아이켄베리와 자유주의 질서의 도전요인을 설명하는 문항의 반론·평가에 활용한다."
+        }
+      ]
     },
     {
       "id": "ir-sovereignty-paris-2020",
@@ -23735,7 +24575,35 @@
       "theoryBranch": "규범확산·주권·국제질서",
       "researchType": "구성주의",
       "citationLine": "Roland Paris (2020), The Right to Dominate: How Old Ideas About Sovereignty Pose New Challenges for World Order.",
-      "workType": "학술논문 또는 관련 출판물(서지 참조)"
+      "workType": "학술논문 또는 관련 출판물(서지 참조)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "Roland Paris는 2020년 발표된 『The Right to Dominate: How Old Ideas About Sovereignty Pose New Challenges for World Order』에서 주권이 단일한 고정 개념이 아니라 역사적으로 다른 형태의 정당화 담론과 긴장관계에 있음을 연구한다 이 논의를 서술형 문제에 적용하려면 핵심 개념을 정의한 뒤 설명의 원인과 결과가 연결되는 과정을 명시해야 한다. 특히 구성주의 및 자유주의 질서 위기 답안의 대안적 해석에 적합하다. 이하에서는 해당 연구의 설명 범위와 논증 기제를 검토하고 관련 기출에 활용할 수 있는 쟁점 및 설명의 한계를 논한다.",
+        "verifiedBasis": "아래 원전·학술지 초록과 기존 요약에서 확인된 연구대상 및 수험적 추론을 구분해 재구성했습니다. 실제 저자가 작성한 문장이나 공식 모범답안이 아닙니다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "Roland Paris (2020), The Right to Dominate: How Old Ideas About Sovereignty Pose New Challenges for World Order. 학술논문 또는 관련 출판물(서지 참조)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "주권이 단일한 고정 개념이 아니라 역사적으로 다른 형태의 정당화 담론과 긴장관계에 있음을 연구한다."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "주권담론의 정의→규범의 역사적 기원→행위자별 정당화 방식→국제질서와 국제법의 구별로 논증한다."
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "국가의 공식 주장과 그 주장의 법적 정당성을 같은 의미로 취급하지 않는다."
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "구성주의 및 자유주의 질서 위기 답안의 대안적 해석에 적합하다."
+        }
+      ]
     },
     {
       "id": "ir-order-coconstitution-tourinho-2021",
@@ -23818,7 +24686,35 @@
       "theoryBranch": "규범확산·주권·국제질서",
       "researchType": "구성주의",
       "citationLine": "Marcos Tourinho (2021), The Co-Constitution of Order.",
-      "workType": "학술논문 또는 관련 출판물(서지 참조)"
+      "workType": "학술논문 또는 관련 출판물(서지 참조)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "Marcos Tourinho는 2021년 발표된 『The Co-Constitution of Order』에서 국제질서의 규범적 형성을 강대국 중심의 일방적 확산으로만 설명하는 입장을 비판한다 이 논의를 서술형 문제에 적용하려면 핵심 개념을 정의한 뒤 설명의 원인과 결과가 연결되는 과정을 명시해야 한다. 특히 강대국 패권과 제도적 질서 논의를 비교할 때 주변 행위자의 기여라는 대안 설명을 제시한다. 이하에서는 해당 연구의 설명 범위와 논증 기제를 검토하고 관련 기출에 활용할 수 있는 쟁점 및 설명의 한계를 논한다.",
+        "verifiedBasis": "아래 원전·학술지 초록과 기존 요약에서 확인된 연구대상 및 수험적 추론을 구분해 재구성했습니다. 실제 저자가 작성한 문장이나 공식 모범답안이 아닙니다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "Marcos Tourinho (2021), The Co-Constitution of Order. 학술논문 또는 관련 출판물(서지 참조)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "국제질서의 규범적 형성을 강대국 중심의 일방적 확산으로만 설명하는 입장을 비판한다."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "규범의 생성과 경합→약소국의 동원·연합→제도·규범의 변화라는 가능성을 검토한다."
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "모든 약소국이 동일한 규범적 영향력을 행사한다고 단정하지 않는다."
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "강대국 패권과 제도적 질서 논의를 비교할 때 주변 행위자의 기여라는 대안 설명을 제시한다."
+        }
+      ]
     },
     {
       "id": "ipe-hegemonic-stability-snidal-1985",
@@ -25876,7 +26772,35 @@
       "theoryBranch": "신고전적 현실주의·동맹",
       "researchType": "현실주의",
       "citationLine": "Gideon Rose (1998), Neoclassical Realism and Theories of Foreign Policy.",
-      "workType": "학술논문 또는 관련 출판물(서지 참조)"
+      "workType": "학술논문 또는 관련 출판물(서지 참조)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "Gideon Rose는 1998년 발표된 『Neoclassical Realism and Theories of Foreign Policy』에서 국제체제에서의 상대적 물질능력이 외교정책에 미치는 영향이 지도자의 인식과 국가의 구조에 의해 매개된다는 이론. 이 논의를 서술형 문제에 적용하려면 핵심 개념을 정의한 뒤 설명의 원인과 결과가 연결되는 과정을 명시해야 한다. 특히 2021년 세력전이·세력균형 문항에서는 체제적 조건과 국내 대응요인을 분리해 평가. 이하에서는 해당 연구의 설명 범위와 논증 기제를 검토하고 관련 기출에 활용할 수 있는 쟁점 및 설명의 한계를 논한다.",
+        "verifiedBasis": "아래 원전·학술지 초록과 기존 요약에서 확인된 연구대상 및 수험적 추론을 구분해 재구성했습니다. 실제 저자가 작성한 문장이나 공식 모범답안이 아닙니다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "Gideon Rose (1998), Neoclassical Realism and Theories of Foreign Policy. 학술논문 또는 관련 출판물(서지 참조)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "국제체제에서의 상대적 물질능력이 외교정책에 미치는 영향이 지도자의 인식과 국가의 구조에 의해 매개된다는 이론."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "국제적 능력·위협→결정자의 인식·국가구조→국내 동원 및 정책 선택의 차이를 단계별로 분석."
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "체제의 물질적 제약을 설명하는 월츠 이론과 개별 외교정책의 다양성을 설명하려는 신고전적 현실주의를 구별."
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "2021년 세력전이·세력균형 문항에서는 체제적 조건과 국내 대응요인을 분리해 평가."
+        }
+      ]
     },
     {
       "id": "ir-theory-snyder-alliance-dilemma-1984",
@@ -25961,7 +26885,35 @@
       "theoryBranch": "신고전적 현실주의·동맹",
       "researchType": "현실주의",
       "citationLine": "Glenn H. Snyder (1984), The Security Dilemma in Alliance Politics.",
-      "workType": "학술논문 또는 관련 출판물(서지 참조)"
+      "workType": "학술논문 또는 관련 출판물(서지 참조)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "글렌 스나이더(Glenn H. Snyder)는 1984년 「The Security Dilemma in Alliance Politics」에서 동맹국이 서로의 지원을 기대하면서도 방기(abandonment)와 연루(entrapment)를 우려하는 구조를 분석한다. 동맹의 신뢰성 확보와 위험한 분쟁에 대한 연루 회피는 상충할 수 있으므로, 동맹 관리에서는 지원의 범위와 약속의 신뢰성을 함께 검토해야 한다. 이하에서는 동맹 안보딜레마의 작동기제와 2020·2022·2025년 기출 논점에 대한 적용 가능성을 논한다.",
+        "verifiedBasis": "[학술논문 확인 범위]\n스나이더의 동맹정치 분석은 동맹국의 지원 및 미지원 선택이 낳는 방기·연루 위험 사이의 긴장을 중심으로 한다. 구체한 사례의 배신·연루 여부는 역사 자료가 필요하다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "Glenn H. Snyder (1984), The Security Dilemma in Alliance Politics. 학술논문 또는 관련 출판물(서지 참조)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "동맹국 지원 여부에 관한 갈등에서 방기(abandonment)와 연루(entrapment)의 두려움이 맞물린다."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "동맹의 신뢰성에 관한 우려→지원의 수준과 대외강경·유화정책의 조정→상대와 동맹국에 대한 신호의 상호작용."
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "동맹의 신뢰성을 무조건적인 모든 군사행동 지원으로 동일시하지 않는다."
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "2020년 동맹의 신뢰성, 2022년 동맹의 내부·외부 게임, 2025년 동맹딜레마에 연결."
+        }
+      ]
     },
     {
       "id": "ir-theory-snyder-deterrence-1961",
@@ -26044,7 +26996,35 @@
       "theoryBranch": "안보딜레마·전략·분쟁",
       "researchType": "현실주의",
       "citationLine": "Glenn H. Snyder (1961), Deterrence and Defense: Toward a Theory of National Security.",
-      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)"
+      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "Glenn H. Snyder는 1961년 발표된 『Deterrence and Defense: Toward a Theory of National Security』와 관련된 연구에서 적대적 공격을 사전에 억제하는 전략과 공격이 실제로 발생했을 때의 방어 능력을 구별한다 이 논의를 서술형 문제에 적용하려면 핵심 개념을 정의한 뒤 설명의 원인과 결과가 연결되는 과정을 명시해야 한다. 특히 2024년 핵억지와 조직과정 모형의 비교에서 합리적 억지 전략의 전제·조직적 한계를 연결한다. 이하에서는 해당 연구의 설명 범위와 논증 기제를 검토하고 관련 기출에 활용할 수 있는 쟁점 및 설명의 한계를 논한다.",
+        "verifiedBasis": "아래 원전·학술지 초록과 기존 요약에서 확인된 연구대상 및 수험적 추론을 구분해 재구성했습니다. 실제 저자가 작성한 문장이나 공식 모범답안이 아닙니다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "Glenn H. Snyder (1961), Deterrence and Defense: Toward a Theory of National Security. 단행본·공식 보고서(해당 자료에 따라 확인)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "적대적 공격을 사전에 억제하는 전략과 공격이 실제로 발생했을 때의 방어 능력을 구별한다."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "위협의 신뢰성과 보복 능력·전쟁 수행 능력을 구분한 뒤 그 결합이 공격자의 기대에 주는 영향을 논증한다."
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "억지의 성공을 사후 관찰된 전쟁 부재만으로 확증할 수는 없으며 방어 태세와 실제 억지 효과의 차이를 검토해야 한다."
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "2024년 핵억지와 조직과정 모형의 비교에서 합리적 억지 전략의 전제·조직적 한계를 연결한다."
+        }
+      ]
     },
     {
       "id": "ir-theory-ikenberry-liberalism-2009",
@@ -26127,7 +27107,35 @@
       "theoryBranch": "자유주의 국제질서·구조적 자유주의",
       "researchType": "자유주의",
       "citationLine": "G. John Ikenberry (2009), Liberal Internationalism 3.0: America and the Dilemmas of Liberal World Order.",
-      "workType": "학술논문 또는 관련 출판물(서지 참조)"
+      "workType": "학술논문 또는 관련 출판물(서지 참조)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "G. 존 아이켄베리는 2009년 논문 「Liberal Internationalism 3.0: America and the Dilemmas of Liberal World Order」에서 자유주의 국제주의의 역사적 변화와 향후 질서의 딜레마를 분석한다. 윌슨주의적 구상, 제2차 세계대전 이후 미국 중심의 제도질서, 새로운 질서에 관한 문제의식을 구분해 자유주의 국제질서가 시대에 따라 서로 다른 방식으로 조직되어 왔음을 설명한다. 이하에서는 이 역사적 유형화의 의미와 오늘날 질서의 내외부 도전이 제도적 자유주의에 제기하는 문제를 검토한다.",
+        "verifiedBasis": "[학술논문 확인 범위]\n아이켄베리(2009)는 Liberal Internationalism 1.0·2.0·3.0이라는 구분을 논의한다. 3.0을 이미 확립된 완성형 세계질서로 묘사하지 않는다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "G. John Ikenberry (2009), Liberal Internationalism 3.0: America and the Dilemmas of Liberal World Order. 학술논문 또는 관련 출판물(서지 참조)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "자유주의 국제질서가 고정된 원칙이나 제도로 환원되지 않고 역사적 시기에 따라 다른 모습으로 발전했다는 관점."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "질서의 역사적 형성→패권국과 제도의 관계→회원국 협력과 개방·안보의 구성→질서 변화의 가능성을 조건부로 제시한다."
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "전후 자유주의 질서를 하나의 완결된 모형으로 취급하거나 3.0이 이미 실제로 실현되었다고 단정하지 않는다."
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "2024년 아이켄베리의 자유주의 국제질서 원칙·국내외 도전 문항에 직접 연결할 수 있다."
+        }
+      ]
     },
     {
       "id": "ir-theory-ikenberry-after-victory-2001",
@@ -26200,7 +27208,35 @@
       "theoryBranch": "자유주의 국제질서·구조적 자유주의",
       "researchType": "자유주의",
       "citationLine": "G. John Ikenberry (2001), After Victory: Institutions, Strategic Restraint, and the Rebuilding of Order after Major Wars.",
-      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)"
+      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)",
+      "essayIntroduction": {
+        "title": "논술형 서론 작성 예시",
+        "text": "G. 존 아이켄베리(G. John Ikenberry)는 2001년 단독 저서 『After Victory: Institutions, Strategic Restraint, and the Rebuilding of Order after Major Wars』에서 대전쟁의 승리국이 권력 우위를 어떻게 제도화하여 안정적인 국제질서를 구축하는가를 분석한다. 핵심 논점은 압도적인 권력이 존재한다는 사실 자체보다 승리국이 국제제도에 참여하고 자기 권력을 전략적으로 구속함으로써 다른 국가에 신뢰할 수 있는 약속을 제공하는 과정이다. 따라서 자유주의 국제질서에 대한 강대국 경쟁과 국내정치적 도전이 확대된 상황에서도 제도적 구속이 어떤 조건에서 협력의 지속성을 높이는가를 별도로 검토할 필요가 있다. 이하에서는 아이켄베리의 전후 질서 구축 논리와 그 적용 범위 및 한계를 분석한다.",
+        "verifiedBasis": "[출판사 확인 범위]\nPrinceton University Press는 『After Victory』의 초점을 승리국의 전후 권력 사용, 신뢰가능한 약속, 전략적 자제, 국제제도의 질서 조직에 둔다. 1815년·1919년·1945년의 전후질서 비교가 연구 배경이다. 이는 1999년 듀드니·아이켄베리 공동논문의 다섯 가지 구조적 구성요소와 관련되지만 다른 원전이다.\n\n[논증상 주의]\n저서의 핵심은 ‘강대국은 항상 자발적으로 스스로를 구속한다’는 무조건적 명제가 아니다. 제도 구축의 유인·조건·상대방의 신뢰 형성이 문제다.",
+        "isQuotation": false
+      },
+      "detailSections": [
+        {
+          "heading": "대표 학자·원전",
+          "text": "G. John Ikenberry (2001), After Victory: Institutions, Strategic Restraint, and the Rebuilding of Order after Major Wars. 단행본·공식 보고서(해당 자료에 따라 확인)."
+        },
+        {
+          "heading": "핵심 개념과 연구 문제",
+          "text": "전쟁에서 승리한 강대국이 자신의 권력을 제도적으로 구속하고 상대에게 신뢰할 수 있는 약속을 제공함으로써 협력적 전후 질서를 형성하는 과정을 비교 역사적으로 설명한다."
+        },
+        {
+          "heading": "학설의 논리와 인과적 설명",
+          "text": "승전국의 권력 우위만으로 장기질서의 안정성을 설명하기 어려운 이유와 제도적 자기구속·전략적 자제를 설명한다."
+        },
+        {
+          "heading": "경쟁 이론·설명 한계",
+          "text": "패권국의 약속 신뢰성·제도 외부 국가·강대국 경쟁 등 범위조건을 제시한다."
+        },
+        {
+          "heading": "기출 및 논술형 답안의 활용",
+          "text": "저자·원전 정확히 제시: 아이켄베리(2001), 『After Victory』 승리국의 권력 우위→제도에 의한 자기구속과 신뢰가능한 약속→안정적 전후 질서의 논리"
+        }
+      ]
     }
   ],
   "theoryComparisons": [
