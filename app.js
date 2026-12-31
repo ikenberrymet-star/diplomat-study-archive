@@ -42,6 +42,8 @@
       sort: "newest",
       query: ""
     },
+    studyPath: {subject:"all", section:"all", branch:"all", kind:"all"},
+    chapterFilter:"all",
     personalTab: "bookmarks",
     activeMaterialId: null,
     personal: {
@@ -504,6 +506,11 @@
       sources: Array.isArray(item.sources)
         ? item.sources.filter(isRecord)
         : [],
+      theme: text(item.theme), category: text(item.category), subsection: text(item.subsection),
+      chapter: item.chapter == null ? null : Number(item.chapter), chapterTitle: text(item.chapterTitle),
+      facts: text(item.facts), examSignificance: text(item.examSignificance),
+      verificationStatus: text(item.verificationStatus), verificationNote:text(item.verificationNote),
+      yearLabel:text(item.yearLabel),
       answerOutline: Array.isArray(item.answerOutline)
         ? item.answerOutline.filter(isRecord)
         : []
@@ -567,6 +574,7 @@
       state.archiveLoaded = true;
 
       fillYearFilter();
+      renderStudyNav();
       renderArchive();
       updateStats();
       renderPersonal();
@@ -848,7 +856,7 @@
       item.type,
       item.year,
       item.questionText,
-      item.court,
+      item.court, item.theme, item.category, item.chapterTitle, item.facts, item.examSignificance,
       ...item.keywords,
       ...item.issues,
       ...item.examPoints,
@@ -857,12 +865,92 @@
     ].join(" "));
   }
 
+
+  const STUDY_BRANCHES = {
+    "국제정치학":["국제정치이론","외교사"],
+    "국제법":["국제법","국제경제법"],
+    "경제학":["미시경제학","거시경제학","국제경제학"]
+  };
+  function branchOf(item) {
+    if(item.subject==="국제법" || item.subject==="국제경제법") return item.theme==="국제경제법"||item.subject==="국제경제법"?"국제경제법":"국제법";
+    if(item.subject==="경제학") return item.category||"미시경제학";
+    if(item.subject==="국제정치학") return item.category||"국제정치이론";
+    return "";
+  }
+  function kindOf(item) {
+    if(item.type==="exam") return "기출";
+    if(item.type==="case") return "판례";
+    if(item.type==="statute"||item.type==="treaty"||item.subsection==="조문")return "조문";
+    return "이론";
+  }
+  function matchesStudyPath(item) {
+    const p=state.studyPath;
+    if(p.subject==="all")return true;
+    if(p.subject==="국제법") {if(!["국제법","국제경제법"].includes(item.subject))return false;}
+    else if(item.subject!==p.subject)return false;
+    if(p.section==="기출")return item.type==="exam";
+    if(p.section==="자료" && item.type==="exam")return false;
+    if(p.branch!=="all"&&branchOf(item)!==p.branch)return false;
+    if(p.kind!=="all"&&kindOf(item)!==p.kind)return false;
+    if(state.chapterFilter!=="all"&&item.chapterTitle!==state.chapterFilter)return false;
+    return true;
+  }
+  function renderStudyNav() {
+    const holder=$("subject-tabs");if(!holder)return;
+    const p=state.studyPath;
+    holder.className="study-navigation";
+    holder.setAttribute("aria-label","과목별 학습자료 분류");
+    const frag=document.createDocumentFragment();
+    function menu(cls,field,options) {
+      const row=el("div",cls);
+      options.forEach(([value,label])=>{
+        const active=p[field]===value;
+        row.append(makeButton(label,"study-nav-button"+(active?" active":""),()=>{
+          p[field]=value;
+          if(field==="subject"){p.section="all";p.branch="all";p.kind="all";}
+          if(field==="section"){p.branch="all";p.kind="all";}
+          if(field==="branch")p.kind="all";
+          state.chapterFilter="all";
+          state.archiveFilter.subject="all";state.archiveFilter.type="all";state.archiveFilter.year="all";
+          $("archive-type-filter").value="all";$("archive-year-filter").value="all";
+          renderStudyNav();renderArchive();
+        },{pressed:active}));
+      });
+      frag.append(row);
+    }
+    menu("study-topnav","subject",[["all","전체"],["국제정치학","국제정치학"],["국제법","국제법"],["경제학","경제학"]]);
+    if(p.subject!=="all"){
+      menu("study-subnav","section",[["all","전체"],["자료","자료"],["기출","기출 · 연도별 문제·해설"]]);
+      if(p.section==="자료") {
+        menu("study-branches","branch",[["all","전체 자료"],...STUDY_BRANCHES[p.subject].map(x=>[x,x])]);
+        if(p.branch!=="all"&&p.subject==="국제법")menu("study-kinds","kind",[["all","전체"],["이론","이론"],["조문","조문"],["판례","판례"]]);
+        if(p.branch!=="all"&&p.subject==="경제학")menu("study-kinds","kind",[["all","전체"],["이론","이론"]]);
+      }
+    }
+    if(p.subject==="국제법"&&p.section==="자료"&&(p.kind==="판례"||p.kind==="all")){
+      const tools=el("div","study-tools");
+      const label=el("label","","단원 ");
+      const select=el("select");select.add(new Option("전체 단원","all"));
+      const cases=state.archive.filter(x=>x.type==="case"&&(p.branch==="all"||branchOf(x)===p.branch));
+      const chapters=[...new Set(cases.map(x=>x.chapterTitle).filter(Boolean))].sort((a,b)=>(cases.find(x=>x.chapterTitle===a)?.chapter||999)-(cases.find(x=>x.chapterTitle===b)?.chapter||999));
+      chapters.forEach(x=>select.add(new Option(x,x)));
+      select.value=state.chapterFilter;select.addEventListener("change",()=>{state.chapterFilter=select.value;renderArchive();});
+      label.append(select);tools.append(label);
+      tools.append(makeButton("＋ 판례 추가","study-add-case",()=>{
+        $("gen-type").value="case";changeGeneratorType();$("gen-subject").value="국제법";openDialog("json-generator-dialog");
+      }));
+      frag.append(tools);
+    }
+    const path=el("p","study-breadcrumb",[p.subject==="all"?"전체":p.subject,p.section,p.branch,p.kind].filter(x=>x!=="all").join(" / "));
+    frag.append(path);holder.replaceChildren(frag);
+  }
+
   function filteredArchive() {
     const f = state.archiveFilter;
 
     const items = state.archive.filter(item =>
-      (f.subject === "all" ||
-        item.subject === f.subject) &&
+      matchesStudyPath(item) &&
+      (f.subject === "all" || item.subject === f.subject) &&
 
       (f.type === "all" ||
         item.type === f.type) &&
@@ -900,7 +988,9 @@
     const parent = $("archive-list");
     const fragment = document.createDocumentFragment();
 
+    let previousYear=null;
     items.forEach(item => {
+      if(state.studyPath.section==="기출"&&previousYear!==item.year){previousYear=item.year;fragment.append(el("h3","study-year-heading",item.year?item.year+"년도 기출문제":"연도 미상"));}
       fragment.append(createArchiveCard(item));
     });
 
@@ -924,16 +1014,17 @@
       el(
         "span",
         "material-category",
-        `${item.subject} · ${TYPE_LABELS[item.type] || item.type}`
+        `${item.subject} · ${item.type==="case"?branchOf(item)+" · 판례":(TYPE_LABELS[item.type]||item.type)}`
       )
     );
 
     if (item.year !== null) {
       header.append(
-        el("span", "card-meta", `${item.year}년`)
+        el("span", "card-meta", `${item.yearLabel || item.year}년`)
       );
     }
 
+    if(item.type==="case"&&item.verified===false)header.append(el("span","study-verify","검증 필요"));
     const heading = el(
       "h3",
       "archive-card-title"
@@ -1373,6 +1464,8 @@
       );
     }
 
+    if(item.chapterTitle)appendTextSection(area,"단원",(item.chapter?"제"+item.chapter+"장 ":"")+item.chapterTitle);
+    if(item.facts)appendTextSection(area,"사실관계",item.facts);
     appendListSection(
       area,
       "핵심 쟁점",
@@ -1397,6 +1490,7 @@
       item.examPoints
     );
 
+    if(item.examSignificance)appendTextSection(area,"수험적 의의",item.examSignificance);
     appendExamOutline(
       area,
       item.answerOutline
@@ -1436,7 +1530,7 @@
         el(
           "p",
           "status-warning",
-          "※ 이 자료는 공식 근거와의 대조가 완료되지 않았습니다."
+          "※ 공식 원문과 개별 대조가 완료되지 않은 초안입니다. "+(item.verificationStatus||"검증 필요")+(item.verificationNote?" / "+item.verificationNote:"")
         )
       );
     }
@@ -1862,6 +1956,8 @@
     };
 
     if (type === "case") {
+      entry.theme=state.studyPath.branch==="국제경제법"?"국제경제법":"국제법";
+      entry.category=entry.theme;entry.subsection="판례";
       entry.originalTitle =
         value("gen-original-title");
 
@@ -2374,6 +2470,7 @@
     configureAdminActionsLink();
 
     switchView("archive");
+    renderStudyNav();
     changeGeneratorType();
     updateStats();
 
