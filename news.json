@@ -1,6 +1,52 @@
-
 {
   "schemaVersion": 1,
-  "updatedAt": null,
-  "items": []
+  "updatedAt": "2026-12-31T00:00:00Z",
+  "items": [
+    {
+      "source": "ifans",
+      "sourceName": "외교안보연구소",
+      "title": "국립외교원 「2027 국제정세전망」 발간",
+      "summary": "한반도 정세·주요국 정세·지역별 정세·글로벌 이슈와 거버넌스를 다룬 연간 전망 자료. 발간 소개로 연결하며, 연구진 개인 견해와 기관 공식 입장을 구분해야 합니다.",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "url": "https://www.mofa.go.kr/www/brd/m_4080/view.do?page=1&pitem=102026&seq=377912",
+      "keywords": [
+        "국제정세전망",
+        "한반도",
+        "국제질서",
+        "외교"
+      ],
+      "id": "curated-ifans-2026-1",
+      "collectedAt": "2026-12-31T00:00:00Z"
+    },
+    {
+      "source": "asan",
+      "sourceName": "아산정책연구원",
+      "title": "한국의 드론 안보: 드론 전쟁의 보편화와 우리의 대응",
+      "summary": "양욱 연구위원의 아산정책연구원 이슈브리프. 현대전의 드론 운용과 한국 안보전략에 대한 연구.",
+      "publishedAt": "2026-05-27T00:00:00Z",
+      "url": "https://www.asaninst.org/bbs/board.php?bo_table=s3_4_2&sfl=wr_subject%7C%7Cwr_content&sop=and&stx=%EC%A0%84%EC%9F%81&wr_id=413",
+      "keywords": [
+        "드론",
+        "전쟁",
+        "안보전략"
+      ],
+      "id": "curated-asan-2026-2",
+      "collectedAt": "2026-12-31T00:00:00Z"
+    },
+    {
+      "source": "sejong",
+      "sourceName": "세종연구소",
+      "title": "[세종정책브리프 2026-34] 2026년 미국 중간선거 이후 트럼프 행정부의 대북정책 전망과 한국의 대응",
+      "summary": "세종연구소 이성윤 연구위원의 정책브리프. 미국 대북정책과 한국의 대응을 다룬 연구.",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "url": "https://www.sejong.org/web/boad/1/egoread.php?bd=3&itm=&pg=1&seq=13319&txt=",
+      "keywords": [
+        "대북정책",
+        "미국",
+        "한미관계"
+      ],
+      "id": "curated-sejong-2026-3",
+      "collectedAt": "2026-12-31T00:00:00Z"
+    }
+  ]
 }
