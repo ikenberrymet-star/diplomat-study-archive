@@ -1067,6 +1067,10 @@
     }
 
     if(item.verified===false)header.append(el("span","study-verify",item.type==="exam"?"원문 대조 필요":"검증 필요"));
+    if(item.subject==="국제정치학"&&item.type==="concept"&&item.relatedIds?.some(id=>id.startsWith("ir-exam-"))){
+      const n=item.relatedIds.filter(id=>id.startsWith("ir-exam-")).length;
+      header.append(el("span","exam-linked-count","연결 기출 "+n+"건"));
+    }
     const heading = el(
       "h3",
       "archive-card-title"
@@ -1690,6 +1694,37 @@
     container.append(panel);
   }
 
+
+  function appendExamWritingFramework(container,item){
+    const w=item.examWriting;
+    if(!w || item.type!=="concept" || item.subject!=="국제정치학")return;
+    const section=el("section","exam-writing-framework");
+    section.append(el("h3","","이론의 논술형 적용 구조"));
+    section.append(el("p","answer-guide-caution",w.evidenceStatus||"자료 확인 범위를 검토하세요."));
+    const rows=[
+      ["핵심 명제",w.proposition],["전제",w.premise],["인과기제",w.causalMechanism],
+      ["조건부 예측",w.prediction],["설명 범위·한계",w.limitations],
+      ["답안 작성 순서",w.examUse]
+    ];
+    const dl=el("dl","exam-writing-rows");
+    rows.forEach(([label,content])=>{
+      if(!content)return;
+      dl.append(el("dt","",label),el("dd","",content));
+    });
+    section.append(dl);
+    const quote=el("div","exam-original-quote");
+    quote.append(el("h4","","원전 원문 확인"));
+    if(w.originalQuote){
+      const block=el("blockquote","",w.originalQuote);
+      quote.append(block);
+    }else{
+      quote.append(el("p","answer-guide-caution","해당 문구의 원전 원문은 정확히 확인되지 않습니다. 인용문을 임의로 작성하지 않았습니다."));
+    }
+    if(w.quoteProvenance)quote.append(el("p","exam-quote-provenance",w.quoteProvenance));
+    section.append(quote);
+    container.append(section);
+  }
+
   function openMaterial(id) {
     const item = state.archive.find(
       record => record.id === id
@@ -1798,6 +1833,7 @@
       item.answerOutline
     );
     if(item.subject==="국제정치학"){
+      appendExamWritingFramework(area,item);
       appendAnswerGuide(area,item.answerGuide);
       if(item.type==="exam")appendExamGuidance(area,item);
     }
@@ -1810,15 +1846,17 @@
         .filter(Boolean);
 
       if (related.length) {
-        area.append(
-          el("h3", "", "관련 학습 자료")
-        );
-
+        const title=related.some(record=>record.type==="exam")?"관련 기출·이론 연결":"관련 학습 자료";
+        area.append(el("h3","",title));
+        if(item.subject==="국제정치학")area.append(el("p","exam-link-disclaimer","연결은 학습을 위한 논점 매핑이며 출제기관의 공식 채점기준이나 정답 이론의 지정은 아닙니다."));
         related.forEach(record => {
+          const label=record.type==="exam"
+            ? record.year+"년 "+(record.questionNumber||"")+" · "+record.title+(record.totalPoints?" ["+record.totalPoints+"점]":"")
+            : record.title;
           area.append(
             makeButton(
-              record.title,
-              "secondary-button",
+              label,
+              "secondary-button related-study-button",
               () => openMaterial(record.id)
             )
           );
