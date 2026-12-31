@@ -25,6 +25,8 @@
 
   const state = {
     archive: [],
+    theoryComparisons: [],
+    selectedTheories: [],
     news: [],
     newsUpdatedAt: null,
     archiveLoaded: false,
@@ -570,6 +572,9 @@
           return true;
         });
 
+      state.theoryComparisons = Array.isArray(payload.theoryComparisons) ? payload.theoryComparisons.filter(record =>
+        isRecord(record) && Array.isArray(record.ids) && record.ids.length === 2
+      ) : [];
       state.archiveLoaded = true;
 
       fillYearFilter();
@@ -994,6 +999,7 @@
     });
 
     parent.replaceChildren(fragment);
+    renderTheoryComparisonPanel();
 
     $("archive-empty").hidden = items.length > 0;
 
@@ -1098,6 +1104,16 @@
       )
     );
 
+    if (item.subject === "국제정치학" && item.type === "concept" && item.category !== "외교사") {
+      const selected = state.selectedTheories.includes(item.id);
+      actions.prepend(makeButton(
+        selected ? "☑ 비교 선택" : "□ 비교 선택",
+        "compare-select-button" + (selected ? " active" : ""),
+        () => toggleTheoryComparison(item.id),
+        {pressed: selected, title:"두 이론을 선택해 비교"}
+      ));
+    }
+
     footer.append(open, actions);
 
     card.append(
@@ -1109,6 +1125,132 @@
     );
 
     return card;
+  }
+
+
+  function toggleTheoryComparison(id) {
+    const item=state.archive.find(x=>x.id===id);
+    if(!item || item.subject!=="국제정치학" || item.category==="외교사" || item.type!=="concept") return;
+    if(state.selectedTheories.includes(id)){
+      state.selectedTheories=state.selectedTheories.filter(x=>x!==id);
+    } else {
+      if(state.selectedTheories.length >= 2) {
+        toast("한 번에 두 이론만 비교할 수 있습니다. 먼저 기존 선택을 해제하세요.", "warning");
+        return;
+      }
+      state.selectedTheories.push(id);
+    }
+    renderArchive();
+    if(state.selectedTheories.length===2) {
+      const panel=$("theory-comparison-panel");
+      if(panel)panel.scrollIntoView({behavior:"smooth",block:"start"});
+    }
+  }
+
+  function addComparisonText(parent,tag,content,cssClass="") {
+    const node=el(tag,cssClass,content);
+    parent.append(node);
+    return node;
+  }
+
+  function addComparisonSources(holder,sources) {
+    if(!Array.isArray(sources)||!sources.length)return;
+    const ul=el("ul","comparison-source-list");
+    sources.forEach(record=>{
+      const url=safeUrl(record?.url);
+      if(!url)return;
+      const li=el("li");
+      const a=el("a","",record.label||"출처");
+      a.href=url;a.target="_blank";a.rel="noopener noreferrer";
+      li.append(a);ul.append(li);
+    });
+    holder.append(ul);
+  }
+
+  function renderTheoryComparisonPanel() {
+    const list=$("archive-list");
+    if(!list)return;
+    let panel=$("theory-comparison-panel");
+    if(!panel){
+      panel=el("section","theory-comparison-panel");
+      panel.id="theory-comparison-panel";
+      panel.setAttribute("aria-label","이론 비교");
+      list.parentNode.insertBefore(panel,list);
+    }
+    panel.replaceChildren();
+
+    const path=state.studyPath;
+    const active=(path.subject==="국제정치학" && path.section!=="기출" && path.branch!=="외교사");
+    panel.hidden=!active;
+    if(!active)return;
+    const heading=el("div","theory-compare-heading");
+    addComparisonText(heading,"h3","두 이론 비교");
+    const selectionCount=state.selectedTheories.length;
+    addComparisonText(heading,"span",selectionCount+"/2 선택됨","theory-compare-count");
+    heading.append(makeButton("선택 초기화","theory-clear-selection",()=>{
+      state.selectedTheories=[];
+      renderArchive();
+    }));
+    panel.append(heading);
+    addComparisonText(panel,"p","이론 카드의 ‘비교 선택’을 눌러 두 개를 고르세요. 검증된 비교 해설이 없는 조합은 원전별 요약만 병렬 표시하며 공통점·차이점을 임의로 만들어내지 않습니다.","theory-compare-help");
+    if(selectionCount===0)return;
+    const chosen=state.selectedTheories.map(id=>state.archive.find(x=>x.id===id)).filter(Boolean);
+    const selectedBox=el("div","theory-selected-chips");
+    chosen.forEach(item=>selectedBox.append(makeButton("× "+item.title,"theory-chip",()=>toggleTheoryComparison(item.id))));
+    panel.append(selectedBox);
+    if(chosen.length!==2)return;
+    const match=state.theoryComparisons.find(x=>x.ids.includes(chosen[0].id)&&x.ids.includes(chosen[1].id));
+    const details=el("div","theory-comparison-details");
+    if(match) {
+      addComparisonText(details,"h4",match.title);
+      addComparisonText(details,"p",match.status||"학술자료에 근거한 비교","theory-comparison-status");
+      addComparisonText(details,"h5","공통점");
+      const commonList=el("ol","theory-common-list");
+      (match.common||[]).forEach(entry=>{
+        const li=el("li");
+        addComparisonText(li,"strong",entry.point||"");
+        if(entry.basis)addComparisonText(li,"p",entry.basis,"theory-evidence");
+        if(entry.type)addComparisonText(li,"small",entry.type,"theory-evidence-label");
+        commonList.append(li);
+      });
+      details.append(commonList);
+      addComparisonText(details,"h5","차이점");
+      const wrapper=el("div","theory-table-scroll");
+      const table=el("table","theory-diff-table");
+      const thead=el("thead");const headerRow=el("tr");
+      ["쟁점",chosen[0].title,chosen[1].title].forEach(value=>headerRow.append(el("th","",value)));
+      thead.append(headerRow);table.append(thead);
+      const tbody=el("tbody");
+      const flipped=chosen[0].id!==match.ids[0];
+      (match.differences||[]).forEach(row=>{
+        const tr=el("tr");
+        tr.append(el("th","",row.dimension||""));
+        tr.append(el("td","",flipped?row.right:row.left));
+        tr.append(el("td","",flipped?row.left:row.right));
+        tbody.append(tr);
+      });
+      table.append(tbody);wrapper.append(table);details.append(wrapper);
+      if(match.examNote){
+        addComparisonText(details,"h5","외교관후보자시험 답안 활용");
+        addComparisonText(details,"p",match.examNote,"theory-exam-note");
+      }
+      addComparisonText(details,"h5","비교 해설의 근거 문헌");
+      addComparisonSources(details,match.sources);
+    } else {
+      addComparisonText(details,"p","해당 두 이론의 직접 비교를 검증한 자료가 아직 등록되지 않았습니다. 아래에는 각각 검증한 이론 설명만 표시합니다. 비교 결론은 작성하지 않았습니다.","theory-comparison-unverified");
+      const columns=el("div","theory-summary-columns");
+      chosen.forEach(item=>{
+        const card=el("article","theory-summary-card");
+        addComparisonText(card,"h5",item.title);
+        if(item.author)addComparisonText(card,"p","대표 학자: "+item.author);
+        if(item.originalTitle)addComparisonText(card,"p","원전: "+item.originalTitle);
+        if(item.summary)addComparisonText(card,"p",item.summary);
+        addComparisonSources(card,item.sources);
+        columns.append(card);
+      });
+      details.append(columns);
+    }
+    panel.append(details);
   }
 
   function filteredNews() {
