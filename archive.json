@@ -11405,7 +11405,12 @@
         "quoteProvenance": "Waltz, Theory of International Politics (1979) 서지·목차 확인; 인용 문장 미확인",
         "examUse": "분석수준 명시 → 무정부성·능력분포 → 구조적 예측 → 사례의 적합·불일치와 한계.",
         "evidenceStatus": "학술지 초록·출판사 소개 등 확인 가능한 범위에 근거한 수험적 재구성(원전 본문 전체 대조 아님)"
-      }
+      },
+      "paradigm": "현실주의",
+      "theoryBranch": "구조적 현실주의·권력정치",
+      "researchType": "현실주의",
+      "citationLine": "Kenneth N. Waltz (1979), Theory of International Politics (1979).",
+      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)"
     },
     {
       "id": "ir-theory-jervis-1978",
@@ -11493,7 +11498,12 @@
           }
         ],
         "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
-      }
+      },
+      "paradigm": "현실주의",
+      "theoryBranch": "안보딜레마·전략·분쟁",
+      "researchType": "현실주의",
+      "citationLine": "Robert Jervis (1978), Cooperation under the Security Dilemma (World Politics 30(2), 1978).",
+      "workType": "학술논문 또는 관련 출판물(서지 참조)"
     },
     {
       "id": "ir-theory-wendt-1992",
@@ -11592,7 +11602,12 @@
         "quoteProvenance": "Wendt (1992), International Organization 논문 제목",
         "examUse": "구조적 현실주의의 무정부성 설명 제시 → 정체성과 상호작용의 사회적 기제 → 해당 사례와 비판.",
         "evidenceStatus": "학술지 초록·출판사 소개 등 확인 가능한 범위에 근거한 수험적 재구성(원전 본문 전체 대조 아님)"
-      }
+      },
+      "paradigm": "구성주의",
+      "theoryBranch": "정체성·무정부성의 사회적 구성",
+      "researchType": "구성주의",
+      "citationLine": "Alexander Wendt (1992), Anarchy is what states make of it (International Organization 46(2), 1992).",
+      "workType": "학술논문 또는 관련 출판물(서지 참조)"
     },
     {
       "id": "ir-theory-keohane-1984",
@@ -11693,7 +11708,12 @@
         "quoteProvenance": "Keohane, After Hegemony (1984), Princeton University Press 소개; 원전 본문 문단 미대조",
         "examUse": "협력의 편익 → 제도 형성의 기제 → 구체 제도에의 적용 → 권력·영향력 경쟁의 대안 설명.",
         "evidenceStatus": "학술지 초록·출판사 소개 등 확인 가능한 범위에 근거한 수험적 재구성(원전 본문 전체 대조 아님)"
-      }
+      },
+      "paradigm": "자유주의",
+      "theoryBranch": "신자유제도주의·레짐·협력",
+      "researchType": "자유주의",
+      "citationLine": "Robert O. Keohane (1984), After Hegemony: Cooperation and Discord in the World Political Economy (1984).",
+      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)"
     },
     {
       "id": "ir-theory-putnam-1988",
@@ -11793,7 +11813,12 @@
         "quoteProvenance": "Putnam (1988), International Organization 42(3), Cambridge University Press 초록",
         "examUse": "Level I / Level II → 국내 승인 조건 → 합의가능 집합 → 사례별 교집합을 검토.",
         "evidenceStatus": "학술지 초록·출판사 소개 등 확인 가능한 범위에 근거한 수험적 재구성(원전 본문 전체 대조 아님)"
-      }
+      },
+      "paradigm": "기타·횡단접근",
+      "theoryBranch": "외교정책결정·인지",
+      "researchType": "기타·횡단접근",
+      "citationLine": "Robert D. Putnam (1988), Diplomacy and domestic politics: the logic of two-level games (International Organization 42(3), 1988).",
+      "workType": "학술논문 또는 관련 출판물(서지 참조)"
     },
     {
       "id": "ir-history-paris-1919",
@@ -12467,7 +12492,12 @@
           }
         ],
         "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
-      }
+      },
+      "paradigm": "기타·횡단접근",
+      "theoryBranch": "분쟁·인간안보·안보화",
+      "researchType": "기타·횡단접근",
+      "citationLine": "James D. Fearon (1995), Rationalist explanations for war (International Organization 49(3), 1995).",
+      "workType": "학술논문 또는 관련 출판물(서지 참조)"
     },
     {
       "id": "ir-theory-krasner-1982",
@@ -12555,7 +12585,12 @@
       },
       "relatedIds": [
         "ir-exam-2022-q2"
-      ]
+      ],
+      "paradigm": "자유주의",
+      "theoryBranch": "신자유제도주의·레짐·협력",
+      "researchType": "국제레짐 분석(패러다임 간 논쟁)",
+      "citationLine": "Stephen D. Krasner (1982), Structural causes and regime consequences: regimes as intervening variables (International Organization 36(2), 1982).",
+      "workType": "학술논문 또는 관련 출판물(서지 참조)"
     },
     {
       "id": "ir-ipe-krasner-trade-1976",
@@ -12818,7 +12853,12 @@
           }
         ],
         "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
-      }
+      },
+      "paradigm": "현실주의",
+      "theoryBranch": "구조적 현실주의·권력정치",
+      "researchType": "현실주의",
+      "citationLine": "John J. Mearsheimer (2001), The Tragedy of Great Power Politics.",
+      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)"
     },
     {
       "id": "ir-theory-deudney-ikenberry-1999",
@@ -12914,7 +12954,12 @@
           }
         ],
         "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
-      }
+      },
+      "paradigm": "자유주의",
+      "theoryBranch": "자유주의 국제질서·구조적 자유주의",
+      "researchType": "자유주의",
+      "citationLine": "Daniel Deudney · G. John Ikenberry (1999), The nature and sources of liberal international order.",
+      "workType": "학술논문 또는 관련 출판물(서지 참조)"
     },
     {
       "id": "ir-theory-vanevera-offense-defense",
@@ -13015,7 +13060,12 @@
           }
         ],
         "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
-      }
+      },
+      "paradigm": "현실주의",
+      "theoryBranch": "안보딜레마·전략·분쟁",
+      "researchType": "현실주의",
+      "citationLine": "Stephen Van Evera (1999), Causes of War: Power and the Roots of Conflict.",
+      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)"
     },
     {
       "id": "ir-theory-walt-balance-threat",
@@ -13129,7 +13179,12 @@
         "quoteProvenance": "Walt, Testing theories of alliance formation (1988), Cambridge University Press 학술지 초록",
         "examUse": "위협의 4요소 → 비교국가에 대한 위협평가 → 동맹 선택 → 세력균형 설명과의 비교 순서.",
         "evidenceStatus": "학술지 초록·출판사 소개 등 확인 가능한 범위에 근거한 수험적 재구성(원전 본문 전체 대조 아님)"
-      }
+      },
+      "paradigm": "현실주의",
+      "theoryBranch": "신고전적 현실주의·동맹",
+      "researchType": "현실주의",
+      "citationLine": "Stephen M. Walt (1987), The Origins of Alliances; Testing Theories of Alliance Formation (1988).",
+      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)"
     },
     {
       "id": "ir-theory-schweller-underbalancing",
@@ -13223,7 +13278,12 @@
           }
         ],
         "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
-      }
+      },
+      "paradigm": "현실주의",
+      "theoryBranch": "신고전적 현실주의·동맹",
+      "researchType": "현실주의",
+      "citationLine": "Randall L. Schweller (2006), Unanswered Threats: Political Constraints on the Balance of Power.",
+      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)"
     },
     {
       "id": "ir-theory-oye-cooperation",
@@ -13317,7 +13377,12 @@
           }
         ],
         "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
-      }
+      },
+      "paradigm": "자유주의",
+      "theoryBranch": "신자유제도주의·레짐·협력",
+      "researchType": "자유주의",
+      "citationLine": "Kenneth A. Oye (1985), Explaining Cooperation under Anarchy: Hypotheses and Strategies.",
+      "workType": "학술논문 또는 관련 출판물(서지 참조)"
     },
     {
       "id": "ir-theory-walter-civilwar",
@@ -13416,7 +13481,12 @@
           }
         ],
         "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
-      }
+      },
+      "paradigm": "기타·횡단접근",
+      "theoryBranch": "분쟁·인간안보·안보화",
+      "researchType": "기타·횡단접근",
+      "citationLine": "Barbara F. Walter (2002), Committing to Peace: The Successful Settlement of Civil Wars.",
+      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)"
     },
     {
       "id": "ir-theory-allison-three-models",
@@ -13529,7 +13599,12 @@
         "quoteProvenance": "Allison & Zelikow, Essence of Decision (2판) 공개 목차; 본문 원문 직접 인용 미확인",
         "examUse": "세 모형의 분석 단위·설명기제 → 동일 사례에 적용 → 각 모형이 설명하는 것과 남기는 공백 비교.",
         "evidenceStatus": "학술지 초록·출판사 소개 등 확인 가능한 범위에 근거한 수험적 재구성(원전 본문 전체 대조 아님)"
-      }
+      },
+      "paradigm": "기타·횡단접근",
+      "theoryBranch": "외교정책결정·인지",
+      "researchType": "기타·횡단접근",
+      "citationLine": "Graham Allison · Philip Zelikow (1999), Essence of Decision: Explaining the Cuban Missile Crisis (2nd ed.).",
+      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)"
     },
     {
       "id": "ir-theory-axelrod-cooperation",
@@ -13625,7 +13700,12 @@
           }
         ],
         "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
-      }
+      },
+      "paradigm": "자유주의",
+      "theoryBranch": "신자유제도주의·레짐·협력",
+      "researchType": "자유주의",
+      "citationLine": "Robert Axelrod (1981), The Emergence of Cooperation among Egoists.",
+      "workType": "학술논문 또는 관련 출판물(서지 참조)"
     },
     {
       "id": "ir-theory-power-transition",
@@ -13721,7 +13801,12 @@
           }
         ],
         "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
-      }
+      },
+      "paradigm": "현실주의",
+      "theoryBranch": "신고전적 현실주의·동맹",
+      "researchType": "현실주의",
+      "citationLine": "A. F. K. Organski · Jacek Kugler (1980), The War Ledger; Politics Among Nations (Organski).",
+      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)"
     },
     {
       "id": "ir-theory-ipe-three-perspectives",
@@ -15878,7 +15963,12 @@
           }
         ],
         "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
-      }
+      },
+      "paradigm": "기타·횡단접근",
+      "theoryBranch": "외교정책결정·인지",
+      "researchType": "기타·횡단접근",
+      "citationLine": "Daniel Kahneman · Amos Tversky (1979), Prospect Theory: An Analysis of Decision under Risk.",
+      "workType": "학술논문 또는 관련 출판물(서지 참조)"
     },
     {
       "id": "ir-theory-mearsheimer-walt-offshore-2016",
@@ -15974,7 +16064,12 @@
           }
         ],
         "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
-      }
+      },
+      "paradigm": "현실주의",
+      "theoryBranch": "안보딜레마·전략·분쟁",
+      "researchType": "현실주의",
+      "citationLine": "John J. Mearsheimer · Stephen M. Walt (2016), The Case for Offshore Balancing: A Superior U.S. Grand Strategy.",
+      "workType": "학술논문 또는 관련 출판물(서지 참조)"
     },
     {
       "id": "ir-theory-carr-harmony-1939",
@@ -16068,7 +16163,12 @@
           }
         ],
         "notes": "배점 구분은 작성 시간과 서술 비중을 가늠하기 위한 예시이며 출제기관의 공식 채점기준이 아닙니다. 답안 목차와 실제 분량은 문제의 요구동사·배점에 따라 조정해야 합니다."
-      }
+      },
+      "paradigm": "현실주의",
+      "theoryBranch": "고전적 현실주의",
+      "researchType": "현실주의",
+      "citationLine": "E. H. Carr (1939), The Twenty Years' Crisis, 1919–1939.",
+      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)"
     },
     {
       "id": "ir-exam-2023-q1",
@@ -16643,7 +16743,12 @@
             ]
           }
         ]
-      }
+      },
+      "paradigm": "기타·횡단접근",
+      "theoryBranch": "분쟁·인간안보·안보화",
+      "researchType": "기타·횡단접근",
+      "citationLine": "UNDP (1994), Human Development Report 1994: New Dimensions of Human Security.",
+      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)"
     },
     {
       "id": "ir-theory-copenhagen-securitization-1998",
@@ -16714,7 +16819,12 @@
             ]
           }
         ]
-      }
+      },
+      "paradigm": "기타·횡단접근",
+      "theoryBranch": "분쟁·인간안보·안보화",
+      "researchType": "기타·횡단접근",
+      "citationLine": "Barry Buzan · Ole Wæver · Jaap de Wilde (1998), Security: A New Framework for Analysis.",
+      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)"
     },
     {
       "id": "ir-theory-jervis-perception-1976",
@@ -16794,7 +16904,12 @@
           }
         ],
         "notes": "해당 배점은 공식 채점표가 아닌 학습용 배분 예시."
-      }
+      },
+      "paradigm": "기타·횡단접근",
+      "theoryBranch": "외교정책결정·인지",
+      "researchType": "기타·횡단접근",
+      "citationLine": "Robert Jervis (1976), Perception and Misperception in International Politics.",
+      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)"
     },
     {
       "id": "ir-exam-2020-q1",
@@ -23028,7 +23143,12 @@
           }
         ],
         "notes": "제시 점수는 공식 채점기준이 아니라 분량 배분 예시입니다. 지문에서 요구하지 않는 항목은 줄이거나 생략합니다."
-      }
+      },
+      "paradigm": "자유주의",
+      "theoryBranch": "민주평화·상호의존",
+      "researchType": "자유주의",
+      "citationLine": "John R. Oneal · Bruce Russett (1999), The Kantian Peace: The Pacific Benefits of Democracy, Interdependence, and International Organizations, 1885–1992.",
+      "workType": "학술논문 또는 관련 출판물(서지 참조)"
     },
     {
       "id": "ir-norm-lifecycle-finnemore-sikkink-1998",
@@ -23107,7 +23227,12 @@
           }
         ],
         "notes": "제시 점수는 공식 채점기준이 아니라 분량 배분 예시입니다. 지문에서 요구하지 않는 항목은 줄이거나 생략합니다."
-      }
+      },
+      "paradigm": "구성주의",
+      "theoryBranch": "규범확산·주권·국제질서",
+      "researchType": "구성주의",
+      "citationLine": "Martha Finnemore · Kathryn Sikkink (1998), International Norm Dynamics and Political Change.",
+      "workType": "학술논문 또는 관련 출판물(서지 참조)"
     },
     {
       "id": "ir-audience-cost-fearon-1994",
@@ -23185,7 +23310,12 @@
           }
         ],
         "notes": "제시 점수는 공식 채점기준이 아니라 분량 배분 예시입니다. 지문에서 요구하지 않는 항목은 줄이거나 생략합니다."
-      }
+      },
+      "paradigm": "기타·횡단접근",
+      "theoryBranch": "외교정책결정·인지",
+      "researchType": "기타·횡단접근",
+      "citationLine": "James D. Fearon (1994), Domestic Political Audiences and the Escalation of International Disputes.",
+      "workType": "학술논문 또는 관련 출판물(서지 참조)"
     },
     {
       "id": "ir-autocratic-audience-weeks-2008",
@@ -23263,7 +23393,12 @@
           }
         ],
         "notes": "제시 점수는 공식 채점기준이 아니라 분량 배분 예시입니다. 지문에서 요구하지 않는 항목은 줄이거나 생략합니다."
-      }
+      },
+      "paradigm": "기타·횡단접근",
+      "theoryBranch": "외교정책결정·인지",
+      "researchType": "기타·횡단접근",
+      "citationLine": "Jessica L. Weeks (2008), Autocratic Audience Costs: Regime Type and Signaling Resolve.",
+      "workType": "학술논문 또는 관련 출판물(서지 참조)"
     },
     {
       "id": "ir-relative-gains-snidal-1991",
@@ -23342,7 +23477,12 @@
           }
         ],
         "notes": "제시 점수는 공식 채점기준이 아니라 분량 배분 예시입니다. 지문에서 요구하지 않는 항목은 줄이거나 생략합니다."
-      }
+      },
+      "paradigm": "현실주의",
+      "theoryBranch": "구조적 현실주의·권력정치",
+      "researchType": "현실주의",
+      "citationLine": "Duncan Snidal (1991), Relative Gains and the Pattern of International Cooperation.",
+      "workType": "학술논문 또는 관련 출판물(서지 참조)"
     },
     {
       "id": "ir-bargaining-fearon-1998",
@@ -23422,7 +23562,12 @@
           }
         ],
         "notes": "제시 점수는 공식 채점기준이 아니라 분량 배분 예시입니다. 지문에서 요구하지 않는 항목은 줄이거나 생략합니다."
-      }
+      },
+      "paradigm": "자유주의",
+      "theoryBranch": "신자유제도주의·레짐·협력",
+      "researchType": "자유주의",
+      "citationLine": "James D. Fearon (1998), Bargaining, Enforcement, and International Cooperation.",
+      "workType": "학술논문 또는 관련 출판물(서지 참조)"
     },
     {
       "id": "ir-liberal-order-challenges-2021",
@@ -23502,7 +23647,12 @@
           }
         ],
         "notes": "제시 점수는 공식 채점기준이 아니라 분량 배분 예시입니다. 지문에서 요구하지 않는 항목은 줄이거나 생략합니다."
-      }
+      },
+      "paradigm": "자유주의",
+      "theoryBranch": "자유주의 국제질서·구조적 자유주의",
+      "researchType": "자유주의",
+      "citationLine": "David A. Lake · Lisa L. Martin · Thomas Risse (2021), Challenges to the Liberal Order: Reflections on International Organization.",
+      "workType": "학술논문 또는 관련 출판물(서지 참조)"
     },
     {
       "id": "ir-sovereignty-paris-2020",
@@ -23580,7 +23730,12 @@
           }
         ],
         "notes": "제시 점수는 공식 채점기준이 아니라 분량 배분 예시입니다. 지문에서 요구하지 않는 항목은 줄이거나 생략합니다."
-      }
+      },
+      "paradigm": "구성주의",
+      "theoryBranch": "규범확산·주권·국제질서",
+      "researchType": "구성주의",
+      "citationLine": "Roland Paris (2020), The Right to Dominate: How Old Ideas About Sovereignty Pose New Challenges for World Order.",
+      "workType": "학술논문 또는 관련 출판물(서지 참조)"
     },
     {
       "id": "ir-order-coconstitution-tourinho-2021",
@@ -23658,7 +23813,12 @@
           }
         ],
         "notes": "제시 점수는 공식 채점기준이 아니라 분량 배분 예시입니다. 지문에서 요구하지 않는 항목은 줄이거나 생략합니다."
-      }
+      },
+      "paradigm": "구성주의",
+      "theoryBranch": "규범확산·주권·국제질서",
+      "researchType": "구성주의",
+      "citationLine": "Marcos Tourinho (2021), The Co-Constitution of Order.",
+      "workType": "학술논문 또는 관련 출판물(서지 참조)"
     },
     {
       "id": "ipe-hegemonic-stability-snidal-1985",
@@ -25711,7 +25871,12 @@
             ]
           }
         ]
-      }
+      },
+      "paradigm": "현실주의",
+      "theoryBranch": "신고전적 현실주의·동맹",
+      "researchType": "현실주의",
+      "citationLine": "Gideon Rose (1998), Neoclassical Realism and Theories of Foreign Policy.",
+      "workType": "학술논문 또는 관련 출판물(서지 참조)"
     },
     {
       "id": "ir-theory-snyder-alliance-dilemma-1984",
@@ -25791,7 +25956,12 @@
             ]
           }
         ]
-      }
+      },
+      "paradigm": "현실주의",
+      "theoryBranch": "신고전적 현실주의·동맹",
+      "researchType": "현실주의",
+      "citationLine": "Glenn H. Snyder (1984), The Security Dilemma in Alliance Politics.",
+      "workType": "학술논문 또는 관련 출판물(서지 참조)"
     },
     {
       "id": "ir-theory-snyder-deterrence-1961",
@@ -25869,7 +26039,12 @@
             ]
           }
         ]
-      }
+      },
+      "paradigm": "현실주의",
+      "theoryBranch": "안보딜레마·전략·분쟁",
+      "researchType": "현실주의",
+      "citationLine": "Glenn H. Snyder (1961), Deterrence and Defense: Toward a Theory of National Security.",
+      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)"
     },
     {
       "id": "ir-theory-ikenberry-liberalism-2009",
@@ -25947,7 +26122,85 @@
             ]
           }
         ]
-      }
+      },
+      "paradigm": "자유주의",
+      "theoryBranch": "자유주의 국제질서·구조적 자유주의",
+      "researchType": "자유주의",
+      "citationLine": "G. John Ikenberry (2009), Liberal Internationalism 3.0: America and the Dilemmas of Liberal World Order.",
+      "workType": "학술논문 또는 관련 출판물(서지 참조)"
+    },
+    {
+      "id": "ir-theory-ikenberry-after-victory-2001",
+      "type": "concept",
+      "subject": "국제정치학",
+      "category": "국제정치이론",
+      "subsection": "이론",
+      "title": "전후 국제질서·제도적 자기구속",
+      "author": "G. John Ikenberry",
+      "year": 2001,
+      "originalTitle": "After Victory: Institutions, Strategic Restraint, and the Rebuilding of Order after Major Wars",
+      "theoryArea": "자유주의·국제제도",
+      "summary": "전쟁에서 승리한 강대국이 자신의 권력을 제도적으로 구속하고 상대에게 신뢰할 수 있는 약속을 제공함으로써 협력적 전후 질서를 형성하는 과정을 비교 역사적으로 설명한다.",
+      "keywords": [
+        "아이켄베리",
+        "After Victory",
+        "헌정적 질서",
+        "전략적 자제",
+        "제도적 자기구속",
+        "자유주의 국제질서"
+      ],
+      "content": "[원전 및 출판사 자료에서 확인된 사실]\n아이켄베리(G. John Ikenberry)는 『After Victory』(2001)에서 나폴레옹전쟁 이후인 1815년, 제1차 세계대전 이후인 1919년, 제2차 세계대전 이후인 1945년과 같은 전후 질서 재편 시기를 비교한다. 전쟁 승리국이 새로 획득한 권력을 이용해 어떤 질서를 구축하며, 그 질서의 안정성은 강대국이 장래 행동을 구속하는 약속을 할 능력과 어떻게 관련되는지 검토한다.\n\n[논증의 중심]\n이 책의 출판사 설명에 따르면 민주주의의 확산과 국제제도의 활용은 단순 세력균형을 넘어 ‘헌정적’ 성격을 지닌 질서를 가능하게 한다. 미국의 상대적 우위가 크더라도 다자제도 및 개방된 정치적 특징과 결합하면 전략적 자제와 안정적 협력이 가능하다는 논의다. 핵심은 ‘패권이 존재하면 질서가 자동으로 유지된다’가 아니라 패권국이 제도에 의한 자기구속으로 다른 국가의 신뢰와 참여를 얻는 과정에 있다.\n\n[구조적 자유주의 공동논문과의 구분]\n『After Victory』(2001)는 아이켄베리의 단독 저서다. 1999년 듀드니(Daniel Deudney)와 아이켄베리의 공동논문은 전후 자유주의 질서의 다섯 구조적 특징을 분석한다. 두 저작의 근거와 분석대상을 구분해서 인용해야 한다.\n\n[비판과 범위 조건]\n이 논의는 제도적 자기구속과 협력을 이해하는 데 유용하지만, 제도 참여국 사이의 이익불일치, 대외 군사·경제적 권력의 비대칭, 제도 밖 국가와의 갈등은 별도 검토가 필요하다. 이런 한계는 수험적 평가이며 특정 문장에 대한 저자의 직접 인용이 아니다.",
+      "examPoints": [
+        "저자·원전 정확히 제시: 아이켄베리(2001), 『After Victory』",
+        "승리국의 권력 우위→제도에 의한 자기구속과 신뢰가능한 약속→안정적 전후 질서의 논리",
+        "1999년 듀드니와의 공동논문 ‘구조적 자유주의’와 구분",
+        "2024년 자유주의 국제질서 기출에서는 원칙·내외부 도전의 평가로 연결"
+      ],
+      "relatedIds": [
+        "ir-exam-2024-q1",
+        "ir-theory-deudney-ikenberry-1999",
+        "ir-theory-ikenberry-liberalism-2009"
+      ],
+      "sources": [
+        {
+          "label": "Ikenberry, After Victory (2001), Princeton University Press",
+          "url": "https://press.princeton.edu/books/paperback/9780691050911/after-victory"
+        },
+        {
+          "label": "Deudney & Ikenberry (1999), Review of International Studies",
+          "url": "https://doi.org/10.1017/S0260210599001795"
+        }
+      ],
+      "verified": true,
+      "verificationStatus": "Princeton University Press의 저서 소개·초록을 통해 확인. 본문 전수대조·정확한 발췌문은 미확인.",
+      "answerGuide": {
+        "status": "출처 확인 범위의 독립적 수험 답안 구성, 공식 채점표 아님",
+        "model": "저작의 문제의식 → 제도적 자기구속의 인과기제 → 역사적 적용 → 반론",
+        "steps": [
+          {
+            "heading": "Ⅰ. 서론: 연구문제",
+            "body": "전후 강대국의 질서 구축과 제도적 안정성을 질문으로 제시하고 저서·연도를 명시한다."
+          },
+          {
+            "heading": "Ⅱ. 이론적 핵심",
+            "body": "승전국의 권력 우위만으로 장기질서의 안정성을 설명하기 어려운 이유와 제도적 자기구속·전략적 자제를 설명한다."
+          },
+          {
+            "heading": "Ⅲ. 적용",
+            "body": "1815·1919·1945년의 전후 질서형성 사례를 이론과 연결하되 개별 역사적 사실을 정확히 확인한다."
+          },
+          {
+            "heading": "Ⅳ. 비판",
+            "body": "패권국의 약속 신뢰성·제도 외부 국가·강대국 경쟁 등 범위조건을 제시한다."
+          }
+        ],
+        "notes": "서론은 확인된 원전 취지에 기초한 수험생의 작성 예시이며 저자의 문장을 직접 인용한 것이 아님."
+      },
+      "paradigm": "자유주의",
+      "theoryBranch": "자유주의 국제질서·구조적 자유주의",
+      "researchType": "자유주의",
+      "citationLine": "G. John Ikenberry (2001), After Victory: Institutions, Strategic Restraint, and the Rebuilding of Order after Major Wars.",
+      "workType": "단행본·공식 보고서(해당 자료에 따라 확인)"
     }
   ],
   "theoryComparisons": [
@@ -27242,5 +27495,119 @@
       }
     ],
     "disclaimer": "판례 전수 원문 대조를 마치지 않은 수험용 상세 학습자료. 기존 내용과 판시를 검증 완료로 오인하지 말 것."
-  }
+  },
+  "irTheoryHierarchy": [
+    {
+      "name": "현실주의",
+      "branches": [
+        {
+          "name": "고전적 현실주의",
+          "ids": [
+            "ir-theory-carr-harmony-1939"
+          ]
+        },
+        {
+          "name": "구조적 현실주의·권력정치",
+          "ids": [
+            "ir-theory-waltz-1979",
+            "ir-theory-mearsheimer-offensive-2001",
+            "ir-relative-gains-snidal-1991"
+          ]
+        },
+        {
+          "name": "신고전적 현실주의·동맹",
+          "ids": [
+            "ir-theory-rose-neoclassical-1998",
+            "ir-theory-walt-balance-threat",
+            "ir-theory-schweller-underbalancing",
+            "ir-theory-snyder-alliance-dilemma-1984",
+            "ir-theory-power-transition"
+          ]
+        },
+        {
+          "name": "안보딜레마·전략·분쟁",
+          "ids": [
+            "ir-theory-jervis-1978",
+            "ir-theory-vanevera-offense-defense",
+            "ir-theory-snyder-deterrence-1961",
+            "ir-theory-mearsheimer-walt-offshore-2016"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "자유주의",
+      "branches": [
+        {
+          "name": "자유주의 국제질서·구조적 자유주의",
+          "ids": [
+            "ir-theory-deudney-ikenberry-1999",
+            "ir-theory-ikenberry-after-victory-2001",
+            "ir-theory-ikenberry-liberalism-2009",
+            "ir-liberal-order-challenges-2021"
+          ]
+        },
+        {
+          "name": "신자유제도주의·레짐·협력",
+          "ids": [
+            "ir-theory-keohane-1984",
+            "ir-theory-krasner-1982",
+            "ir-theory-oye-cooperation",
+            "ir-theory-axelrod-cooperation",
+            "ir-bargaining-fearon-1998"
+          ]
+        },
+        {
+          "name": "민주평화·상호의존",
+          "ids": [
+            "ir-democratic-peace-oneal-russett-1999"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "구성주의",
+      "branches": [
+        {
+          "name": "정체성·무정부성의 사회적 구성",
+          "ids": [
+            "ir-theory-wendt-1992"
+          ]
+        },
+        {
+          "name": "규범확산·주권·국제질서",
+          "ids": [
+            "ir-norm-lifecycle-finnemore-sikkink-1998",
+            "ir-sovereignty-paris-2020",
+            "ir-order-coconstitution-tourinho-2021"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "기타·횡단접근",
+      "branches": [
+        {
+          "name": "외교정책결정·인지",
+          "ids": [
+            "ir-theory-allison-three-models",
+            "ir-theory-jervis-perception-1976",
+            "ir-theory-kahneman-tversky-prospect-1979",
+            "ir-theory-putnam-1988",
+            "ir-audience-cost-fearon-1994",
+            "ir-autocratic-audience-weeks-2008"
+          ]
+        },
+        {
+          "name": "분쟁·인간안보·안보화",
+          "ids": [
+            "ir-theory-fearon-1995",
+            "ir-theory-walter-civilwar",
+            "ir-theory-human-security-undp-1994",
+            "ir-theory-copenhagen-securitization-1998"
+          ]
+        }
+      ]
+    }
+  ]
 }
