@@ -18980,7 +18980,62 @@
             ]
           }
         ]
-      }
+      },
+      "essaySolutions": [
+        {
+          "part": 1,
+          "points": 20,
+          "heading": "패권안정론과 군사·경제적 패권국의 안정화 기능",
+          "outline": [
+            "Ⅰ. 패권안정론의 공공재·지도력 논리 5점",
+            "Ⅱ. 군사안보적 패권과 억지·질서 유지 7점",
+            "Ⅲ. 경제적 패권과 개방·국제유동성 제공 6점",
+            "Ⅳ. 핵심 전제·한계 2점"
+          ],
+          "paragraphs": [
+            "패권안정론(Hegemonic Stability Theory)은 국제체제에서 강력한 지도국이 집단행동문제를 완화하고 공공재 또는 집단적으로 편익을 제공하는 질서의 유지에 중요한 역할을 수행한다는 설명이다. 킨들버거(Charles P. Kindleberger, 『The World in Depression, 1929–1939』, 1973)는 대공황기의 국제경제질서 불안정과 지도력의 부재를 연결해 설명했고, 길핀(Robert Gilpin, 『War and Change in World Politics』, 1981)은 권력분포와 국제질서 변화의 정치적 논리를 분석한다.",
+            "군사·안보적 측면에서 패권국은 동맹국에 대한 방위공약, 지역 세력균형의 유지, 주요 통로와 교역로의 안정성 보장, 국제적 위협에 대한 억지력을 제공할 수 있다. 패권국의 군사적 우위가 신뢰할 만한 안전보장 공약과 연결되면 동맹국이 각자 불확실한 자력구제에만 의존하는 비용이 줄어들 수 있다. 그러나 동맹국의 편승과 무임승차, 패권국에 대한 반발, 과도한 군사개입이라는 부작용도 검토해야 한다.",
+            "경제적 측면에서 지도국은 국제적 유동성과 금융위기 대응, 상대적으로 개방된 수입시장, 국제통화·결제의 안정과 제도적 협력을 촉진하는 역할을 할 수 있다. 킨들버거는 대공황기에 시장개방·장기대출·위기대응의 국제적 지도력을 충족할 국가가 충분히 역할하지 못했던 점에 주목했다. 1945년 이후 브레턴우즈 제도와 미국의 경제적 우위를 결합하면 지도력과 다자 규칙이 어떻게 함께 작동했는지 서술할 수 있다.",
+            "결론적으로 패권국의 존재는 질서 유지에 도움이 되는 조건일 수 있으나 안정의 충분조건으로 단정할 수 없다. 패권국의 무력사용·자기이익 추구가 오히려 불안정성을 낳을 수도 있으며, 제도주의는 패권국의 우위가 약화해도 기존 제도와 협력이 존속할 가능성을 강조한다."
+          ],
+          "sources": [
+            {
+              "label": "Kindleberger, The World in Depression 1929–1939, University of California Press",
+              "url": "https://www.ucpress.edu/books/the-world-in-depression-1929-1939/paper"
+            },
+            {
+              "label": "Snidal (1985), The Limits of Hegemonic Stability Theory",
+              "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/limits-of-hegemonic-stability-theory/8E5D4F10ABA32BE7545EFBBC84EA7BFB"
+            }
+          ]
+        },
+        {
+          "part": 2,
+          "points": 10,
+          "heading": "2008년 금융위기 이후 패권국의 역할 축소 주장과 근거",
+          "outline": [
+            "Ⅰ. 패권의 상대적 경제적 지위 변화 3점",
+            "Ⅱ. 국내 위기·국제적 지도력의 비용 4점",
+            "Ⅲ. 대안 제도·다극적 조정과 한계 3점"
+          ],
+          "paragraphs": [
+            "2008년 글로벌 금융위기 이후 미국의 금융·경제적 불안정이 심화되자 패권국이 국제금융질서의 안정과 위기 대응을 일방적으로 보장한다는 주장에 대한 의문이 제기되었다. 미국 국내 금융기관의 위기가 국제시장으로 전파되었다는 사실은 패권국이 안정 공급자이자 위기 발생의 주요 경로가 될 수 있음을 보여주는 사례다.",
+            "신흥경제국의 성장으로 세계경제의 상대적 비중이 변화하고 국제경제 조정의 이해관계가 다변화됨에 따라 단일 패권국이 무역·금융 규칙을 일방적으로 설계하는 능력에 한계가 나타났다. 미국의 재정·국내정치적 제약, 금융규제에 대한 입장 차이, 국제적 협력의 비용은 지도력의 행사를 어렵게 만들 수 있다.",
+            "또한 2008년 위기 이후 G20 정상회의 체제가 부각되면서 주요 신흥국을 포함한 다자 협의의 중요성이 커졌다는 점은 단일국가 지도력에 대한 보완적 수단의 확대를 보여준다. 그러나 G20 협력이 패권국의 모든 역할을 대체했다거나 미국의 경제력·군사력 우위가 소멸했다는 뜻은 아니다. 따라서 축소 주장은 절대적 쇠퇴보다는 상대적 영향력과 의제설정 능력·국내적 지도력 의지의 제약으로 한정하여 평가하는 것이 적절하다."
+          ],
+          "sources": [
+            {
+              "label": "G20, official background on 2008 Leaders' Summits",
+              "url": "https://www.g20.org/en/about-g20/"
+            },
+            {
+              "label": "IMF, Global Financial Stability Report, October 2008",
+              "url": "https://www.imf.org/en/Publications/GFSR/Issues/2016/12/31/Financial-Stress-and-Deleveraging-Macro-Financial-Implications-and-Policy-21331"
+            }
+          ]
+        }
+      ],
+      "solutionStatus": "2022 패권안정론 원전 기초 해설 등록"
     },
     {
       "id": "ir-exam-2022-q3",
