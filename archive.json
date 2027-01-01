@@ -22339,7 +22339,75 @@
           }
         ]
       },
-      "solutionStatus": "상세 해설 미작성 - 기존 논점·예시 목차만 제공"
+      "solutionStatus": "2020 수요독점·최저임금의 후생효과 전체 소문항 해설 등록",
+      "essaySolutions": [
+        {
+          "part": 1,
+          "points": 5,
+          "heading": "완전경쟁 노동시장에서 최저임금의 임금·고용효과",
+          "outline": [
+            "Ⅰ. 경쟁균형과 가격하한 (2점)",
+            "Ⅱ. 구속적 최저임금의 효과·그래프 (3점)"
+          ],
+          "paragraphs": [
+            "완전경쟁 노동시장에서 노동수요 D_L은 임금에 대해 우하향, 노동공급 S_L은 우상향한다고 가정한다. 두 곡선의 교점에서 경쟁균형 임금 w_c와 고용량 L_c가 결정된다. 최저임금 w_min이 균형임금 이하라면 구속력이 없어 균형은 변하지 않는다.",
+            "반면 w_min>w_c인 구속적 최저임금을 설정하면 기업의 노동수요량 L_D(w_min)은 감소하고 노동공급량 L_S(w_min)은 증가한다. 실제 고용량은 수요 측에 의해 L_D로 제한되며 노동초과공급(실업)은 L_S−L_D이다. 그래프는 w_c보다 높은 수평 최저임금선과 그 선이 D_L, S_L을 만나는 지점을 표시하면 된다."
+          ],
+          "sources": [
+            {
+              "label": "OpenStax, Principles of Economics 3e, §14.2 Wages and Employment in an Imperfectly Competitive Labor Market",
+              "url": "https://openstax.org/books/principles-economics-3e/pages/14-2-wages-and-employment-in-an-imperfectly-competitive-labor-market"
+            }
+          ]
+        },
+        {
+          "part": 2,
+          "points": 15,
+          "heading": "수요독점 노동시장의 임금·고용·사회후생과 경쟁균형 비교",
+          "outline": [
+            "Ⅰ. 수요독점의 노동한계지출곡선 (4점)",
+            "Ⅱ. 수요독점·완전경쟁 균형의 위치 (5점)",
+            "Ⅲ. 기업잉여·노동공급자잉여·후생손실 (6점)"
+          ],
+          "paragraphs": [
+            "노동시장에서 단일한 기업이 채용을 결정하는 수요독점에서는 기업이 더 많은 노동을 고용하려면 더 높은 임금을 지불해야 한다. 노동공급 역함수를 w(L)라 하면 총임금지출은 w(L)L이고 한계노동지출은 ME(L)=w(L)+Lw′(L)이다. 우상향 노동공급에서 w′(L)>0이므로 ME곡선은 노동공급곡선 위에 위치한다.",
+            "기업의 노동수요는 한계생산물가치 VMP_L(L) 또는 매출한계생산물 MRP_L(L)로 표현된다. 수요독점기업은 MRP_L(L_m)=ME(L_m)를 충족하는 L_m을 고용하고, 실제 임금 w_m은 노동공급곡선에서 w(L_m)으로 결정한다. 완전경쟁에서는 MRP_L(L_c)=w(L_c)이므로 통상 L_m<L_c, w_m<w_c이다.",
+            "수요독점에서 기업 잉여는 ∫₀^{L_m} MRP_L(L)dL−w_mL_m이고, 노동공급자 잉여는 w_mL_m−∫₀^{L_m}w(L)dL이다. 둘의 합은 ∫₀^{L_m}[MRP_L(L)−w(L)]dL이며, 경쟁균형이 효율적이라는 전제 아래 수요독점의 사중손실은 ∫_{L_m}^{L_c}[MRP_L(L)−w(L)]dL이다.",
+            "그림에서는 노동수요·노동공급·한계노동지출 세 곡선을 표시하고, ME와 수요의 교점에서 L_m을, 동일 고용량의 노동공급 지점에서 w_m을 읽는다. 경쟁균형의 L_c·w_c와 비교하여 수요독점의 낮은 임금·고용량 및 고용 감소 구간의 사회적 순편익 손실을 설명해야 한다."
+          ],
+          "notes": "기업잉여는 이 문항의 노동시장 부분잉여로 정의했으며 생산요소·산출물 시장 등 다른 요소는 일정하다고 가정한다.",
+          "sources": [
+            {
+              "label": "OpenStax, Principles of Economics 3e, §14.2 Wages and Employment in an Imperfectly Competitive Labor Market",
+              "url": "https://openstax.org/books/principles-economics-3e/pages/14-2-wages-and-employment-in-an-imperfectly-competitive-labor-market"
+            }
+          ]
+        },
+        {
+          "part": 3,
+          "points": 20,
+          "heading": "수요독점 아래 최저임금이 고용을 증가시킬 수 있는 조건",
+          "outline": [
+            "Ⅰ. 최저임금이 한계노동지출곡선을 바꾸는 방식 (6점)",
+            "Ⅱ. w_m에서 w_c까지의 고용 증가 효과 (7점)",
+            "Ⅲ. 경쟁임금 초과 시 고용 감소·실업과 후생 (5점)",
+            "Ⅳ. 비교와 결론 (2점)"
+          ],
+          "paragraphs": [
+            "수요독점 노동시장에서는 구속적인 최저임금이 반드시 고용을 감소시키지는 않는다. 수요독점기업은 추가 노동을 채용하려면 모든 기존 근로자에게 더 높은 임금을 지급해야 하기 때문에 한계노동지출곡선 ME=w+Lw′가 노동공급곡선보다 높다. 그런데 최저임금이 정해지면 그 임금으로 공급되는 노동량까지는 모든 근로자에게 같은 최저임금을 지급할 수 있어 한계노동지출이 일정한 구간이 발생한다.",
+            "구체적으로 w_m<w_min≤w_c 범위의 최저임금이 설정되고, 그 임금에서 노동공급량이 L_S(w_min)이라면 최저임금의 수평 한계지출 구간을 따라 기존 수요독점 고용량 L_m보다 더 많은 근로자를 고용할 유인이 생긴다. 표준 수요독점 모형에서는 이 구간의 고용량이 최저임금에 대응하는 노동공급량까지 증가할 수 있고, 최저임금이 경쟁균형 임금 w_c에 도달하면 고용도 L_c에 도달해 수요독점으로 인한 과소고용이 교정된다.",
+            "그러나 w_min>w_c까지 최저임금이 오르면 시장수요가 공급보다 적어지고, 실제 고용은 노동수요곡선 D_L 위에서 결정되는 L_D(w_min)<L_c로 감소한다. 노동공급을 초과하는 임금하한의 인상은 다시 고용감소·초과공급과 사회적 사중손실을 발생시킬 수 있다. 따라서 최저임금의 고용효과는 최초 노동시장의 시장구조와 최저임금의 높이에 의존한다.",
+            "그래프에는 원래의 수요독점 고용·임금(L_m,w_m), 경쟁균형(L_c,w_c) 및 적절한 최저임금의 수평구간을 함께 표시해야 한다. 결론적으로 완전경쟁에서는 구속적 최저임금이 고용을 감소시키지만, 수요독점에서는 적정 수준의 최저임금이 임금·고용을 동시에 증가시켜 기존의 왜곡을 완화할 수 있다."
+          ],
+          "sources": [
+            {
+              "label": "OpenStax, Principles of Economics 3e, §14.2 Wages and Employment in an Imperfectly Competitive Labor Market",
+              "url": "https://openstax.org/books/principles-economics-3e/pages/14-2-wages-and-employment-in-an-imperfectly-competitive-labor-market"
+            }
+          ]
+        }
+      ],
+      "solutionReviewedAt": "2027-01-01"
     },
     {
       "id": "econ-exam-2020-q3",
