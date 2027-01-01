@@ -1,0 +1,61 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026 경제학 제1문 · 노력·최저임금·기업 이윤극대화</title>
+<style>body{margin:0;background:#f7f9fb;color:#213449;font:16px/1.8 system-ui,-apple-system,"Noto Sans KR",sans-serif}main{max-width:980px;margin:auto;padding:30px 20px 90px}a{color:#17698d}h1{line-height:1.4;font-size:clamp(1.6rem,4vw,2.2rem)}h2{margin-top:42px;padding-bottom:9px;border-bottom:2px solid #dbe3ed;font-size:1.35rem}h3{font-size:1.1rem}.box{border:1px solid #d8e1ea;border-radius:12px;background:white;padding:18px 22px;margin:17px 0}.note{border-left:4px solid #bb8a3c;padding:13px 17px;background:#fff9ea}.eq{background:#ecf2f7;border-radius:8px;padding:13px;white-space:pre-wrap;overflow:auto;font:15px/1.75 ui-monospace,Consolas,monospace}.small{font-size:.91rem;color:#536b81}figure{margin:15px auto;max-width:680px}svg{width:100%;height:auto}figcaption{color:#52667a;font-size:.91rem}table{width:100%;border-collapse:collapse}th,td{border:1px solid #d5e0ea;padding:10px;text-align:left}th{background:#eaf1f7}</style></head><body><main>
+<a href="./index.html">← 학습 아카이브</a><h1>2026 경제학 제1문: 노동자 노력·최저임금·기업 이윤극대화</h1>
+<p>노력 함수가 임금 프리미엄에 의존할 때, 기업의 임금·고용 선택을 단계별로 구분하는 미시경제학 보충해설.</p>
+<div class="note"><strong>적용 범위:</strong> 아카이브의 제1문 주제에 근거해 만든 일반 모형 해설입니다. 2026 기출 원문의 수치, 구체적 노력함수, 소문항별 요구사항은 직접 대조하지 않았습니다. 아래 예시의 함수·계산값은 실제 기출 문제를 복원한 것이 아닙니다.</div>
+<h2>Ⅰ. 모형의 기본 설정</h2>
+<div class="box">
+<p>노동자 1인당 임금을 w, 고용인원을 L, 노동자 1인당 노력(effort)을 e, 생산량을 Q=F(eL), 생산물가격을 p라고 한다. 노동자의 노력이 최저임금 w̄을 초과하는 임금 프리미엄 x=w−w̄에 의해 결정된다고 가정하고 <strong>e=e(x), e'(x)&gt;0</strong>라 둔다. 최저임금이 생산·고용에 미치는 방향은 임금·노력 관계, 기업의 선택변수, 최저임금 제약의 구속 여부에 따라 달라진다.</p>
+<div class="eq">x = w − w̄
+Q = F(e(x)L)
+Π(w,L; w̄) = pF(e(w−w̄)L) − wL
+제약: w ≥ w̄, L ≥ 0</div>
+<p>노력 e가 임금 수준 자체가 아니라 초과보상 x에 의존한다는 설정은 표준적인 '노력은 임금 자체의 함수'인 효율임금 모형과 구별되어야 한다. 또한 노동시장 공급곡선이나 기업의 고용력은 문제에 없는 한 임의로 추가하지 않는다.</p>
+</div>
+<h2>Ⅱ. 임금과 고용을 모두 선택할 수 있는 내점의 일계조건</h2>
+<div class="box"><p>생산함수는 미분 가능하고 F'&gt;0, F''&lt;0, 노력함수는 양이며 증가한다고 하자. 먼저 고용 L에 대한 한계이윤 조건은 다음과 같다.</p>
+<div class="eq">∂Π/∂L = p F'(eL)·e − w = 0
+⇒ p F'(eL) = w/e</div>
+<p>이를 해석하면 생산단위의 한계수입생산과 노동의 실효단위당 임금이 같아야 한다. 다음으로 임금을 한 단위 올리면 임금비용이 L만큼 증가하되 노동자 노력과 생산이 증가한다.</p>
+<div class="eq">∂Π/∂w = pF'(eL)·e'(x)L − L = 0
+⇒ pF'(eL)·e'(x) = 1</div>
+<p>두 식을 결합하면 <strong>w·e'(x)/e(x)=1</strong>이 나온다. 여기서 x=w−w̄이다. 이 조건은 선택 가능한 임금·고용에 대한 <strong>내점해의 필요조건</strong>이며, 최적해의 존재·유일성·전역최적성을 보장하지 않는다.</p>
+<div class="eq">w · e'(w−w̄) / e(w−w̄) = 1</div>
+<p>최저임금 w̄이 변하면 임금 w를 고정하더라도 노력함수에 들어가는 프리미엄 x=w−w̄이 바뀐다는 점이 이 문제 유형의 핵심이다. 최저임금이 상승할 때 기업이 임금을 함께 올려 노력 수준을 보전하는지, 고용을 조정하는지는 구체 함수와 최적 조건을 함께 풀어야 판정할 수 있다.</p></div>
+<h2>Ⅲ. 최저임금 제약이 실제로 구속되는 경우</h2>
+<div class="box">
+<p>위의 내점 일계조건은 <strong>w&gt;w̄, L&gt;0</strong>가 성립하는 경우의 식이다. 만약 기업이 최소 허용임금 w̄에서 고용하기를 원하면 임금선택의 모서리해에 대한 부등식 조건을 사용해야 한다.</p>
+<div class="eq">w = w̄,  L > 0일 때
+∂Π/∂L = pF'(e(0)L)·e(0) − w̄ = 0
+∂Π/∂w = L[pF'(e(0)L)·e'(0) − 1] ≤ 0</div>
+<p>단, <strong>e(0)=0</strong>이면 임금이 정확히 최저임금인 경우 노동자 노력이 0인 특이점이 생길 수 있으므로, 이때에는 상기의 고용 내점식 자체가 성립하기 어렵다. 임금·노력함수의 정의역과 경계값을 실제 제시문에서 확인해야 한다.</p>
+<p>최저임금 변화의 총효과는 한계비용 상승과 노력변화에 따른 생산성 효과가 함께 나타날 수 있다. 그러므로 최저임금 인상이 <strong>반드시 고용감소</strong> 또는 <strong>반드시 고용증가</strong>로 이어진다는 단정은 이 일반형에서 도출되지 않는다.</p></div>
+<h2>Ⅳ. 기업의 선택 구조를 드러내는 그래프</h2>
+<figure><svg viewBox="0 0 700 345" role="img" aria-label="수평축 임금 프리미엄 x, 수직축 노력 e(x), 노력의 증가·체감 곡선과 프리미엄 상승에 따른 노력 증가를 나타내는 정성적 그래프">
+<path d="M67 20V290H650" stroke="#45596c" stroke-width="2" fill="none"/><text x="13" y="28" font-size="16">e(x)</text><text x="615" y="320" font-size="16">x</text>
+<path d="M72 289 C143 185 246 125 376 92 C475 75 552 67 632 63" stroke="#246c9c" stroke-width="4" fill="none"/>
+<path d="M255 122V290M465 77V290" stroke="#98a8b6" stroke-dasharray="6 5"/>
+<text x="248" y="315" font-size="14">x₀</text><text x="458" y="315" font-size="14">x₁</text>
+<circle cx="255" cy="122" r="5" fill="#aa6949"/><circle cx="465" cy="77" r="5" fill="#aa6949"/>
+<text x="303" y="192" font-size="15" fill="#567085">e'&gt;0, e''&lt;0 예시</text>
+</svg><figcaption>정성도해. 노력함수의 오목성(e''&lt;0)은 이 그림을 위한 추가 가정이며, 원본 기출의 함수 형태가 확인되기 전에는 일반적으로 요구되는 성질이라고 단정할 수 없다.</figcaption></figure>
+<h2>Ⅴ. 가상의 예시로 일계조건 확인</h2>
+<div class="box"><p>실제 기출 숫자가 아니라 계산 연습을 위해 <strong>e(x)=√x</strong> (x&gt;0)를 가정해 보자. 그러면 e'/e = 1/(2x)이다. 임금과 고용을 모두 선택하는 내점의 조건은 다음처럼 단순화된다.</p>
+<div class="eq">w · [1/(2(w−w̄))] = 1
+⇒ w = 2(w−w̄)
+⇒ w = 2w̄
+⇒ x = w̄</div>
+<p>이 결과는 노력함수의 특정 가정과 내점 조건에만 유효하다. 일반적인 e(x), 예를 들어 선형·로그형·비선형 노력함수에서는 최적 임금 프리미엄이 달라진다. 실제 답안을 작성할 때 이 예시 값을 문제에서 주어진 함수의 결과로 제시해서는 안 된다.</p></div>
+<h2>Ⅵ. 답안 작성 점검표</h2>
+<table><thead><tr><th>단계</th><th>필수 내용</th><th>흔한 오류</th></tr></thead><tbody>
+<tr><td>① 모형 설정</td><td>x=w−w̄, e=e(x), Π=pF(eL)−wL</td><td>노력함수를 e(w)로 바꿔 적음</td></tr>
+<tr><td>② 일계조건</td><td>고용과 임금을 각각 미분</td><td>노력의 임금 미분 e' 누락</td></tr>
+<tr><td>③ 제약 확인</td><td>w≥w̄, L≥0와 경계값 검토</td><td>모서리해에 내점 등식 강요</td></tr>
+<tr><td>④ 비교정태</td><td>새 최저임금에 맞춰 e와 기업 선택 재계산</td><td>고용 변화 방향을 무조건 단정</td></tr>
+<tr><td>⑤ 결론</td><td>문제의 함수에 의거해 해·경제적 의미를 분리</td><td>일반형의 조건을 기출 수치인 것처럼 사용</td></tr>
+</tbody></table>
+<h2>이론적 출처 및 적용 범위</h2>
+<p><strong>관련 고전적 모형:</strong> George A. Akerlof and Janet L. Yellen (eds.), <em>Efficiency Wage Models of the Labor Market</em> (Cambridge University Press, 1986). 임금과 노력의 상관성을 설명하는 학술적 배경 참고용이다. 위 문제의 '최저임금 초과 보상에 따른 노력' 설정은 독립된 구체 함수에 따라 달라질 수 있으므로 효율임금 모형의 결과를 기계적으로 대입하지 않는다.</p>
+<p class="small">이 페이지는 함수가 없는 상황에서도 적용 가능한 미분·제약 검토 순서를 제시한다. 공식 출제문항이나 외부 강의의 완전한 해설을 대조 완료했다고 주장하지 않는다. 작성: 2027-01-02.</p>
+</main></body></html>
