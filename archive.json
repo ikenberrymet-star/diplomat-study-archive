@@ -19150,7 +19150,57 @@
             ]
           }
         ]
-      }
+      },
+      "essaySolutions": [
+        {
+          "part": 1,
+          "points": 14,
+          "heading": "월츠의 핵확산 낙관론과 합리적 핵억지",
+          "outline": [
+            "Ⅰ. 월츠의 억지문제와 연구문헌 4점",
+            "Ⅱ. 확실한 보복·생존 유인에 따른 억지 6점",
+            "Ⅲ. 전략적 안정의 조건과 한계 4점"
+          ],
+          "paragraphs": [
+            "케네스 월츠(Kenneth N. Waltz)는 핵무기 확산이 반드시 핵전쟁 위험을 높이는 것은 아니며, 핵무기 보유국이 상대방의 보복 가능성을 고려하면 군사공격을 억제할 수 있다고 주장했다. 해당 논의는 월츠와 스콧 세이건(Scott D. Sagan)의 『The Spread of Nuclear Weapons: A Debate Renewed』에 정리된 논쟁에서 확인할 수 있다.",
+            "핵억지론의 기본 전제는 국가 지도자가 생존과 막대한 피해 회피를 중시하는 합리적 행위자라는 것이다. 상대국의 보복 능력이 생존할 수 있고 제2격 능력이 신뢰할 만하면, 선제 핵공격은 공격자에게도 감당하기 어려운 비용을 초래할 수 있다. 따라서 핵보유국은 상대에게 전면전을 개시하기보다 신중한 경쟁·위기관리를 선택할 유인을 갖는다.",
+            "월츠는 핵무기를 통한 보복 가능성이 재래식 전쟁을 억제하는 효과도 가질 수 있다고 보는 반면, 이러한 논증은 지도자의 합리적 계산, 통제 가능한 핵전력, 명확한 명령·통신·경보체계에 의존한다. 따라서 단순히 핵보유국 수가 늘면 전쟁이 기계적으로 줄어든다는 무조건적 명제로 정리해서는 안 된다."
+          ],
+          "sources": [
+            {
+              "label": "Stanford University, Waltz and Sagan, The Spread of Nuclear Weapons: A Debate Renewed",
+              "url": "https://cisac.fsi.stanford.edu/publications/the_spread_of_nuclear_weapons_a_debate_renewed"
+            }
+          ]
+        },
+        {
+          "part": 2,
+          "points": 16,
+          "heading": "앨리슨 조직과정모형에서의 핵확산 낙관론 비판",
+          "outline": [
+            "Ⅰ. 조직과정모형의 분석 단위 5점",
+            "Ⅱ. 표준운영절차·조직적 편향과 사고 위험 7점",
+            "Ⅲ. 합리적 억지의 전제 비판 및 결론 4점"
+          ],
+          "paragraphs": [
+            "앨리슨(Graham Allison)의 『Essence of Decision』(1971; 앨리슨·젤리코 개정판 1999)은 외교정책을 단일한 합리적 행위자 모형만으로 설명하는 데 한계를 지적한다. 조직과정모형(Model II)에 따르면 정부의 대외행동은 다양한 기관의 일상적 절차·조직적 능력·기존 규칙에 따라 산출될 수 있다.",
+            "핵무기 지휘·통제에서는 군부 조직의 표준운영절차, 복잡한 명령 전달, 조직 간 정보분절, 경보의 오작동, 사고와 불복종 가능성이 지도자의 최적화 계산과 다른 결과를 초래할 수 있다. 특히 핵기술·제도가 성숙하지 않은 신규 보유국에서 이런 조직적 위험이 더 커질 수 있다는 반론은 핵확산 낙관론의 합리적 중앙통제 전제를 직접 겨냥한다.",
+            "즉 월츠가 국가 수준에서 의도적 핵공격에 대한 억지의 균형을 강조한다면 조직과정모형은 실제 핵전력이 정부의 명령에 따라 항상 안전하고 합리적으로 운영되는지를 묻는다. 핵전쟁 위험은 의도된 선제공격뿐 아니라 사고·오판·절차적 실패에서도 발생할 수 있다. 따라서 ‘보복이 파괴적이므로 핵전쟁이 일어나지 않을 것’이라는 예측에는 통제체계의 제도적 신뢰성을 독립적으로 검증하는 조건이 필요하다."
+          ],
+          "sources": [
+            {
+              "label": "Allison, Essence of Decision, organizational behavior chapter (학술 출판사 목차)",
+              "url": "https://www.bloomsbury.com/uk/essence-of-decision-9798216380733/"
+            },
+            {
+              "label": "Stanford University, Waltz–Sagan proliferation debate",
+              "url": "https://cisac.fsi.stanford.edu/publications/the_spread_of_nuclear_weapons_a_debate_renewed"
+            }
+          ],
+          "notes": "핵조직의 실제 오작동 사례는 이 문항에서 요구하는 이론적 비판과 별도로 1차 사료로 검증해야 한다. 이를 실제 사건이라고 임의로 꾸며 쓰지 않는다."
+        }
+      ],
+      "solutionStatus": "핵억지·조직과정모형 해설 등록"
     },
     {
       "id": "ir-exam-2024-q3",
