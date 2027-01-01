@@ -1968,11 +1968,26 @@
     h.append(el("h3","","소문항별 서술형 해설"));
     h.append(el("span","verified-essay-progress","해설 "+item.essaySolutions.length+" / "+(item.examParts?.length||item.essaySolutions.length)+" 소문항"));
     block.append(h);
-    block.append(el("p","answer-guide-caution","제공된 기출 원문과 확인 가능한 원전·기본 모형을 근거로 독립 작성한 수험용 답안입니다. 시중 해설·강의의 문장을 전재하지 않았으며, 공식 채점기준이나 출제기관 모범답안이 아닙니다. 목차별 배점은 서술 분량 배분을 위한 제안입니다."));
+    const pending=(item.examParts||[]).filter(p=>/원본 PDF|원문 확인 필요|미확인|확인 필요/.test(text(p.task))).length;
+    block.append(el("p","answer-guide-caution",pending?("이 기출의 "+pending+"개 소문항은 원문 질문이 미확인입니다. 해설은 학습용 초안으로 사용하고 공식 원문과 대조해야 합니다. 아래 하위 목차 배점은 공식 채점기준이 아닙니다."):"소문항 설명은 등록된 문제 요약이며 원문 전재가 아닐 수 있습니다. 기출 해설은 독립 작성한 학습용 답안으로, 공식 채점기준이나 출제기관 모범답안이 아닙니다. 목차 배점은 편집상 제안입니다."));
     const revised=item.essaySolutions.filter(a=>a.revisionGrade==="심화 개정").length;
     block.append(el("p","exam-revision-flag",revised===item.essaySolutions.length?"심화 개정: 강사 해설의 배점별 논증 밀도를 참고하여 전체 소문항 확장":revised?"일부 소문항 심화 개정 ("+revised+"/"+item.essaySolutions.length+")":"기존 답안: 심화 개정 이전 분량 — 목차와 근거는 유지되지만 논증 보강이 필요합니다."));
     item.essaySolutions.forEach((answer,i)=>{
       const article=el("article","verified-essay-part");
+      const qpart=Array.isArray(item.examParts)?item.examParts[i]:null;
+      const qtask=text(qpart?.task);
+      const unresolved=/원본 PDF|원문 확인 필요|미확인|확인 필요/.test(qtask);
+      if(unresolved){
+        article.append(el("p","answer-guide-caution","⚠ 원문 미확인: 이 소문항의 문제문장·수치·제시문을 현재 페이지에서 확인할 수 없습니다. 아래 해설은 주제별 학습용 초안이며 문제 조건에 대한 완전한 정답으로 간주할 수 없습니다."));
+      }else if(qtask){
+        article.append(el("p","exam-revision-stamp","등록된 소문항 요약: "+qtask));
+      }
+      if(Array.isArray(answer.outline)&&answer.outline.length){
+        const pts=answer.outline.map(line=>{const m=String(line).match(/(\\d+)점/);return m?Number(m[1]):null;});
+        if(pts.every(Number.isFinite)&&pts.reduce((a,b)=>a+b,0)!==Number(answer.points)){
+          article.append(el("p","answer-guide-caution","목차별 제안 점수와 소문항 총점이 일치하지 않을 수 있으니 원문 배점과 대조해야 합니다."));
+        }
+      }
       const heading=el("h4","",(answer.part||i+1)+") "+(answer.points??"배점 미확인")+"점 — "+(answer.heading||"해설"));
       article.append(heading);
       if(answer.revisionGrade==="심화 개정")article.append(el("p","exam-revision-stamp","심화 해설 · 근거 및 반론·사안포섭 보강"));
