@@ -1892,6 +1892,74 @@
 
 
 
+
+  function appendExamGraph(container, spec) {
+    if(!spec || !Array.isArray(spec.lines) || !spec.lines.length)return;
+    const NS="http://www.w3.org/2000/svg";
+    const drawing=(tag,attrs,textValue)=>{
+      const node=document.createElementNS(NS,tag);
+      Object.entries(attrs||{}).forEach(([key,value])=>node.setAttribute(key,String(value)));
+      if(textValue!==undefined)node.textContent=String(textValue);
+      return node;
+    };
+    const lines=spec.lines.filter(series=>Array.isArray(series.points)&&series.points.length>=2).map(series=>({
+      label:String(series.label||"곡선"),
+      points:series.points.map(pair=>[Number(pair[0]),Number(pair[1])]).filter(pair=>pair.every(Number.isFinite))
+    })).filter(series=>series.points.length>=2);
+    if(!lines.length)return;
+    const marks=(Array.isArray(spec.points)?spec.points:[]).map(mark=>({
+      x:Number(mark.x),y:Number(mark.y),label:String(mark.label||"")
+    })).filter(mark=>Number.isFinite(mark.x)&&Number.isFinite(mark.y));
+    const coords=lines.flatMap(series=>series.points).concat(marks.map(p=>[p.x,p.y]));
+    let x0=Math.min(...coords.map(p=>p[0])),x1=Math.max(...coords.map(p=>p[0]));
+    let y0=Math.min(...coords.map(p=>p[1])),y1=Math.max(...coords.map(p=>p[1]));
+    if(x0===x1){x0-=1;x1+=1;}if(y0===y1){y0-=1;y1+=1;}
+    const xm=(x1-x0)*.05, ym=(y1-y0)*.09;x0-=xm;x1+=xm;y0-=ym;y1+=ym;
+    const W=680,H=348,l=70,r=28,t=25,b=61;
+    const scaleX=x=>l+(x-x0)/(x1-x0)*(W-l-r);
+    const scaleY=y=>H-b-(y-y0)/(y1-y0)*(H-t-b);
+    const figure=el("figure","exam-figure");
+    const figTitle=el("figcaption","exam-figure-title",String(spec.title||"경제학 그래프"));
+    figure.append(figTitle);
+    const svg=drawing("svg",{viewBox:"0 0 "+W+" "+H,role:"img","aria-label":String(spec.title||"경제학 분석 그래프")});
+    const font={fill:"#52667d","font-size":"12","font-family":"system-ui, sans-serif"};
+    const fmt=n=>Number(n).toLocaleString("ko-KR",{maximumFractionDigits:2});
+    for(let i=0;i<=4;i++){
+      const yy=y0+(y1-y0)*i/4, py=scaleY(yy);
+      svg.append(drawing("line",{x1:l,x2:W-r,y1:py,y2:py,stroke:"#e6eaf0","stroke-width":1}));
+      svg.append(drawing("text",{x:l-9,y:py+4,"text-anchor":"end",...font},fmt(yy)));
+    }
+    for(let i=0;i<=5;i++){
+      const xx=x0+(x1-x0)*i/5,px=scaleX(xx);
+      svg.append(drawing("text",{x:px,y:H-b+23,"text-anchor":"middle",...font},fmt(xx)));
+    }
+    svg.append(drawing("line",{x1:l,x2:W-r,y1:H-b,y2:H-b,stroke:"#66778b","stroke-width":"1.4"}));
+    svg.append(drawing("line",{x1:l,x2:l,y1:t,y2:H-b,stroke:"#66778b","stroke-width":"1.4"}));
+    svg.append(drawing("text",{x:(W+l-r)/2,y:H-10,"text-anchor":"middle",...font,"font-size":13},String(spec.xLabel||"x")));
+    svg.append(drawing("text",{x:17,y:(H-b+t)/2,transform:"rotate(-90 17 "+((H-b+t)/2)+")","text-anchor":"middle",...font,"font-size":13},String(spec.yLabel||"y")));
+    const colors=["#2677a2","#b66c33","#56875a","#9859a7","#bd525e"];
+    lines.forEach((series,index)=>{
+      const pts=series.points.map(pair=>scaleX(pair[0]).toFixed(1)+","+scaleY(pair[1]).toFixed(1)).join(" ");
+      svg.append(drawing("polyline",{points:pts,fill:"none",stroke:colors[index%colors.length],"stroke-width":2.6,"stroke-linecap":"round","stroke-linejoin":"round"}));
+    });
+    marks.forEach(mark=>{
+      const px=scaleX(mark.x),py=scaleY(mark.y);
+      svg.append(drawing("circle",{cx:px,cy:py,r:4.5,fill:"#27394c",stroke:"#fff","stroke-width":1.5}));
+      svg.append(drawing("text",{x:Math.min(W-9,px+9),y:Math.max(t+13,py-8),...font,"font-size":12,"font-weight":600},mark.label.slice(0,42)));
+    });
+    figure.append(svg);
+    const legend=el("div","exam-figure-legend");
+    lines.forEach((series,index)=>{
+      const item=el("span","exam-figure-legend-item");
+      const swatch=el("i","exam-figure-swatch");
+      swatch.style.backgroundColor=colors[index%colors.length];
+      item.append(swatch,document.createTextNode(series.label));legend.append(item);
+    });
+    figure.append(legend);
+    if(spec.note)figure.append(el("p","exam-figure-note",String(spec.note)));
+    container.append(figure);
+  }
+
   function appendVerifiedEssaySolutions(container,item){
     if(item.type!=="exam"||!Array.isArray(item.essaySolutions)||!item.essaySolutions.length)return;
     const block=el("section","verified-exam-essay");
@@ -1912,6 +1980,7 @@
       const content=el("div","verified-essay-prose");
       (answer.paragraphs||[]).forEach(par=>content.append(el("p","",par)));
       article.append(content);
+      if(Array.isArray(answer.graphs))answer.graphs.forEach(graph=>appendExamGraph(article,graph));
       if(answer.notes)article.append(el("p","answer-guide-caution",answer.notes));
       if(Array.isArray(answer.sources)&&answer.sources.length){
         const detail=el("details","verified-essay-sources");
