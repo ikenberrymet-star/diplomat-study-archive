@@ -3186,3 +3186,10 @@ dialog.modal[open] {
 .verified-essay-sources summary{font-size:13px;color:#305875;font-weight:650;cursor:pointer}
 .verified-essay-sources li{padding:4px 0;font-size:12px;overflow-wrap:anywhere}
 @media(max-width:650px){.verified-exam-essay{padding:14px}.verified-essay-prose p{font-size:13.5px}}
+
+
+.exam-solution-coverage{margin:15px 0;padding:15px 18px;border:1px solid #d8e1e9;background:#f7f9fc;border-radius:7px;color:#203953}
+.exam-solution-coverage[hidden]{display:none}
+.exam-coverage-stats strong{font-size:16px}
+.exam-coverage-stats p{margin:7px 0 0;font-size:12px;color:#66778a;line-height:1.7}
+.exam-solution-pending{font-size:11px;background:#eef1f4;color:#6b7580;padding:4px 8px;border-radius:4px}
