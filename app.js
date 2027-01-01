@@ -32,6 +32,7 @@
     irSyllabusExpanded: true,
     examAnswerPatterns: [],
     examCoverage: null,
+    solutionCoverage: null,
     examAnalyses: [],
     selectedTheories: [],
     irTopicFilter:"all",
@@ -591,6 +592,7 @@
       state.irTheoryHierarchy = Array.isArray(payload.irTheoryHierarchy) ? payload.irTheoryHierarchy.filter(isRecord) : [];
       state.examAnswerPatterns = Array.isArray(payload.examAnswerPatterns) ? payload.examAnswerPatterns.filter(isRecord) : [];
       state.examCoverage = isRecord(payload.examCoverage) ? payload.examCoverage : null;
+      state.solutionCoverage = isRecord(payload.solutionCoverage) ? payload.solutionCoverage : null;
       state.examAnalyses = Array.isArray(payload.examAnalyses) ? payload.examAnalyses.filter(isRecord) : [];
       state.theoryComparisons = Array.isArray(payload.theoryComparisons) ? payload.theoryComparisons.filter(record =>
         isRecord(record) && Array.isArray(record.ids) && record.ids.length === 2
@@ -1054,6 +1056,7 @@
     renderIrSyllabus();
     renderExamMethodPanel();
     renderExamAnalysisPanel();
+    renderExamSolutionCoverage();
 
     $("archive-empty").hidden = items.length > 0;
 
@@ -1169,6 +1172,7 @@
     if(item.verified===false)header.append(el("span","study-verify",item.type==="exam"?"원문 대조 필요":"검증 필요"));
     if(item.type==="exam"&&item.sourceVerification)header.append(el("span","exam-original-confirmed","첨부 PDF 배점 확인"));
     if(item.type==="exam"&&item.essaySolutions?.length)header.append(el("span","exam-solution-complete","서술형 해설 "+item.essaySolutions.length+"개"));
+    if(item.type==="exam"&&!item.essaySolutions?.length)header.append(el("span","exam-solution-pending","상세 해설 미작성"));
     if(item.subject==="국제정치학"&&item.type==="concept"&&item.relatedIds?.some(id=>id.startsWith("ir-exam-"))){
       const n=item.relatedIds.filter(id=>id.startsWith("ir-exam-")).length;
       header.append(el("span","exam-linked-count","연결 기출 "+n+"건"));
@@ -1746,6 +1750,23 @@
   }
 
 
+
+
+  function renderExamSolutionCoverage(){
+    const list=$("archive-list");if(!list)return;
+    let panel=$("exam-solution-coverage");
+    if(!panel){panel=el("section","exam-solution-coverage");panel.id="exam-solution-coverage";list.parentNode.insertBefore(panel,list);}
+    panel.replaceChildren();
+    const p=state.studyPath;
+    const visible=p.section==="기출"&&["국제정치학","국제법","경제학","학제통합논술"].includes(p.subject);
+    panel.hidden=!visible;if(!visible)return;
+    const records=state.archive.filter(x=>x.type==="exam"&&x.subject===p.subject);
+    const completed=records.filter(x=>x.essaySolutions?.length===x.examParts?.length && x.essaySolutions?.length>0).length;
+    const div=el("div","exam-coverage-stats");
+    div.append(el("strong","",p.subject+" 상세 해설 "+completed+" / "+records.length+"개"));
+    div.append(el("p","", "소문항별 서술형 해설이 있는 문항에만 ‘서술형 해설’ 표시가 붙습니다. 표시가 없는 문제는 아직 간략한 답안 목차만 제공합니다."));
+    panel.append(div);
+  }
 
   function renderExamAnalysisPanel(){
     const root=$("archive-list");if(!root)return;
