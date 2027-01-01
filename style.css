@@ -3170,3 +3170,19 @@ dialog.modal[open] {
 .ir-detail-section h4{color:#163953;font-size:15px;margin:5px 0 9px}
 .ir-detail-section p{white-space:pre-wrap;line-height:1.9;font-size:14px;margin:0}
 @media(max-width:680px){.ir-tree-major-name{padding:13px 16px}.ir-tree-branch{padding:15px}.ir-tree-branches{grid-template-columns:1fr}.ir-tree-header h2{font-size:20px}.ir-essay-intro{padding:14px}.ir-essay-intro-text{font-size:14px}}
+
+
+/* Original, point-weighted extended examination essays */
+.verified-exam-essay{margin:20px 0 28px;padding:20px;border:1px solid #cbd8e6;border-radius:8px;background:#fff}
+.verified-essay-header{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.verified-essay-header h3{font-size:19px;color:#142d49;margin:0}
+.verified-essay-progress,.exam-solution-complete{font-size:12px;padding:5px 9px;background:#e9f4ee;color:#286447;border-radius:4px}
+.verified-essay-part{margin:22px 0;padding:0 0 17px;border-bottom:1px solid #dae3eb}
+.verified-essay-part:last-child{border:0;padding-bottom:0}
+.verified-essay-part h4{font-size:17px;margin:0 0 11px;color:#163a61}
+.verified-essay-outline{background:#f3f6fa;padding:14px 19px 14px 34px;border-radius:6px;font-size:13px;line-height:1.85}
+.verified-essay-prose p{font-size:14px;line-height:2.05;margin:12px 0;white-space:pre-wrap}
+.verified-essay-sources{margin:14px 0;padding:10px 13px;border:1px solid #e1e7ef;border-radius:5px}
+.verified-essay-sources summary{font-size:13px;color:#305875;font-weight:650;cursor:pointer}
+.verified-essay-sources li{padding:4px 0;font-size:12px;overflow-wrap:anywhere}
+@media(max-width:650px){.verified-exam-essay{padding:14px}.verified-essay-prose p{font-size:13.5px}}
