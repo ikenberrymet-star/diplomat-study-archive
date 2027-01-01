@@ -3193,3 +3193,19 @@ dialog.modal[open] {
 .exam-coverage-stats strong{font-size:16px}
 .exam-coverage-stats p{margin:7px 0 0;font-size:12px;color:#66778a;line-height:1.7}
 .exam-solution-pending{font-size:11px;background:#eef1f4;color:#6b7580;padding:4px 8px;border-radius:4px}
+
+
+/* Scored essay model: instructional prose and verified mathematical figures */
+.verified-exam-essay{max-width:100%}
+.verified-essay-part{padding-block:20px;border-bottom:1px solid var(--line,#dce3eb)}
+.verified-essay-prose{font-size:15px;line-height:1.95;letter-spacing:0.002em;word-break:keep-all;overflow-wrap:anywhere}
+.verified-essay-prose p{margin:0 0 17px;white-space:pre-wrap}
+.verified-essay-outline{line-height:1.7;margin-block:13px 18px}
+.exam-figure{margin:22px 0 26px;border:1px solid #dbe4ed;border-radius:12px;padding:16px;background:#fcfdff;overflow:hidden}
+.exam-figure-title{font-weight:700;color:#253e55;margin-bottom:12px;font-size:15px}
+.exam-figure svg{display:block;width:100%;height:auto;max-width:100%;overflow:visible}
+.exam-figure-legend{display:flex;gap:9px 18px;flex-wrap:wrap;padding:5px 7px 0}
+.exam-figure-legend-item{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:#506172}
+.exam-figure-swatch{display:inline-block;flex:0 0 auto;width:16px;height:3px;border-radius:3px}
+.exam-figure-note{font-size:12px;line-height:1.7;color:#697b90;border-top:1px dashed #dde3ea;margin-top:12px;padding-top:10px}
+@media(max-width:620px){.verified-essay-prose{font-size:14px;line-height:1.85}.exam-figure{padding:10px}.exam-figure-legend-item{font-size:11px}}
