@@ -1969,6 +1969,19 @@
     h.append(el("span","verified-essay-progress","해설 "+item.essaySolutions.length+" / "+(item.examParts?.length||item.essaySolutions.length)+" 소문항"));
     block.append(h);
     const pending=(item.examParts||[]).filter(p=>/원본 PDF|원문 확인 필요|미확인|확인 필요/.test(text(p.task))).length;
+    const supplementLinks={
+      "econ-exam-2026-q1": ["./economics-2026-q1-effort.html","임금·노력·최저임금 심화 보충자료"],
+      "econ-exam-2026-q2": ["./economics-2026-q2-seigniorage.html","화폐주조차익·인플레이션 조세 그래프 보충자료"],
+      "econ-exam-2026-q3": ["./economics-2026-q3-portfolio.html","포트폴리오 밸런스·신축가격 통화모형 보충자료"]
+    };
+    if(supplementLinks[item.id]){
+      const [href,label]=supplementLinks[item.id];
+      const note=el("p","exam-revision-stamp");
+      const link=el("a","",label);
+      link.href=href;link.target="_blank";link.rel="noopener noreferrer";
+      note.append("별도 보충 해설: ",link);
+      block.append(note);
+    }
     block.append(el("p","answer-guide-caution",pending?("이 기출의 "+pending+"개 소문항은 원문 질문이 미확인입니다. 해설은 학습용 초안으로 사용하고 공식 원문과 대조해야 합니다. 아래 하위 목차 배점은 공식 채점기준이 아닙니다."):"소문항 설명은 등록된 문제 요약이며 원문 전재가 아닐 수 있습니다. 기출 해설은 독립 작성한 학습용 답안으로, 공식 채점기준이나 출제기관 모범답안이 아닙니다. 목차 배점은 편집상 제안입니다."));
     const revised=item.essaySolutions.filter(a=>a.revisionGrade==="심화 개정").length;
     block.append(el("p","exam-revision-flag",revised===item.essaySolutions.length?"심화 개정: 강사 해설의 배점별 논증 밀도를 참고하여 전체 소문항 확장":revised?"일부 소문항 심화 개정 ("+revised+"/"+item.essaySolutions.length+")":"기존 답안: 심화 개정 이전 분량 — 목차와 근거는 유지되지만 논증 보강이 필요합니다."));
