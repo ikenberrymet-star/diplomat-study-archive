@@ -1,0 +1,79 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026 경제학 제3문 | 포트폴리오 밸런스·신축가격 통화모형</title>
+<style>
+:root{--ink:#1b3045;--edge:#dbe4ed;--blue:#14628e}*{box-sizing:border-box}body{margin:0;background:#f6f8fb;color:var(--ink);font:16px/1.82 system-ui,-apple-system,"Noto Sans KR",sans-serif}main{max-width:1050px;margin:auto;padding:28px 20px 90px}a{color:var(--blue)}h1{line-height:1.4;font-size:clamp(1.7rem,3.5vw,2.3rem)}h2{font-size:1.4rem;margin-top:45px;border-bottom:2px solid var(--edge);padding-bottom:8px}h3{font-size:1.15rem;margin-top:27px}.sub{color:#53677a}.box{background:#fff;border:1px solid var(--edge);border-radius:13px;padding:19px 23px;margin:20px 0}.alert{border-left:4px solid #c18a43;background:#fff8ec;padding:13px 17px}.equation{overflow:auto;background:#eaf1f7;border-radius:8px;padding:12px 16px;font-family:ui-monospace,Consolas,monospace;white-space:pre-wrap}.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:15px}.cols .box{margin:0}svg{max-width:100%;height:auto}figure{margin:14px 0}figcaption{font-size:.9rem;color:#52677a}table{width:100%;border-collapse:collapse;background:white}th,td{border:1px solid var(--edge);padding:10px;vertical-align:top;text-align:left}th{background:#eaf0f6}.muted{font-size:.91rem;color:#53677a}ol{padding-left:24px}@media(max-width:580px){main{padding:16px 12px 60px}.box{padding:15px}}</style></head><body><main>
+<a href="./index.html">← 학습 아카이브</a>
+<h1>2026 경제학 제3문 심화 보충 해설</h1><p class="sub">중앙은행 공개시장매입 · 포트폴리오 밸런스 환율모형 · 신축가격 통화모형</p>
+<div class="alert"><strong>자료의 범위:</strong> 현재 아카이브의 제3문 분류 및 소문항별 제시 배점(각 15점)을 바탕으로 재구성한 <strong>모형 중심의 보충답안</strong>입니다. 공식 문제지의 소문항 원문·함수·세부 조건은 이 페이지에서 직접 대조하지 못했습니다. 따라서 문제의 정확한 문구에 대한 확정적 정답이나 공식 채점기준으로 사용하지 마세요. 앞서 작성한 <a href="./economics-bond-purchases.html">먼델–플레밍 IS–LM 해설</a>은 구분되는 별도의 모형입니다.</div>
+<h2>기본 설정 및 기호</h2>
+<p>소국 경제에서 국내 민간이 <strong>통화 M, 자국통화표시 국내채권 B, 외화표시 해외채권 F</strong>를 보유한다고 가정한다. 환율 <strong>E</strong>는 외국통화 1단위의 국내통화가격이다. 따라서 <strong>E↑ = 자국통화 절하</strong>이다. 민간 명목자산의 국내통화 표시 가치를 <strong>W = M + B + EF</strong>로 표기할 수 있다. 이 식은 자산의 단위와 가격을 단순화한 회계적 표현이며, 채권의 액면·시장가격이 따로 주어지면 그 가격을 곱해 수정해야 한다.</p>
+<p>포트폴리오 밸런스 접근은 자국통화채권과 해외통화채권이 <strong>위험·유동성 측면에서 불완전대체</strong>라는 점을 중시한다. 자산수요는 이자율과 기대환율, 위험, 부에 의존한다. 이때 채권매입은 통화공급과 민간의 채권 보유가능량을 동시에 바꾸는 <strong>자산구성 충격</strong>이다. <a href="https://www.elibrary.imf.org/view/journals/024/1977/002/article-A001-en.xml">IMF, 1977년 환율 변동성 논문</a>.</p>
+<h2>제1소문항 | 포트폴리오 밸런스 모형 (15점 배분 예시)</h2>
+<section class="box"><h3>Ⅰ. 모형과 균형조건 (4점)</h3>
+<p><strong>확립된 이론:</strong> 국내 민간의 원하는 자산비중을 m(·), b(·), f(·)라고 하면, 금융자산 시장청산의 직관적인 표현은 <span class="equation">M = m(i, i*, 기대환율, 위험, W) · W
+B = b(i, i*, 기대환율, 위험, W) · W
+EF = f(i, i*, 기대환율, 위험, W) · W
+m + b + f = 1</span>이다. 이는 특정 기출문제의 원문 함수가 아니라 <strong>일반적 모형 구조를 보여주는 도식</strong>이며, 통화·채권 수요의 부호와 탄력성은 함수 형태 및 자산수익률 정의에 따라 추가로 정해야 한다.</p>
+<h3>Ⅱ. 국내채권 공개시장매입의 1차 효과 (5점)</h3>
+<p>중앙은행이 민간 보유의 국내채권을 Δ만큼 매입하고 새로 공급한 통화로 대금을 지급하면, 회계적으로 <strong>민간의 통화는 +Δ, 민간의 국내채권은 −Δ</strong>만큼 변한다(거래 시점의 시장가치로 측정). 이 단계는 <strong>통화공급 확대 효과</strong>와 <strong>민간 국내채권의 순공급 감소 효과</strong>를 동시에 포함한다. 즉 '국내채권 공급이 확대된다'고 서술하면 매입 주체와 민간 잔존공급을 혼동한 것이다.</p>
+<p>매입 직후 민간이 이전 비중을 선호한다면 과다하게 보유한 통화를 줄이고 부족해진 국내채권 또는 해외채권으로 재배분하려 한다. 국내채권 가격 상승과 수익률 하락, 외화자산의 상대적 수요 증가 등은 자산수요 민감도와 시장청산 제약 아래 함께 결정된다.</p>
+<h3>Ⅲ. 환율조정과 부의 재평가 (6점)</h3>
+<p><strong>조건부 비교정태:</strong> 다른 조건이 고정되고 통화 확대에 따라 외화자산 초과수요가 발생하면 E의 상승(자국통화 절하)이 포트폴리오 균형 회복의 한 경로가 된다. 외화표시 보유자산의 원화 환산액 EF가 달라지는 <strong>환율에 의한 부의 재평가</strong>도 고려해야 한다. 따라서 개방경제 통화정책을 단순히 '금리 하락 → 환율 상승'으로만 환원해서는 안 된다.</p>
+<p>그러나 <strong>매입 전후 환율 변화의 유일한 부호·크기</strong>를 원문에 없는 자산수요 탄력성으로 단정할 수는 없다. 위험프리미엄·기대환율·채권시장 조건이 함께 움직이면 비교정태 결과가 달라질 수 있다. 실제 시험에서는 문제에 주어진 수요함수와 부호제약으로 최종 결과를 판정한다.</p>
+</section>
+<div class="cols">
+<div class="box"><figure><svg viewBox="0 0 430 255" role="img" aria-label="공개시장매입에 따른 민간 자산구성의 거래 전후 비교: 통화는 증가, 국내채권은 감소, 외화채권은 거래 직후 변동 없음">
+<text x="22" y="27" font-size="15" font-weight="600" fill="#263a4b">민간 보유 자산의 거래 시점 변화</text>
+<text x="20" y="73" font-size="14">M (통화)</text><rect x="140" y="52" width="130" height="24" fill="#9ec2de"/><rect x="140" y="85" width="190" height="24" fill="#266d9b"/><text x="335" y="103" font-size="12">매입 후</text>
+<text x="20" y="156" font-size="14">B (국내채권)</text><rect x="140" y="135" width="190" height="24" fill="#9ec2de"/><rect x="140" y="168" width="130" height="24" fill="#266d9b"/>
+<text x="141" y="226" font-size="12" fill="#53677a">연한색: 매입 전 / 진한색: 매입 후</text></svg><figcaption>정성적 수량도: 수치는 임의의 그림 길이이며 관측값이나 기출 수치가 아닙니다. 해외채권은 거래 직후 직접 교환대상이 아닐 수 있지만 가격 재평가 후 가치는 변할 수 있습니다.</figcaption></figure></div>
+<div class="box"><figure><svg viewBox="0 0 430 255" role="img" aria-label="포트폴리오 재균형 순서도: 중앙은행의 국내채권 매입에서 민간 통화 증가와 국내채권 감소, 보유비중 불일치, 금리와 환율의 조정으로 이어지는 흐름">
+<rect x="75" y="12" width="280" height="37" rx="7" fill="#dcebf5"/><text x="215" y="36" text-anchor="middle" font-size="14">중앙은행의 국내채권 매입</text>
+<path d="M215 49V69" stroke="#61778b" stroke-width="2"/><path d="M210 63l5 8 5 -8" fill="#61778b"/>
+<rect x="34" y="73" width="362" height="37" rx="7" fill="#dcebf5"/><text x="215" y="97" text-anchor="middle" font-size="14">민간 M ↑, B ↓</text>
+<path d="M215 110V130" stroke="#61778b" stroke-width="2"/><path d="M210 124l5 8 5 -8" fill="#61778b"/>
+<rect x="34" y="134" width="362" height="37" rx="7" fill="#dcebf5"/><text x="215" y="158" text-anchor="middle" font-size="14">희망 보유비중과 실제 보유비중 괴리</text>
+<path d="M215 171V191" stroke="#61778b" stroke-width="2"/><path d="M210 185l5 8 5 -8" fill="#61778b"/>
+<rect x="25" y="195" width="380" height="45" rx="7" fill="#a5cbe4"/><text x="215" y="214" text-anchor="middle" font-size="14">채권가격·금리·환율·부의 재평가</text><text x="215" y="230" text-anchor="middle" font-size="12">자산시장 재청산</text></svg><figcaption>정성적 전달경로. 각 내생변수의 변화폭은 개별 자산수요식에 의존합니다.</figcaption></figure></div></div>
+<h2>제2소문항 | 신축가격 통화모형과 비교 (15점 배분 예시)</h2>
+<section class="box"><h3>Ⅰ. PPP·화폐수요의 균형 (5점)</h3>
+<p><strong>확립된 이론:</strong> 신축가격 통화모형에서는 국내외 물가가 즉시 조정되고 구매력평가(PPP)가 성립한다고 가정한다. 국내 및 해외 화폐시장균형과 PPP를 결합하면 환율은 <strong>상대 명목화폐공급과 상대 실질화폐수요</strong>로 표현할 수 있다. 여기서는 실질화폐수요를 L(Y,i)로 둔다.</p>
+<div class="equation">M/P = L(Y,i)      M*/P* = L*(Y*,i*)
+E = P/P*
+⇒ E = (M/M*) · [L*(Y*,i*) / L(Y,i)]</div>
+<p>외국통화 1단위의 국내통화 가격을 E로 정의했으므로 PPP 표현은 E=P/P*이다. 이 식은 PPP·화폐시장 균형이 정확히 성립하는 기본형이다. 소득·금리·환율기대가 내생적으로 변하는 모형에서는 그에 맞는 추가 균형식이 필요하다.</p>
+<h3>Ⅱ. 공개시장매입의 효과 (5점)</h3>
+<p>기타 조건, 국내외 실질화폐수요와 해외 명목변수가 불변이면 중앙은행의 국내채권 매입이 국내 명목화폐공급 M을 증가시키고 <strong>국내 물가 P 및 환율 E를 같은 비율로 상승</strong>시킨다. 즉 국내통화의 명목절하가 발생하지만, 가격이 함께 조정되어 <strong>실질환율 및 실질산출의 영구적 변화는 기본 모형에서 발생하지 않는다</strong>. 이는 모든 시점에서 언제나 성립하는 현실의 예측이 아니라 신축가격·PPP·외생 실질변수라는 가정에 의존한다.</p>
+<p>예컨대 국내 실질화폐수요와 해외 변수가 고정되고 M이 10% 증가하면, 위 식에서 E가 10% 증가한다. 이는 <strong>별도로 만든 설명용 예시</strong>일 뿐 기출문제에서 10%를 제시한 것은 아니다.</p>
+<h3>Ⅲ. 포트폴리오 밸런스 모형과의 대조 (5점)</h3>
+<p>신축가격 통화모형은 PPP와 통화시장 균형을 통해 환율을 결정하므로, 같은 가치의 국내채권을 매입하더라도 <strong>통화공급 변화</strong>가 핵심이다. 반면 포트폴리오 밸런스 모형은 국내채권과 외화채권 간 불완전대체성 때문에 <strong>민간이 보유해야 하는 채권의 상대적 공급과 위험보상</strong>이 균형환율에 영향을 줄 수 있다. 따라서 두 모형에서 자국통화 절하라는 정성적 결과가 비슷하게 나타나더라도 도출 과정은 같지 않다.</p>
+</section>
+<div class="box"><figure><svg viewBox="0 0 720 260" role="img" aria-label="신축가격 통화모형의 비교정태 예시. 실질화폐수요 및 해외 물가 고정시 통화공급 증가율과 환율 상승률은 일치한다">
+<path d="M68 20V216H686" stroke="#36495d" stroke-width="2" fill="none"/>
+<text x="24" y="26" font-size="15">E</text><text x="646" y="248" font-size="15">M</text>
+<path d="M115 193L574 43" stroke="#246e9e" stroke-width="3" fill="none"/>
+<circle cx="274" cy="141" r="5" fill="#b66043"/><circle cx="449" cy="84" r="5" fill="#b66043"/>
+<path d="M274 141V216M449 84V216" stroke="#8998a7" stroke-dasharray="5 5"/>
+<text x="261" y="237" font-size="13">M₀</text><text x="440" y="237" font-size="13">M₁</text>
+<text x="285" y="133" font-size="13">E₀</text><text x="463" y="76" font-size="13">E₁</text>
+<text x="470" y="40" font-size="13" fill="#246e9e">E = kM</text>
+</svg><figcaption>신축가격 통화모형의 설명용 선형 관계: k = L*/(M*L) 가 일정할 때에만 직선 형태의 비례관계로 단순화할 수 있다. 도표 좌표는 임의로 표시했다.</figcaption></figure></div>
+<h2>두 모형의 비교</h2>
+<table><thead><tr><th>비교 기준</th><th>포트폴리오 밸런스</th><th>신축가격 통화모형</th></tr></thead><tbody>
+<tr><td>자산대체성</td><td>국내·해외채권 간 불완전대체성을 강조</td><td>채권의 상대 공급보다 상대 화폐시장 균형을 강조</td></tr>
+<tr><td>가격조정</td><td>금융자산 가격·환율을 통한 자산시장 조정</td><td>PPP와 신축적인 물가조정</td></tr>
+<tr><td>채권매입의 핵심</td><td>민간 M 증가 + 국내채권 B 감소</td><td>명목화폐 M 증가</td></tr>
+<tr><td>환율 변화폭</td><td>자산수요·위험·기대·부의 재평가에 의존</td><td>실질화폐수요 등이 일정하면 M과 비례</td></tr>
+<tr><td>답안 유의점</td><td>민간 순공급과 중앙은행 보유량 구분</td><td>PPP·화폐수요 고정 전제 명시</td></tr>
+</tbody></table>
+<h2>채점 대비 점검</h2><div class="box"><ol>
+<li>공개시장매입의 매입 주체를 <strong>중앙은행</strong>으로 확정하고, 중앙은행과 민간의 재무상태표를 분리했는가?</li>
+<li>민간의 국내채권 <strong>잔존 공급 감소</strong>와 전체 국채 발행량 변화를 혼동하지 않았는가?</li>
+<li>환율 E의 정의를 명시하고, E↑가 자국통화 <strong>절하</strong>임을 일관되게 서술했는가?</li>
+<li>포트폴리오 밸런스에서 <strong>완전자산대체·UIP만으로 결론을 도출</strong>하는 오류를 피했는가?</li>
+<li>신축가격 통화모형에서 <strong>PPP 및 상대적 실질화폐수요</strong>의 조건을 분리했는가?</li>
+<li>원문에서 주어진 함수·수치를 확인하지 않고 특정 환율 변화량을 임의로 만들지는 않았는가?</li></ol></div>
+<h2>자료와 확인 범위</h2>
+<p><strong>학술 근거:</strong> <a href="https://www.elibrary.imf.org/view/journals/001/1991/062/article-A001-en.xml">IMF, <em>Exchange Rate Economics: A Survey</em> (1991)</a>는 신축가격 통화모형의 PPP·화폐수요 가정을 정리한다. <a href="https://www.elibrary.imf.org/view/journals/024/1977/002/article-A001-en.xml">IMF, <em>Sources of Exchange Rate Variability: Theory and Empirical Evidence</em> (1977)</a>는 자산시장의 지속적 균형 및 포트폴리오 재조정 관점을 설명한다. <a href="https://www.nber.org/papers/w1780">NBER, William H. Branson, <em>The Limits of Monetary Coordination as Exchange Rate Policy</em> (1985)</a>도 자산시장 접근을 추가로 참고할 수 있다.</p>
+<p class="muted">이론에서 도출되는 조건부 결론과 실제 기출문제 정답은 구별해야 합니다. 소문항 15점·15점 및 주제 분류는 홈페이지의 기존 기출 데이터 기준이며, 이 페이지는 원문 직접 대조가 되지 않은 보충답안입니다. 작성일: 2027-01-02.</p>
+</main></body></html>
