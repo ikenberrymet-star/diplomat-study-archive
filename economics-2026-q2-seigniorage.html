@@ -1,0 +1,52 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026 경제학 제2문 · 화폐주조차익과 인플레이션 조세</title>
+<style>body{margin:0;background:#f6f8fb;color:#21334a;font:16px/1.78 system-ui,-apple-system,"Noto Sans KR",sans-serif}main{max-width:960px;margin:auto;padding:30px 22px 80px}h1{font-size:clamp(1.6rem,4vw,2.2rem);line-height:1.4}h2{margin-top:39px;border-bottom:2px solid #d7e2eb;padding-bottom:6px;font-size:1.38rem}h3{font-size:1.13rem}.box{border:1px solid #d4e0e8;background:white;border-radius:13px;padding:19px 23px;margin:17px 0}.warn{background:#fff8e8;padding:15px 20px;border-left:4px solid #bb8a3c}.math{font:15px/1.8 ui-monospace,Consolas,monospace;white-space:pre-wrap;background:#ecf2f7;padding:14px;border-radius:8px;overflow:auto}figure{margin:15px auto;max-width:620px}svg{width:100%;height:auto}figcaption{font-size:.9rem;color:#526980}a{color:#176c9b}table{width:100%;border-collapse:collapse}th,td{border:1px solid #d5dfe8;text-align:left;padding:10px}th{background:#e8f0f6}.small{font-size:.9rem;color:#526980}ol{padding-left:23px}</style></head><body><main>
+<a href="./index.html">← 학습 아카이브</a>
+<h1>2026 경제학 제2문: 화폐주조차익과 인플레이션 조세</h1>
+<p>정상상태, 실질화폐수요, 피셔방정식, 인플레이션 조세수입의 극대화까지 이어지는 모형 중심 심화 해설.</p>
+<p class="warn"><strong>검증 범위:</strong> 아카이브의 2026년 경제학 제2문 주제에 따라 구성한 보충자료입니다. 원본 제시문·수치·실제 소문항 배점은 이 페이지에서 직접 대조하지 못했습니다. 식과 도표는 표준모형 설명이며, 공식 모범답안이나 기출 수치 재현이 아닙니다.</p>
+<h2>Ⅰ. 개념의 엄밀한 구분</h2>
+<div class="box"><h3>1. 화폐주조차익(seigniorage)</h3>
+<p>정부 부문(통화당국 포함)의 실질 화폐발행 수입은 기간 중 본원통화 증가분을 물가수준으로 나눈 값이다. 연속시간에서 통화량을 M, 물가를 P, 실질잔액을 m=M/P라 하면:</p>
+<div class="math">S ≡ Ṁ/P = μm
+m = M/P,  μ ≡ Ṁ/M
+ṁ = (μ − π)m
+따라서 S = ṁ + πm</div>
+<p>즉 화폐주조차익 S는 <strong>실질화폐잔액 증가분 ṁ</strong>과 기존 실질화폐 보유액에 대한 <strong>인플레이션 조세 πm</strong>로 분해된다. 정상상태에서 실질화폐잔액이 일정하면 ṁ=0, μ=π이고 S=πm이다.</p>
+<h3>2. 정상상태가 아닌 경우</h3>
+<p>실질잔액이 증가하는 성장경제에서는 S=μm과 πm이 서로 다를 수 있다. 따라서 <strong>언제나 화폐발행 수입 = 인플레이션율 × 실질화폐잔액</strong>이라고 쓰면 틀릴 수 있다. 특히 실질화폐수요 증가가 존재하면 통화량 증가율이 인플레이션율보다 클 수 있다.</p>
+</div>
+<h2>Ⅱ. 화폐수요와 인플레이션 조세 라퍼곡선</h2>
+<div class="box"><h3>1. Cagan형 실질화폐수요</h3>
+<p>간명한 설명을 위해 실질화폐수요가 기대인플레이션율에 대해 지수적으로 감소한다고 하자. A&gt;0, α&gt;0일 때:</p>
+<div class="math">m(πᵉ) = A·exp(−απᵉ)
+정상상태 기대의 적중: πᵉ = π
+T(π) = π·A·exp(−απ)
+T'(π) = A·exp(−απ)·(1 − απ)</div>
+<p>이 조건에서 조세수입의 내점 극대화는 <strong>π*=1/α</strong>이다. T'(π)&gt;0인 구간에서는 인플레이션 상승이 수입을 늘리지만, 그보다 높은 인플레이션에서는 실질화폐 보유 기피에 따른 과세기반 축소가 지배해 수입이 감소한다. α는 인플레이션 기대에 대한 실질화폐수요의 준탄력성(인플레이션율을 소수로 측정할 경우)이다.</p>
+<p><strong>주의:</strong> 실질화폐수요를 기대인플레이션이 아니라 <strong>명목이자율</strong> i에 대해 m=A exp(−αi)라고 설정하고 r이 외생적이며 피셔관계 i≈r+πᵉ를 적용해도 정상상태 수입 최대화의 π*=1/α가 도출된다(상수 exp(−αr)가 규모만 조정). 하지만 문제가 금리·소득·기대형성 또는 다른 함수 형태를 주면 반드시 그에 맞게 다시 미분해야 한다.</p></div>
+<figure><svg viewBox="0 0 700 370" role="img" aria-label="인플레이션 조세수입 라퍼곡선. 수평축 인플레이션율, 수직축 인플레이션 조세수입, 1 나누기 알파에서 최고점">
+<path d="M72 28V310H654" stroke="#3f536a" stroke-width="2" fill="none"/><text x="20" y="30" font-size="16">T(π)</text><text x="615" y="347" font-size="15">π</text>
+<path d="M72 310 C185 162 260 92 345 91 C432 90 555 166 640 239" fill="none" stroke="#256f9d" stroke-width="4"/>
+<path d="M345 91V310" stroke="#93a5b6" stroke-dasharray="6 5" stroke-width="2"/>
+<circle cx="345" cy="91" r="6" fill="#bc704b"/><text x="365" y="75" font-size="15">T 최대</text><text x="323" y="337" font-size="15">1/α</text>
+<text x="110" y="258" font-size="14" fill="#526980">세율효과 우세</text><text x="460" y="145" font-size="14" fill="#526980">과세기반 축소 우세</text>
+</svg><figcaption>개념도(눈금 없는 정성 도해). 실제 곡선 모양·최적 인플레이션율은 화폐수요함수의 가정에 좌우된다.</figcaption></figure>
+<h2>Ⅲ. 피셔방정식과 인플레이션 기대</h2>
+<div class="box"><p>피셔관계는 명목금리 i, 실질금리 r, 기대인플레이션 πᵉ를 연결한다. 정확한 총수익률 형태는 다음과 같다.</p>
+<div class="math">1 + i = (1 + r)(1 + πᵉ)
+저율 근사: i ≈ r + πᵉ</div>
+<p>기대인플레이션 상승은 다른 조건이 같을 때 명목금리를 높이고 화폐보유의 기회비용을 증가시키므로 실질화폐수요를 줄일 수 있다. 다만 기대 형성, 실질금리의 내생적 변화, 화폐수요의 금리탄력성, 금융억압 또는 대체결제수단 존재 여부에 따라 조세기반의 변화가 달라진다.</p>
+<p>특정 모형에서 정부가 고정된 실질 화폐발행 수입을 확보하려 한다면, 라퍼곡선 최고점보다 낮은 인플레이션율과 높은 인플레이션율의 <strong>두 해</strong>가 존재할 수 있다. 높은 쪽에서는 기대인플레이션이 올라 화폐수요가 크게 감소해 불안정해질 가능성이 있다. 다만 역학적 안정성은 기대형성 규칙과 조정방정식 없이는 단정하지 않는다.</p></div>
+<h2>Ⅳ. 배점별 답안 구성 예시</h2>
+<table><thead><tr><th>논점</th><th>필수 서술</th><th>오답 방지</th></tr></thead><tbody>
+<tr><td>정의</td><td>S=Ṁ/P, T=πM/P, S=ṁ+T 유도</td><td>정상상태 밖에서 S=T를 무조건 사용하지 않는다.</td></tr>
+<tr><td>화폐수요</td><td>문제의 화폐수요함수를 정확히 식으로 옮김</td><td>Cagan형 함수가 기출에 주어졌다고 가정하지 않는다.</td></tr>
+<tr><td>극대화</td><td>수입함수 설정 → 미분 → 일계조건·이계조건</td><td>π*=1/α는 위 특정 함수형의 결과이다.</td></tr>
+<tr><td>그래프</td><td>세율효과와 실질화폐수요 감소효과의 충돌 표시</td><td>임의 좌표·수치를 실제 시험 제시값처럼 쓰지 않는다.</td></tr>
+</tbody></table>
+<h2>Ⅴ. 최종 정리</h2>
+<p><strong>확립된 모형 결과:</strong> S=ṁ+πm이고 정상상태에서는 S=πm이다. 특정한 Cagan형 수요와 적중 기대 가정 아래 인플레이션 조세수입은 역 U자형을 이루며 π*=1/α에서 극대화된다.</p>
+<p><strong>사안 적용에 필요한 확인:</strong> 기출 문제의 화폐수요함수, 실질성장률, 정상상태 여부, 피셔관계의 사용 방식, 기대인플레이션 형성 규칙을 먼저 확인해야 한다.</p>
+<p class="small">핵심 모형의 원전: Phillip Cagan, “The Monetary Dynamics of Hyperinflation,” in Milton Friedman (ed.), <em>Studies in the Quantity Theory of Money</em> (1956). 실질 통화발행 수입·인플레이션 조세 개념은 표준 거시경제학 정의에 따름. 이 페이지에서 Cagan 원문 페이지와 기출 원문을 대조 완료했다고 주장하지 않는다.</p>
+</main></body></html>
