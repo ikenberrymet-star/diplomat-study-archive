@@ -18336,7 +18336,58 @@
             ]
           }
         ]
-      }
+      },
+      "essaySolutions": [
+        {
+          "part": 1,
+          "points": 20,
+          "heading": "퍼트남 양면게임의 개념·단기 및 반복협상",
+          "outline": [
+            "Ⅰ. Level I·Level II와 윈셋 6점",
+            "Ⅱ. 단기협상의 승인 가능성·배분효과 6점",
+            "Ⅲ. 반복게임의 장기적 협력·평판 효과 6점",
+            "Ⅳ. 두 접근의 조건부 비교 2점"
+          ],
+          "paragraphs": [
+            "퍼트남(Robert D. Putnam, 「Diplomacy and Domestic Politics: The Logic of Two-Level Games」, 1988)은 국가 간 외교협상이 국제적 협상(Level I)과 국내 정치적 승인·비준(Level II)이라는 두 수준에서 진행된다고 설명한다. 윈셋(win-set)은 해당국의 국내 정치절차에서 승인을 얻을 수 있는 국제합의안의 집합이며, 두 국가의 윈셋이 중첩되는 영역이 있어야 양국이 수용 가능한 합의를 만들 수 있다.",
+            "단기적 양면게임에서 국내 선호가 상이하면 윈셋이 작아져 협상 가능한 합의의 집합이 제한될 수 있다. 동시에 상대국 협상자에게 ‘국내적으로 더 큰 양보를 비준시킬 수 없다’는 제약을 신뢰할 만하게 제시하면 대외 협상에서 더 유리한 결과를 얻는 수단이 될 수도 있다. 반면 국내 윈셋이 넓으면 대외 타결의 가능성은 커지지만 상대방이 더 큰 양보를 요구할 여지도 생기므로 윈셋 크기의 장단점을 양면적으로 설명해야 한다.",
+            "반복협상에서는 당장의 협상조건뿐 아니라 장기적인 관계·평판·상호주의에 관한 기대가 중요해질 수 있다. 반복게임에서 장래 협력의 편익이 충분히 크면 단기적인 이익을 위해 상대를 배신할 유인이 줄어든다. 액설로드(Robert Axelrod)의 반복 죄수의 딜레마 논의와 오이(Kenneth Oye)의 미래의 그림자(shadow of the future)를 활용하면 협력의 지속에 반복성이 미치는 효과를 설명할 수 있다.",
+            "그러나 반복된다고 항상 타결이 쉬워지는 것은 아니다. 장기적으로 더 큰 이득이 예상되는 협상에서는 분배조건을 유리하게 하려는 강경한 협상도 나타날 수 있다(피어런, 「Bargaining, Enforcement, and International Cooperation」, 1998). 따라서 단기 양면게임의 국내 승인 문제와 반복협상의 장기적 협력유인을 구별하고 상호작용의 조건을 검토해야 한다."
+          ],
+          "sources": [
+            {
+              "label": "Putnam (1988), Diplomacy and Domestic Politics, International Organization",
+              "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/diplomacy-and-domestic-politics-the-logic-of-twolevel-games/AC7C8A5E99A27BD90C676C84C5C5E3F6"
+            },
+            {
+              "label": "Fearon (1998), Bargaining, Enforcement, and International Cooperation",
+              "url": "https://www.cambridge.org/core/journals/international-organization/article/bargaining-enforcement-and-international-cooperation/3727432034BAB2B45A0660D92670B3D3"
+            }
+          ]
+        },
+        {
+          "part": 2,
+          "points": 10,
+          "heading": "한미 FTA 이해집단 로비·시위의 양면게임 효과",
+          "outline": [
+            "Ⅰ. 산업·국가별 이해집단의 선호 차이 3점",
+            "Ⅱ. 각국 국내 윈셋의 조정 5점",
+            "Ⅲ. 협상자원과 타결 가능성 평가 2점"
+          ],
+          "paragraphs": [
+            "한미 자유무역협정(FTA)은 양국 정부 간의 관세·시장접근 등 국제협상이지만 국내 산업별 이해득실이 다르므로 각국의 제조업·농축산업 집단이 서로 다른 수준의 지지·반대를 표명할 수 있다. 수출시장의 확대가 예상되는 제조업 집단은 자유화의 편익을 주장할 수 있는 반면 수입경쟁의 위험에 노출된 농축산업 집단은 보호와 전환지원, 예외·유예조치를 요구할 수 있다.",
+            "한국의 국내 정치와 미국의 국내 정치 모두에서 집단의 로비·시위·의회 영향력은 어떤 합의안이 국내 승인 절차를 통과할 수 있는지를 결정하는 윈셋에 영향을 준다. 강력한 반대집단이 존재하는 품목의 개방폭에 대한 승인가능 집합은 축소될 수 있고, 정부는 단계적 관세철폐·예외조항·국내 보완정책 등을 통해 윈셋을 확대하려 할 수 있다. 반대로 협상자가 국내의 강한 반대를 대외적으로 활용하면 상대방에게 더 큰 양보를 요구하는 협상자원도 될 수 있다.",
+            "따라서 성공적인 타결 여부는 두 나라의 전체 ‘국익’이 일치하느냐에만 달린 것이 아니라, 양측에서 실제 승인 가능한 구체 합의안의 교집합이 존재하느냐에 달려 있다. 다만 특정 제조업·농축산업의 실제 협상 선호와 로비 효과를 확정하려면 당대의 산업별 자료·의회 기록이 필요하므로, 지문의 집단유형만으로 역사적 의도를 단정하지 않는다."
+          ],
+          "sources": [
+            {
+              "label": "Putnam (1988), International Organization",
+              "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/diplomacy-and-domestic-politics-the-logic-of-twolevel-games/AC7C8A5E99A27BD90C676C84C5C5E3F6"
+            }
+          ]
+        }
+      ],
+      "solutionStatus": "2020 양면게임·FTA 논술형 해설 등록"
     },
     {
       "id": "ir-exam-2020-q3",
