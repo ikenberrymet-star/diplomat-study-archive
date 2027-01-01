@@ -3209,3 +3209,8 @@ dialog.modal[open] {
 .exam-figure-swatch{display:inline-block;flex:0 0 auto;width:16px;height:3px;border-radius:3px}
 .exam-figure-note{font-size:12px;line-height:1.7;color:#697b90;border-top:1px dashed #dde3ea;margin-top:12px;padding-top:10px}
 @media(max-width:620px){.verified-essay-prose{font-size:14px;line-height:1.85}.exam-figure{padding:10px}.exam-figure-legend-item{font-size:11px}}
+
+
+.exam-revision-flag{font-size:12px;line-height:1.65;padding:9px 12px;margin:12px 0 16px;background:#edf4f7;border-left:3px solid #397e94;border-radius:4px;color:#355b6d}
+.exam-revision-stamp{font-size:11px;letter-spacing:.02em;color:#477f69;font-weight:650;margin:6px 0 14px}
+@media (max-width:640px){.exam-revision-flag{padding:8px 9px;font-size:11px}}
