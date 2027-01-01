@@ -1963,15 +1963,19 @@
   function appendVerifiedEssaySolutions(container,item){
     if(item.type!=="exam"||!Array.isArray(item.essaySolutions)||!item.essaySolutions.length)return;
     const block=el("section","verified-exam-essay");
+    block.dataset.depth=item.essaySolutions.every(a=>a.revisionGrade==="심화 개정")?"deep":"standard";
     const h=el("div","verified-essay-header");
     h.append(el("h3","","소문항별 서술형 해설"));
     h.append(el("span","verified-essay-progress","해설 "+item.essaySolutions.length+" / "+(item.examParts?.length||item.essaySolutions.length)+" 소문항"));
     block.append(h);
     block.append(el("p","answer-guide-caution","제공된 기출 원문과 확인 가능한 원전·기본 모형을 근거로 독립 작성한 수험용 답안입니다. 시중 해설·강의의 문장을 전재하지 않았으며, 공식 채점기준이나 출제기관 모범답안이 아닙니다. 목차별 배점은 서술 분량 배분을 위한 제안입니다."));
+    const revised=item.essaySolutions.filter(a=>a.revisionGrade==="심화 개정").length;
+    block.append(el("p","exam-revision-flag",revised===item.essaySolutions.length?"심화 개정: 강사 해설의 배점별 논증 밀도를 참고하여 전체 소문항 확장":revised?"일부 소문항 심화 개정 ("+revised+"/"+item.essaySolutions.length+")":"기존 답안: 심화 개정 이전 분량 — 목차와 근거는 유지되지만 논증 보강이 필요합니다."));
     item.essaySolutions.forEach((answer,i)=>{
       const article=el("article","verified-essay-part");
       const heading=el("h4","",(answer.part||i+1)+") "+(answer.points??"배점 미확인")+"점 — "+(answer.heading||"해설"));
       article.append(heading);
+      if(answer.revisionGrade==="심화 개정")article.append(el("p","exam-revision-stamp","심화 해설 · 근거 및 반론·사안포섭 보강"));
       if(Array.isArray(answer.outline)&&answer.outline.length){
         const list=el("ol","verified-essay-outline");
         answer.outline.forEach(line=>list.append(el("li","",line)));
