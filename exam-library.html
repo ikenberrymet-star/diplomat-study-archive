@@ -17,6 +17,13 @@ main{max-width:1220px;margin:0 auto;padding:35px 22px 90px}.eyebrow{font-size:.7
 .graph{max-width:720px;border:1px solid var(--line);border-radius:9px;padding:12px;margin:18px 0}.graph svg{width:100%;height:auto}.graph figcaption{font-size:.83rem;color:#647a8a}.empty{padding:25px;text-align:center;background:#fff;border-radius:13px}
 @media(max-width:850px){.layout{display:block}.side{position:static;max-height:180px;display:block;margin-bottom:18px}.paper{padding:20px 16px}.filters{padding:13px}.pdf-frame{height:420px}}
 @media print{@page{size:A4;margin:15mm}nav.top,.filters,.side,.no-print{display:none!important}body{background:#fff;font-size:10.5pt}.layout{display:block}main{padding:0}.paper{padding:0;margin:0;border:0;break-after:page}.question{break-before:page}.solution{max-width:none}.script-p,.script-roman{line-height:1.72}details.recap{display:none}details.src{display:block}.pdf-panel{border:1px solid #aaa}.pdf-frame{display:none}}
+
+.pdf-local-open{margin-top:17px;padding:14px 16px;background:#fff;border:1px solid #d3e2eb;border-radius:9px}
+.pdf-local-label{display:block;margin-bottom:10px;font-weight:750;color:#164f72}
+.pdf-local-input{display:block;width:100%;max-width:550px;padding:9px;background:#f9fbfd}
+.pdf-local-hint{font-size:.84rem;color:#587082;margin:8px 0!important}
+@media print{.pdf-local-open{display:none}}
+
 </style></head><body>
 <nav class="top"><a href="./index.html"><strong>외교관 학습 아카이브</strong></a><div><a href="./theory-map.html">국제정치학 이론</a>　<a href="./economics-guide.html">경제학 단원</a>　<a href="./exam-answerbook.html">전체 답안집</a></div></nav>
 <main><p class="eyebrow">PAST EXAMINATION · ORIGINAL & SOLUTIONS</p><h1>기출문제 · 원문과 해설</h1>
@@ -36,7 +43,7 @@ const PDF_SOURCE_POSTS={
   2025:{label:"2025 외교관 2차 문제지 PDF ZIP 공개 게시물 (비공식 재게시)",url:"https://renew.primeedunet.com/diplomatic/examInfo/getBoardDetail?pageNum=1&searchText=&searchType=&seq=50365&tab=prev_exam"},
   2024:{label:"2024 외교관 2차 문제지 PDF ZIP 공개 게시물 (비공식 재게시)",url:"https://renew.primeedunet.com/diplomatic/examInfo/getBoardDetail?pageNum=1&searchText=&searchType=&seq=50364&tab=prev_exam"}
 };
-let exams=[];
+let exams=[];let localPdfUrl=null;
 function addLink(parent,url,label){if(!/^https:\/\//.test(url||""))return;const a=E("a","",label);a.href=url;a.rel="noopener noreferrer";a.target="_blank";parent.append(a)}
 function rich(parent,str){text(str).split(/(\*\*[^*]+\*\*)/g).forEach(x=>{if(x.startsWith("**")&&x.endsWith("**")&&x.length>4)parent.append(E("strong","",x.slice(2,-2)));else parent.append(document.createTextNode(x))})}
 function paragraph(parent,value){const raw=text(value).trim();if(!raw)return;const title=raw.match(/^([ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ]+\.)\s+(.{2,65}?)\.\s+([\s\S]+)$/u);if(title){parent.append(E("h5","script-h",title[1]+" "+title[2]));const p=E("p","script-p");rich(p,title[3]);parent.append(p);return;}const roman=raw.match(/^([ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ]+\.)\s+([\s\S]+)$/u);const p=E("p",roman?"script-roman":"script-p");if(roman)p.append(E("strong","",roman[1]+" "));rich(p,roman?roman[2]:raw);parent.append(p)}
@@ -65,6 +72,7 @@ function answer(parent,a,index){
  parent.append(section);
 }
 function render(){
+ if(localPdfUrl){URL.revokeObjectURL(localPdfUrl);localPdfUrl=null;}
  const sub=$("sub").value,year=Number($("yr").value),items=exams.filter(x=>x.subject===sub&&x.year===year).sort((a,b)=>(parseInt(a.questionNumber.match(/\d+/)?.[0]||"99",10)-parseInt(b.questionNumber.match(/\d+/)?.[0]||"99",10)));
  const host=$("paper"),toc=$("toc");host.replaceChildren();toc.replaceChildren();
  if(!items.length){host.append(E("p","empty","선택한 연도·과목의 문제가 등록되어 있지 않습니다."));return;}
@@ -72,6 +80,22 @@ function render(){
  const pdf=E("div","pdf-panel");pdf.append(E("h3","","문제지 PDF 확인"));const supplied=items.find(x=>x.pdfVerifiedUrl&&/^https:\/\//.test(x.pdfVerifiedUrl));
  if(supplied){pdf.append(E("p","","공식 파일 직접 링크가 확인된 문제지입니다."));addLink(pdf,supplied.pdfVerifiedUrl,"원문 PDF 새 창에서 열기");const iframe=E("iframe","pdf-frame");iframe.src=supplied.pdfVerifiedUrl;iframe.title=year+"년 "+sub+" 기출문제 원본 PDF";iframe.loading="lazy";pdf.append(iframe);}
  else{pdf.append(E("p","","현재 저장소에 공식 PDF 파일이 없습니다. 아래 문항은 요약으로서 원문을 대체하지 않습니다. 공식 기출 게시판에서 "+year+"년 "+sub+"를 검색해 문제지를 확인하세요."));addLink(pdf,ROOT,"국가공무원 채용시스템 공식 기출문제 게시판");if(PDF_SOURCE_POSTS[year]){const x=PDF_SOURCE_POSTS[year];addLink(pdf,x.url,x.label);}}
+ const local=E("div","pdf-local-open");
+ const localLabel=E("label","pdf-local-label","이미 내려받은 원본 PDF를 이 화면에서 보기");
+ const input=E("input","pdf-local-input");input.type="file";input.accept="application/pdf,.pdf";
+ const hint=E("p","pdf-local-hint","PDF는 브라우저 메모리에서만 열며 이 사이트나 외부 서버에 업로드하지 않습니다. 위의 공식·공개 게시물에서 받은 문항 PDF를 선택하세요.");
+ local.append(localLabel,input,hint);
+ input.addEventListener("change",()=>{
+   const file=input.files?.[0];
+   if(!file)return;
+   if(file.type!=="application/pdf"&&!file.name.toLowerCase().endsWith(".pdf")){hint.textContent="PDF 파일만 열 수 있습니다.";return;}
+   if(localPdfUrl)URL.revokeObjectURL(localPdfUrl);
+   localPdfUrl=URL.createObjectURL(file);
+   local.querySelector(".pdf-frame")?.remove();
+   const frame=E("iframe","pdf-frame");frame.src=localPdfUrl;frame.title=file.name+" · 로컬 PDF 미리보기";frame.loading="lazy";
+   local.append(frame);hint.textContent="선택한 PDF: "+file.name+" · 로컬 브라우저에서만 표시";
+ });
+ pdf.append(local);
  wrapper.append(pdf);
  items.forEach((item,i)=>{const section=E("section","question");section.id=item.id;section.append(E("p","question-meta",item.questionNumber+" · "+(item.totalPoints||"배점 미상")+"점"),E("h3","",item.title));const statement=E("div","statement");statement.append(E("h4","","문항 요구사항 · 등록된 문제 요약"));const ol=E("ol");(item.examParts||[]).forEach((p,k)=>ol.append(E("li","",String(k+1)+"번 ["+p.points+"점] "+text(p.task))));statement.append(ol);const notice=E("p","warning","원문과 다른 축약 표현일 수 있습니다. 첨부표·그래프·수치·사실관계는 반드시 원본 PDF에서 확인하세요.");statement.append(notice);section.append(statement);(item.essaySolutions||[]).forEach((a,k)=>answer(section,a,k));wrapper.append(section);const link=E("a","",item.questionNumber+" · "+item.title);link.href="#"+item.id;toc.append(link);});
  host.append(wrapper);$("count").textContent=items.length+"개 대문항 · "+items.reduce((n,x)=>n+(x.essaySolutions||[]).length,0)+"개 소문항";
