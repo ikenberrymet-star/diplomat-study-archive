@@ -3336,3 +3336,20 @@ dialog.modal[open] {
 .exam-evidence-review li{margin:4px 0}
 .exam-evidence-review p{margin:8px 15px 13px}
 @media print{.exam-evidence-review{display:none!important}}
+
+
+/* 2027: large-format learning entry portal. Questions remain a separate space. */
+.learning-portal{padding-top:35px;padding-bottom:25px}
+.learning-portal-intro{margin-bottom:19px}
+.learning-portal-intro h2{font-size:clamp(1.5rem,2.5vw,1.9rem);color:#143952;line-height:1.45;margin:7px 0}
+.learning-portal-intro p:not(.eyebrow){color:#546c80;line-height:1.8;max-width:900px}
+.learning-portal-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.learning-portal-item{display:flex;flex-direction:column;gap:11px;padding:24px 22px;background:#fff;border:1px solid #dbe5ec;border-top:3px solid #1b557a;border-radius:9px;color:#29465c;text-decoration:none;min-height:205px;transition:box-shadow .2s,transform .2s}
+.learning-portal-item:hover{box-shadow:0 7px 20px #0e2d461a;transform:translateY(-2px)}
+.learning-portal-item strong{font-size:1.22rem;line-height:1.4;color:#153e5b}
+.learning-portal-item span:not(.learning-portal-kicker){font-size:.9rem;line-height:1.7;color:#526a7d}
+.learning-portal-kicker{font-size:.72rem;color:#6c8597;font-weight:800;letter-spacing:.06em}
+.learning-portal-item b{margin-top:auto;font-size:.88rem;color:#17648e}
+.main-nav a.nav-link{display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.mobile-nav a{display:block;padding:11px 17px;color:inherit;text-decoration:none}
+@media(max-width:900px){.learning-portal-grid{grid-template-columns:1fr}.learning-portal-item{min-height:auto;padding:19px}.main-nav .study-main-exam-link{display:none}}
