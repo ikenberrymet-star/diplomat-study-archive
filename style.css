@@ -3214,3 +3214,73 @@ dialog.modal[open] {
 .exam-revision-flag{font-size:12px;line-height:1.65;padding:9px 12px;margin:12px 0 16px;background:#edf4f7;border-left:3px solid #397e94;border-radius:4px;color:#355b6d}
 .exam-revision-stamp{font-size:11px;letter-spacing:.02em;color:#477f69;font-weight:650;margin:6px 0 14px}
 @media (max-width:640px){.exam-revision-flag{padding:8px 9px;font-size:11px}}
+
+
+/* Exam-script typography: reading a scored essay should resemble a clean answer sheet.
+   Content lives in archive.json; these rules are visual only. */
+.verified-essay-prose{
+  max-width:78ch;
+  margin-inline:auto;
+  color:#243347;
+  font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  font-size:16px;
+  line-height:1.92;
+  letter-spacing:-0.012em;
+  word-break:keep-all;
+  overflow-wrap:break-word;
+}
+.verified-essay-prose .exam-script-section-heading{
+  margin:1.85em 0 .56em;
+  padding:0 0 .28em;
+  border-bottom:1px solid #dfe6ed;
+  font-size:1.08em;
+  line-height:1.55;
+  font-weight:750;
+  color:#183f66;
+  text-indent:0;
+  break-after:avoid;
+}
+.verified-essay-prose .exam-script-paragraph,
+.verified-essay-prose .exam-script-section-body{
+  font-size:inherit;
+  line-height:inherit;
+  margin:0 0 1.05em;
+  padding:0;
+  text-indent:1.12em;
+  white-space:pre-line;
+  orphans:2;
+  widows:2;
+}
+.verified-essay-prose .exam-script-section-body{
+  margin-bottom:1.22em;
+}
+.verified-essay-prose strong{
+  color:#163f66;
+  font-weight:750;
+}
+.verified-essay-part h4{
+  font-size:19px;
+  line-height:1.55;
+  margin-bottom:16px;
+  letter-spacing:-.015em;
+}
+.verified-essay-outline{
+  margin-bottom:25px;
+  padding:15px 20px 15px 39px;
+  font-size:14px;
+  line-height:1.85;
+}
+.verified-essay-outline li{padding:2px 0 2px 3px}
+@media (max-width:650px){
+  .verified-essay-prose{max-width:none;font-size:15.5px;line-height:1.92}
+  .verified-essay-prose .exam-script-paragraph,
+  .verified-essay-prose .exam-script-section-body{font-size:inherit;line-height:inherit}
+  .verified-essay-prose .exam-script-section-heading{font-size:16.5px}
+  .verified-essay-part h4{font-size:18px}
+}
+@media print{
+  .verified-essay-prose{max-width:none;color:#111;font-size:10.5pt;line-height:1.7}
+  .verified-essay-prose .exam-script-section-heading{color:#111;border-bottom:1px solid #bbb;break-after:avoid}
+  .verified-essay-prose strong{color:#111}
+  .verified-essay-prose p{break-inside:avoid-page}
+}
