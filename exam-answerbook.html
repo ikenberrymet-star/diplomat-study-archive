@@ -80,12 +80,12 @@
     for(const par of a.paragraphs||[]){
       const raw=String(par??"").trim();
       if(!raw)continue;
-      const heading=raw.match(/^([ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ]+\\.)\\s+(.{2,65}?)\\.\\s+([\\s\\S]+)$/u);
+      const heading=raw.match(/^([ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ]+\.)\s+(.{2,65}?)\.\s+([\s\S]+)$/u);
       if(heading)article.append(txt("h4",heading[1]+" "+heading[2],"exam-script-section-heading"));
       const p=document.createElement("p");
       p.className=heading?"exam-script-section-body":"exam-script-paragraph";
       const body=heading?heading[3]:raw;
-      body.split(/(\\*\\*[^*]+\\*\\*)/g).forEach(chunk=>{
+      body.split(/(\*\*[^*]+\*\*)/g).forEach(chunk=>{
         if(chunk.startsWith("**")&&chunk.endsWith("**")&&chunk.length>4)p.append(txt("strong",chunk.slice(2,-2)));
         else p.append(document.createTextNode(chunk));
       });
