@@ -2019,7 +2019,7 @@
     }
     block.append(el("p","answer-guide-caution",pending?("이 기출의 "+pending+"개 소문항은 원문 질문이 미확인입니다. 해설은 학습용 초안으로 사용하고 공식 원문과 대조해야 합니다. 아래 하위 목차 배점은 공식 채점기준이 아닙니다."):"소문항 설명은 등록된 문제 요약이며 원문 전재가 아닐 수 있습니다. 기출 해설은 독립 작성한 학습용 답안으로, 공식 채점기준이나 출제기관 모범답안이 아닙니다. 목차 배점은 편집상 제안입니다."));
     const revised=item.essaySolutions.filter(a=>a.revisionGrade==="심화 개정").length;
-    block.append(el("p","exam-revision-flag",revised===item.essaySolutions.length?"심화 개정: 강사 해설의 배점별 논증 밀도를 참고하여 전체 소문항 확장":revised?"일부 소문항 심화 개정 ("+revised+"/"+item.essaySolutions.length+")":"기존 답안: 심화 개정 이전 분량 — 목차와 근거는 유지되지만 논증 보강이 필요합니다."));
+    block.append(el("p","exam-revision-flag",revised===item.essaySolutions.length?"심화 개정: 소문항별 핵심 개념·논증·사안 적용을 확장한 학습용 해설":revised?"일부 소문항 심화 개정 ("+revised+"/"+item.essaySolutions.length+")":"기존 답안: 심화 개정 이전 분량 — 목차와 근거는 유지되지만 논증 보강이 필요합니다."));
     item.essaySolutions.forEach((answer,i)=>{
       const article=el("article","verified-essay-part");
       const qpart=Array.isArray(item.examParts)?item.examParts[i]:null;
@@ -2040,6 +2040,24 @@
       const heading=el("h4","",(answer.part||i+1)+") "+(answer.points??"배점 미확인")+"점 — "+(answer.heading||"해설"));
       article.append(heading);
       if(answer.revisionGrade==="심화 개정")article.append(el("p","exam-revision-stamp","심화 해설 · 근거 및 반론·사안포섭 보강"));
+      if(answer.sourceReview?.verifiedIssues?.length){
+        const provenance=el("details","exam-evidence-review");
+        provenance.append(el("summary","","1차 원전 확인 범위 ("+answer.sourceReview.verifiedIssues.length+"개 논점)"));
+        const details=el("ul");
+        answer.sourceReview.verifiedIssues.forEach(meaning=>details.append(el("li","",meaning)));
+        provenance.append(details);
+        if(answer.sourceReview.scopeLimit)provenance.append(el("p","",answer.sourceReview.scopeLimit));
+        article.append(provenance);
+      }
+      if(answer.calculationAudit?.verifiedIdentity){
+        const calc=el("details","exam-evidence-review");
+        calc.append(el("summary","","계산식·항등식 검산 기록"));
+        if(answer.calculationAudit.inputs)calc.append(el("p","","사용한 함수: "+answer.calculationAudit.inputs));
+        if(answer.calculationAudit.derived)calc.append(el("p","","검산 결과: "+answer.calculationAudit.derived));
+        if(answer.calculationAudit.solution)calc.append(el("p","","검산 결과: "+answer.calculationAudit.solution));
+        if(answer.calculationAudit.limitation)calc.append(el("p","","검산 범위의 한계: "+answer.calculationAudit.limitation));
+        article.append(calc);
+      }
       if(Array.isArray(answer.outline)&&answer.outline.length){
         const list=el("ol","verified-essay-outline");
         answer.outline.forEach(line=>list.append(el("li","",line)));
