@@ -20213,8 +20213,8 @@
           ],
           "sources": [
             {
-              "label": "Jervis (1978), Cooperation Under the Security Dilemma, World Politics 30(2)",
-              "url": "https://www.cambridge.org/core/journals/world-politics/article/abs/cooperation-under-the-security-dilemma/44D754B97212A22A1BDA31AB12C4C5A6"
+              "label": "Jervis (1978), Cooperation Under the Security Dilemma, World Politics 30(2) (저널 서지 확인)",
+              "url": "https://www.cambridge.org/core/journals/world-politics/article/abs/cooperation-under-the-security-dilemma/C8907431CCEFEFE762BFCA32F091C526"
             }
           ],
           "revisionGrade": "심화 개정",
@@ -20239,6 +20239,15 @@
             "reviewedAt": "2027-01-02",
             "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조",
             "studyQuestionReconstructionSource": "기존 archive.json에 등록된 장문 해설·수요함수·이론으로부터 재구성한 연습 논제"
+          },
+          "sourceReview": {
+            "reviewedAt": "2027-01-02",
+            "status": "academic_primary_article_abstract_checked",
+            "verifiedIssues": [
+              "Robert Jervis, Cooperation under the Security Dilemma (World Politics 30(2), 1978)",
+              "공세·방어 상대적 유불리와 공세·방어 구분 가능성이 협력에 미치는 효과"
+            ],
+            "scopeLimit": "사이버 공간의 특정 기술적 경험명제는 독립적 최신 실증 검증 필요"
           }
         },
         {
@@ -20262,8 +20271,8 @@
           ],
           "sources": [
             {
-              "label": "Jervis (1978), Cooperation under the Security Dilemma",
-              "url": "https://www.cambridge.org/core/journals/world-politics/article/abs/cooperation-under-the-security-dilemma/44D754B97212A22A1BDA31AB12C4C5A6"
+              "label": "Jervis (1978), Cooperation under the Security Dilemma (저널 서지 확인)",
+              "url": "https://www.cambridge.org/core/journals/world-politics/article/abs/cooperation-under-the-security-dilemma/C8907431CCEFEFE762BFCA32F091C526"
             },
             {
               "label": "UN Open-ended Working Group on ICT security: final report",
@@ -20293,6 +20302,15 @@
             "reviewedAt": "2027-01-02",
             "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조",
             "studyQuestionReconstructionSource": "기존 archive.json에 등록된 장문 해설·수요함수·이론으로부터 재구성한 연습 논제"
+          },
+          "sourceReview": {
+            "reviewedAt": "2027-01-02",
+            "status": "academic_primary_article_abstract_checked",
+            "verifiedIssues": [
+              "Robert Jervis, Cooperation under the Security Dilemma (World Politics 30(2), 1978)",
+              "공세·방어 상대적 유불리와 공세·방어 구분 가능성이 협력에 미치는 효과"
+            ],
+            "scopeLimit": "사이버 공간의 특정 기술적 경험명제는 독립적 최신 실증 검증 필요"
           }
         }
       ],
@@ -26595,7 +26613,8 @@
             "외교관계협약 제29조 역시 외교관의 신체는 불가침이며 어떠한 형태로도 체포·구금되어서는 안 된다는 소극적 보호뿐 아니라 수용국이 신체·자유·존엄에 대한 공격을 방지하기 위한 적절한 조치를 취해야 한다는 적극적 보호를 포함한다. 인질을 억류한 행위는 외교관의 자유와 신체에 대한 직접적 침해이고, 장기간 방치된 경우 수용국의 특별보호의무 위반을 인정할 근거가 강해진다.",
             "ICJ 「미국 외교관·영사 직원 테헤란 사건」(United States Diplomatic and Consular Staff in Tehran, 1980)은 두 시기를 구별한다. 최초 점거는 국가기관이 아닌 사람들의 행위였으므로 그 자체가 당연히 이란에 귀속되는 것은 아니었지만, 당국이 공관과 외교관을 보호하지 않은 별도 국제의무 위반이 성립했다. 이후 이란의 최고권력이 점거·인질상태를 공식적으로 지지하고 지속시킨 행위는 상황을 국가행위로 승인·유지한 것으로 평가되었다. 사안의 대통령 발언도 국가의 승인·채택 여부를 검토할 자료이지만 발언의 맥락·권한·후속 조치가 중요하다.",
             "따라서 답안의 결론은 ①민간인 점거행위의 직접 국가귀속을 별도로 판단하고, ②보호조치 부작위에 대한 A국의 독자적 책임은 인정될 수 있으며, ③국가 최고위층이 점거상황을 승인·유지했다면 이후의 국가귀속 문제가 추가로 발생한다는 순서로 정리한다. 국제사법재판소의 판결은 단순 사건의 역사적 유사성보다 국가귀속과 독립적 보호의무를 구분하는 논증구조에서 중요하다.",
-            "Ⅲ. ICJ의 미국 외교관·영사 직원 테헤란 사건(United States Diplomatic and Consular Staff in Tehran, 1980)은 최초 민간 점거행위의 국가귀속 문제와, 이란 당국이 이를 막지 않아 발생한 자체 보호의무 위반을 구분했다. 또한 국가기관이 이후 점거를 승인·유지한 행위의 법적 의미를 검토했다. A국 대통령의 ‘애국적 행위’ 발언도 독립적인 국가귀속 판단의 증거로 검토할 필요가 있으나 발언 하나로 최초 행위 전체의 귀속을 자동 확정하는 것은 피해야 한다."
+            "Ⅲ. ICJ의 미국 외교관·영사 직원 테헤란 사건(United States Diplomatic and Consular Staff in Tehran, 1980)은 최초 민간 점거행위의 국가귀속 문제와, 이란 당국이 이를 막지 않아 발생한 자체 보호의무 위반을 구분했다. 또한 국가기관이 이후 점거를 승인·유지한 행위의 법적 의미를 검토했다. A국 대통령의 ‘애국적 행위’ 발언도 독립적인 국가귀속 판단의 증거로 검토할 필요가 있으나 발언 하나로 최초 행위 전체의 귀속을 자동 확정하는 것은 피해야 한다.",
+            "Ⅲ. 민간인의 행위에 대한 국가귀속과 접수국의 독자적 보호의무는 구별한다. ICJ의 「United States Diplomatic and Consular Staff in Tehran」(1980) 사건에서 최초의 민간인 점거는 곧바로 이란 국가행위로 귀속되지 않았지만, 당국의 예방·구조조치 부재 자체가 외교법상 의무위반을 구성하였다. 이후 점거행위를 국가가 승인하고 계속 유지한 사실은 별도의 귀속 근거가 되었다. ILC 국가책임 초안 제11조에 의하면 국가가 민간행위를 **자신의 행위로 인정하고 채택**해야 그 범위에서 국가에 귀속될 수 있다. 단순한 사실인정이나 일반적 지지 발언만으로 채택이 당연히 성립하는 것은 아니다. 따라서 대통령의 지지 표명뿐 아니라 후속 조치와 국가가 해당 인질행위를 자기 행위로 받아들였는지까지 검토하여 결론을 내린다."
           ],
           "notes": "제3자의 불법점거 자체와 수용국의 보호의무 위반이라는 두 층위가 핵심.",
           "sources": [
@@ -26614,6 +26633,14 @@
             {
               "label": "UN Charter, Articles 27 and 94",
               "url": "https://www.un.org/en/about-us/un-charter/full-text"
+            },
+            {
+              "label": "ILC 국가책임 초안 제11조와 공식 주석(2001) — 민간행위의 국가에 의한 승인·채택",
+              "url": "https://legal.un.org/legislativeseries/pdfs/chapters/book25/english/book25_part1_ch2_art11.pdf"
+            },
+            {
+              "label": "ICJ, United States Diplomatic and Consular Staff in Tehran, Judgment (1980)",
+              "url": "https://www.icj-cij.org/case/64"
             }
           ],
           "kind": "독립 작성된 수험용 해설",
@@ -26639,6 +26666,16 @@
             },
             "reviewedAt": "2027-01-02",
             "requiredNextCheck": "공식 시험문제 PDF와 2026년 동일 과목 재게시 자료의 완전성 대조"
+          },
+          "sourceReview": {
+            "reviewedAt": "2027-01-02",
+            "status": "official_primary_source_key_distinction_checked",
+            "verifiedIssues": [
+              "1961 외교관계협약 제22조 제1·2항, 제29조",
+              "ICJ Tehran (1980) 최초 사인 행위와 국가에 의한 채택의 구별",
+              "ILC 국가책임 초안 제11조와 주석의 단순 승인 vs 채택 기준"
+            ],
+            "scopeLimit": "대문항 기출 원문 전체·사안 특수 사실관계·소문항 배점은 현재 직접 재대조하지 않음"
           }
         },
         {
@@ -26675,6 +26712,10 @@
             {
               "label": "UN Charter, Articles 27 and 94",
               "url": "https://www.un.org/en/about-us/un-charter/full-text"
+            },
+            {
+              "label": "ICJ, LaGrand (Germany v. United States of America), Judgment (2001)",
+              "url": "https://www.icj-cij.org/case/104"
             }
           ],
           "kind": "독립 작성된 수험용 해설",
@@ -26700,6 +26741,14 @@
             },
             "reviewedAt": "2027-01-02",
             "requiredNextCheck": "공식 시험문제 PDF와 2026년 동일 과목 재게시 자료의 완전성 대조"
+          },
+          "sourceReview": {
+            "reviewedAt": "2027-01-02",
+            "status": "core_holding_checked",
+            "verifiedIssues": [
+              "ICJ규정 제41조 잠정조치의 법적 구속력, LaGrand (2001)"
+            ],
+            "scopeLimit": "잠정조치 원문 주문의 모든 문구 및 사건의 추가 사실관계는 검증 대상에서 제외"
           }
         },
         {
@@ -26965,7 +27014,8 @@
             "제III조는 지구 표면 외의 공간에서 한 발사국의 우주물체가 다른 발사국의 우주물체나 그 안의 사람·재산을 손상한 경우 과실을 요건으로 책임을 인정한다. 달 표면에서 파편이 B국 탐사선에 충돌했다면 지구 표면이 아니므로 제II조보다 제III조의 과실책임을 검토해야 한다. 여기서 손해발생, 충돌한 파편이 A국의 우주물체 또는 구성부분인지, A국이나 그 책임하에 있는 자의 과실, 인과관계를 각각 입증해야 한다.",
             "과실은 설비의 오작동 자체로 자동 추정되는 것은 아니다. 검사·유지보수, 위험물 처리, 타국 탐사선의 접근가능성에 관한 경고, 합리적 파편방지 조치를 취했는지 등이 주의의무의 판단근거가 될 수 있다. 채굴기 폭발이 예견 불가능한 독립적 사건이었다면 과실 인정에 불확실성이 남고, 위험을 알면서도 필요한 안전조치를 하지 않았다면 과실을 인정할 근거가 강해진다.",
             "따라서 사안의 결론은 달 표면 사고에 제II조의 절대책임을 적용하지 않고 제III조에 따라 과실책임 성립 가능성을 열어두되, 실제 과실에 관한 추가 사실이 없으면 배상책임을 확정할 수 없다는 것이다. 제VI조의 국가적 우주활동 국제책임과 손해배상협약 제III조의 발사국 손해배상책임은 법적 근거와 요건이 다르므로 서로 대체할 수 없다.",
-            "따라서 B국 탐사선 파괴사고는 제III조의 과실책임을 중심으로 검토한다. 장비 오작동과 파편 충돌이라는 사실은 손해·인과관계의 출발점이지만 곧바로 A국 또는 그 책임하에 있는 자의 과실을 증명하는 것은 아니다. 안전조치·정비·예견가능성 등 과실을 인정할 근거가 충분한지 살펴야 한다. 지문만으로는 A국의 손해배상책임이 확정적으로 성립한다고 단정하기 어렵다."
+            "따라서 B국 탐사선 파괴사고는 제III조의 과실책임을 중심으로 검토한다. 장비 오작동과 파편 충돌이라는 사실은 손해·인과관계의 출발점이지만 곧바로 A국 또는 그 책임하에 있는 자의 과실을 증명하는 것은 아니다. 안전조치·정비·예견가능성 등 과실을 인정할 근거가 충분한지 살펴야 한다. 지문만으로는 A국의 손해배상책임이 확정적으로 성립한다고 단정하기 어렵다.",
+            "Ⅳ. 배상책임 성립의 최종 검토. 1972년 우주손해배상협약 제III조의 적용을 위해서는 (1) 피해 대상이 다른 발사국의 **우주물체** 또는 그 탑승자·재산인지, (2) 손해가 지구 표면 이외의 장소에서 발생했는지, (3) 사고원인이 가해국 우주물체 또는 그 구성부분인지, (4) 발사국이나 그 책임하의 자에게 과실이 존재하는지, (5) 인과관계가 있는지 순서대로 판단해야 한다. 특히 파편이 발생했다는 사실만으로 과실이 추정되는 것은 아니므로 장비 유지·통제의무와 실제 관리상 주의의무 위반을 확인할 필요가 있다. 제II조의 절대책임과 제III조의 과실책임을 구별하는 것이 결론의 핵심이다."
           ],
           "sources": [
             {
@@ -26974,6 +27024,10 @@
             },
             {
               "label": "UN, Convention on International Liability for Damage Caused by Space Objects (1972), Articles I-III",
+              "url": "https://www.unoosa.org/oosa/en/ourwork/spacelaw/treaties/introliability-convention.html"
+            },
+            {
+              "label": "UNOOSA 우주손해배상협약(1972) 제II·III조 원문",
               "url": "https://www.unoosa.org/oosa/en/ourwork/spacelaw/treaties/introliability-convention.html"
             }
           ],
@@ -26998,6 +27052,15 @@
             },
             "reviewedAt": "2027-01-02",
             "requiredNextCheck": "공식 시험문제 PDF와 2026년 동일 과목 재게시 자료의 완전성 대조"
+          },
+          "sourceReview": {
+            "reviewedAt": "2027-01-02",
+            "status": "core_articles_checked",
+            "verifiedIssues": [
+              "1972 우주손해배상협약 제II조 지구 표면·비행 중 항공기 손해의 절대책임",
+              "제III조 지구 표면 외 다른 발사국 우주물체 손해의 과실책임"
+            ],
+            "scopeLimit": "사고 장비의 실제 소유·우주물체성·국가별 발사국 지위를 문제 원문에 따라 추가 확인 필요"
           }
         }
       ],
