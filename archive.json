@@ -23341,6 +23341,10 @@
         {
           "label": "공식 문제지 게시 목록(원본 PDF의 공식 배포처)",
           "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do"
+        },
+        {
+          "label": "2022년도 국제법 기출문제 재수록 강의계획(비공식)",
+          "url": "https://www.scribd.com/document/1052121252/%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%8C%E1%85%AE-%E1%84%80%E1%85%AE%E1%86%A8%E1%84%8C%E1%85%A6%E1%84%87%E1%85%A5%E1%86%B8-%E1%84%91%E1%85%A1%E1%86%AB%E1%84%85%E1%85%A8%E1%84%90%E1%85%B3%E1%86%A8%E1%80%80%E1%85%A1-%E1%84%80%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A8%E1%84%92%E1%85%AC%E1%86%A8%E1%84%89%E1%85%A5"
         }
       ],
       "title": "소수민족 탄압과 유엔 안전보장이사회의 권한",
@@ -23353,22 +23357,22 @@
       "verificationStatus": "첨부 원본 문제지 대문항·배점 대조 완료. 기존 수험용 해설·목차는 공식 채점기준 아님.",
       "examParts": [
         {
-          "task": "소문항 1: 원본 PDF 확인 필요",
+          "task": "UN 비회원국 A에서 세습통치·소수민족 탄압이 발생한 사안에서 UN 안전보장이사회가 A국에 구속력 있는 강제조치를 할 수 있는지 및 그 종류를 분석 (20점)",
           "outline": [],
           "points": 20
         },
         {
-          "task": "소문항 2: 원본 PDF 확인 필요",
+          "task": "소수민족에 대한 대량살해·강제체포 등과 관련해 ICC가 관할할 수 있는 국제범죄 유형과 각 구성요건을 검토 (10점)",
           "outline": [],
           "points": 10
         },
         {
-          "task": "소문항 3: 원본 PDF 확인 필요",
+          "task": "A국이 ICC 로마규정 비당사국이라고 가정할 때 ICC가 관할권을 행사할 수 있는 경로·조건을 검토 (10점)",
           "outline": [],
           "points": 10
         }
       ],
-      "questionText": "원본 문항: 사용자 첨부 2022년 국제법 문제지, 제1문. 핵심 주제: 소수민족 탄압과 유엔 안전보장이사회의 권한. 전문·수식·도표는 원본 PDF에서 확인할 것.",
+      "questionText": "1) [20점] UN 비회원국 A에서 세습통치·소수민족 탄압이 발생한 사안에서 UN 안전보장이사회가 A국에 구속력 있는 강제조치를 할 수 있는지 및 그 종류를 분석 (20점)\n2) [10점] 소수민족에 대한 대량살해·강제체포 등과 관련해 ICC가 관할할 수 있는 국제범죄 유형과 각 구성요건을 검토 (10점)\n3) [10점] A국이 ICC 로마규정 비당사국이라고 가정할 때 ICC가 관할권을 행사할 수 있는 경로·조건을 검토 (10점)",
       "summary": "[원본 확인] 2022년 국제법 제1문, 총 40점. 소문항: 20+10+10점. 주요 논점: 소수민족 탄압과 유엔 안전보장이사회의 권한.",
       "keywords": [
         "소수민족 탄압과 유엔 안전보장이사회의 권한"
@@ -23449,7 +23453,7 @@
           "revisionStatus": "2022 국제법 원전조문·ICJ 판결 및 사안의 시간적 요소를 상세하게 분석",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_2022_exam_reprint_in_lecture_catalog",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -23496,7 +23500,7 @@
           "revisionStatus": "2022 국제법 원전조문·ICJ 판결 및 사안의 시간적 요소를 상세하게 분석",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_2022_exam_reprint_in_lecture_catalog",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -23547,7 +23551,7 @@
           "revisionStatus": "2022 국제법 원전조문·ICJ 판결 및 사안의 시간적 요소를 상세하게 분석",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_2022_exam_reprint_in_lecture_catalog",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -23572,11 +23576,11 @@
         "kind": "automated_completeness_and_consistency_only",
         "assessedAt": "2027-01-02",
         "partCount": 3,
-        "unresolvedQuestionTextCount": 3,
+        "unresolvedQuestionTextCount": 0,
         "parts": [
           {
             "part": 1,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_2022_exam_reprint_in_lecture_catalog",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -23585,7 +23589,7 @@
           },
           {
             "part": 2,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_2022_exam_reprint_in_lecture_catalog",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -23594,7 +23598,7 @@
           },
           {
             "part": 3,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_2022_exam_reprint_in_lecture_catalog",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -23602,8 +23606,11 @@
             "primarySourceContentChecked": false
           }
         ],
-        "substantiveVerificationCompleted": false
-      }
+        "substantiveVerificationCompleted": false,
+        "questionRepostSource": "https://www.scribd.com/document/1052121252/%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%8C%E1%85%AE-%E1%84%80%E1%85%AE%E1%86%A8%E1%84%8C%E1%85%A6%E1%84%87%E1%85%A5%E1%86%B8-%E1%84%91%E1%85%A1%E1%86%AB%E1%84%85%E1%85%A8%E1%84%90%E1%85%B3%E1%86%A8%E1%80%80%E1%85%A1-%E1%84%80%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A8%E1%84%92%E1%85%AC%E1%86%A8%E1%84%89%E1%85%A5",
+        "questionRepostStatus": "2022 국제법 문항 강의자료 재수록 내용의 좌우 다단 편집을 판독해 요약함, 공식 PDF 직접 대조 아님"
+      },
+      "verificationNote": " 2027-01-02: 강의계획 자료에 재수록된 2022년 기출과 요지·배점 대조. 원 출제 PDF·판례·조항 원문 독립 검증은 별도."
     },
     {
       "id": "law-exam-2022-q2",
@@ -23617,6 +23624,10 @@
         {
           "label": "공식 문제지 게시 목록(원본 PDF의 공식 배포처)",
           "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do"
+        },
+        {
+          "label": "2022년도 국제법 기출문제 재수록 강의계획(비공식)",
+          "url": "https://www.scribd.com/document/1052121252/%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%8C%E1%85%AE-%E1%84%80%E1%85%AE%E1%86%A8%E1%84%8C%E1%85%A6%E1%84%87%E1%85%A5%E1%86%B8-%E1%84%91%E1%85%A1%E1%86%AB%E1%84%85%E1%85%A8%E1%84%90%E1%85%B3%E1%86%A8%E1%80%80%E1%85%A1-%E1%84%80%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A8%E1%84%92%E1%85%AC%E1%86%A8%E1%84%89%E1%85%A5"
         }
       ],
       "title": "외교관의 면제·불가침성과 수용국의 의무",
@@ -23629,22 +23640,22 @@
       "verificationStatus": "첨부 원본 문제지 대문항·배점 대조 완료. 기존 수험용 해설·목차는 공식 채점기준 아님.",
       "examParts": [
         {
-          "task": "소문항 1: 원본 PDF 확인 필요",
+          "task": "A국 외교관 甲이 아그레망 수령·신임장 소지 후 B국 입국 중 공항직원에게 폭력을 행사한 경우 신임장 제정 전 형사면제의 인정 여부 검토 (10점)",
           "outline": [],
           "points": 10
         },
         {
-          "task": "소문항 2: 원본 PDF 확인 필요",
+          "task": "입국업무를 위탁받은 B국 공항공사 직원 丙이 A국 외교관에게 사적으로 보복 폭행한 행위의 B국 국가귀속 여부를 ILC 국가책임 초안으로 분석 (10점)",
           "outline": [],
           "points": 10
         },
         {
-          "task": "소문항 3: 원본 PDF 확인 필요",
+          "task": "B국 공항공사가 외교관의 폭력에 따른 직원 상해·시설손해에 대해 파견국 A국을 상대로 자국 법원에 배상청구할 경우 A국 국가면제 여부 검토 (10점)",
           "outline": [],
           "points": 10
         }
       ],
-      "questionText": "원본 문항: 사용자 첨부 2022년 국제법 문제지, 제2문. 핵심 주제: 외교관의 면제·불가침성과 수용국의 의무. 전문·수식·도표는 원본 PDF에서 확인할 것.",
+      "questionText": "1) [10점] A국 외교관 甲이 아그레망 수령·신임장 소지 후 B국 입국 중 공항직원에게 폭력을 행사한 경우 신임장 제정 전 형사면제의 인정 여부 검토 (10점)\n2) [10점] 입국업무를 위탁받은 B국 공항공사 직원 丙이 A국 외교관에게 사적으로 보복 폭행한 행위의 B국 국가귀속 여부를 ILC 국가책임 초안으로 분석 (10점)\n3) [10점] B국 공항공사가 외교관의 폭력에 따른 직원 상해·시설손해에 대해 파견국 A국을 상대로 자국 법원에 배상청구할 경우 A국 국가면제 여부 검토 (10점)",
       "summary": "[원본 확인] 2022년 국제법 제2문, 총 30점. 소문항: 10+10+10점. 주요 논점: 외교관의 면제·불가침성과 수용국의 의무.",
       "keywords": [
         "외교관의 면제",
@@ -23724,7 +23735,7 @@
           "revisionStatus": "2022 국제법 원전조문·ICJ 판결 및 사안의 시간적 요소를 상세하게 분석",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_2022_exam_reprint_in_lecture_catalog",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -23776,7 +23787,7 @@
           "revisionStatus": "2022 국제법 원전조문·ICJ 판결 및 사안의 시간적 요소를 상세하게 분석",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_2022_exam_reprint_in_lecture_catalog",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -23828,7 +23839,7 @@
           "revisionStatus": "2022 국제법 원전조문·ICJ 판결 및 사안의 시간적 요소를 상세하게 분석",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_2022_exam_reprint_in_lecture_catalog",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -23853,11 +23864,11 @@
         "kind": "automated_completeness_and_consistency_only",
         "assessedAt": "2027-01-02",
         "partCount": 3,
-        "unresolvedQuestionTextCount": 3,
+        "unresolvedQuestionTextCount": 0,
         "parts": [
           {
             "part": 1,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_2022_exam_reprint_in_lecture_catalog",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -23866,7 +23877,7 @@
           },
           {
             "part": 2,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_2022_exam_reprint_in_lecture_catalog",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -23875,7 +23886,7 @@
           },
           {
             "part": 3,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_2022_exam_reprint_in_lecture_catalog",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -23883,8 +23894,11 @@
             "primarySourceContentChecked": false
           }
         ],
-        "substantiveVerificationCompleted": false
-      }
+        "substantiveVerificationCompleted": false,
+        "questionRepostSource": "https://www.scribd.com/document/1052121252/%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%8C%E1%85%AE-%E1%84%80%E1%85%AE%E1%86%A8%E1%84%8C%E1%85%A6%E1%84%87%E1%85%A5%E1%86%B8-%E1%84%91%E1%85%A1%E1%86%AB%E1%84%85%E1%85%A8%E1%84%90%E1%85%B3%E1%86%A8%E1%80%80%E1%85%A1-%E1%84%80%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A8%E1%84%92%E1%85%AC%E1%86%A8%E1%84%89%E1%85%A5",
+        "questionRepostStatus": "2022 국제법 문항 강의자료 재수록 내용의 좌우 다단 편집을 판독해 요약함, 공식 PDF 직접 대조 아님"
+      },
+      "verificationNote": " 2027-01-02: 강의계획 자료에 재수록된 2022년 기출과 요지·배점 대조. 원 출제 PDF·판례·조항 원문 독립 검증은 별도."
     },
     {
       "id": "law-exam-2022-q3",
@@ -23898,6 +23912,10 @@
         {
           "label": "공식 문제지 게시 목록(원본 PDF의 공식 배포처)",
           "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do"
+        },
+        {
+          "label": "2022년도 국제법 기출문제 재수록 강의계획(비공식)",
+          "url": "https://www.scribd.com/document/1052121252/%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%8C%E1%85%AE-%E1%84%80%E1%85%AE%E1%86%A8%E1%84%8C%E1%85%A6%E1%84%87%E1%85%A5%E1%86%B8-%E1%84%91%E1%85%A1%E1%86%AB%E1%84%85%E1%85%A8%E1%84%90%E1%85%B3%E1%86%A8%E1%80%80%E1%85%A1-%E1%84%80%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A8%E1%84%92%E1%85%AC%E1%86%A8%E1%84%89%E1%85%A5"
         }
       ],
       "title": "대기환경조약 체결 권한과 국가책임",
@@ -23910,17 +23928,17 @@
       "verificationStatus": "첨부 원본 문제지 대문항·배점 대조 완료. 기존 수험용 해설·목차는 공식 채점기준 아님.",
       "examParts": [
         {
-          "task": "소문항 1: 원본 PDF 확인 필요",
+          "task": "환경부장관 간 대기환경협약의 체결에서 B국의 국내법상 국회 비준동의 누락을 이유로 신정부가 조약 무효를 주장할 수 있는지 평가 (10점)",
           "outline": [],
           "points": 10
         },
         {
-          "task": "소문항 2: 원본 PDF 확인 필요",
+          "task": "발효 전 A국의 제철공장 건설허가·B국과의 사전협의 누락이 조약의 중대한 위반을 구성해 B국의 종료 주장을 정당화하는지 검토 (20점)",
           "outline": [],
           "points": 20
         }
       ],
-      "questionText": "원본 문항: 사용자 첨부 2022년 국제법 문제지, 제3문. 핵심 주제: 대기환경조약 체결 권한과 국가책임. 전문·수식·도표는 원본 PDF에서 확인할 것.",
+      "questionText": "1) [10점] 환경부장관 간 대기환경협약의 체결에서 B국의 국내법상 국회 비준동의 누락을 이유로 신정부가 조약 무효를 주장할 수 있는지 평가 (10점)\n2) [20점] 발효 전 A국의 제철공장 건설허가·B국과의 사전협의 누락이 조약의 중대한 위반을 구성해 B국의 종료 주장을 정당화하는지 검토 (20점)",
       "summary": "[원본 확인] 2022년 국제법 제3문, 총 30점. 소문항: 10+20점. 주요 논점: 대기환경조약 체결 권한과 국가책임.",
       "keywords": [
         "대기환경조약 체결 권한과 국가책임"
@@ -24000,7 +24018,7 @@
           "revisionStatus": "2022 국제법 원전조문·ICJ 판결 및 사안의 시간적 요소를 상세하게 분석",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_2022_exam_reprint_in_lecture_catalog",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -24050,7 +24068,7 @@
           "revisionStatus": "2022 국제법 원전조문·ICJ 판결 및 사안의 시간적 요소를 상세하게 분석",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_2022_exam_reprint_in_lecture_catalog",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -24075,11 +24093,11 @@
         "kind": "automated_completeness_and_consistency_only",
         "assessedAt": "2027-01-02",
         "partCount": 2,
-        "unresolvedQuestionTextCount": 2,
+        "unresolvedQuestionTextCount": 0,
         "parts": [
           {
             "part": 1,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_2022_exam_reprint_in_lecture_catalog",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -24088,7 +24106,7 @@
           },
           {
             "part": 2,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_2022_exam_reprint_in_lecture_catalog",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -24096,8 +24114,11 @@
             "primarySourceContentChecked": false
           }
         ],
-        "substantiveVerificationCompleted": false
-      }
+        "substantiveVerificationCompleted": false,
+        "questionRepostSource": "https://www.scribd.com/document/1052121252/%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%8C%E1%85%AE-%E1%84%80%E1%85%AE%E1%86%A8%E1%84%8C%E1%85%A6%E1%84%87%E1%85%A5%E1%86%B8-%E1%84%91%E1%85%A1%E1%86%AB%E1%84%85%E1%85%A8%E1%84%90%E1%85%B3%E1%86%A8%E1%80%80%E1%85%A1-%E1%84%80%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A8%E1%84%92%E1%85%AC%E1%86%A8%E1%84%89%E1%85%A5",
+        "questionRepostStatus": "2022 국제법 문항 강의자료 재수록 내용의 좌우 다단 편집을 판독해 요약함, 공식 PDF 직접 대조 아님"
+      },
+      "verificationNote": " 2027-01-02: 강의계획 자료에 재수록된 2022년 기출과 요지·배점 대조. 원 출제 PDF·판례·조항 원문 독립 검증은 별도."
     },
     {
       "id": "law-exam-2023-q1",
@@ -53126,7 +53147,7 @@
     "description": "전체 소문항의 목차·본문·배점·원문확인필요 표시·근거링크·그래프 현황을 형식상 점검한 기록이다. 공식 기출 PDF 및 원전 대조나 내용의 학술적 정확성 검증이 아니므로 완성모범답안 인증으로 표시하지 않는다.",
     "reviewedAt": "2027-01-02",
     "subquestionsReviewedStructurally": 198,
-    "unresolvedOriginalQuestionTexts": 19,
+    "unresolvedOriginalQuestionTexts": 11,
     "officialPrimarySourceLinkNotPresent": 111,
     "independentlyVerifiedOriginalTexts": 0,
     "repostedQuestionParaphrasesCrosschecked": 23,
