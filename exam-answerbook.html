@@ -21,6 +21,16 @@
 .exam-script-recap-body p{font-size:14px;line-height:1.8;text-indent:1em;margin:0 0 12px}
 @media print{.exam-script-recap{display:none!important}}
 
+
+.part .exam-script-numbered-body{
+  font-size:16px;line-height:1.95;letter-spacing:-.01em;
+  padding-left:1.75em;text-indent:-1.75em;margin:21px 0 18px;
+  white-space:pre-line;word-break:keep-all;overflow-wrap:break-word;
+}
+.part .exam-script-roman-number{font-weight:800;color:#183f66;margin-right:.3em}
+@media(max-width:850px){.part .exam-script-numbered-body{font-size:15.5px;line-height:1.9}}
+@media print{.part .exam-script-numbered-body{font-size:10.5pt;line-height:1.7;margin-bottom:10pt}}
+
 </style>
 </head><body>
 <header><div class="bar"><strong>외교관 기출 서술형 답안집</strong><a href="./index.html">학습 아카이브</a><a href="./exam-review.html">원문 검증 현황</a><span id="status" class="meta">불러오는 중…</span>
@@ -104,9 +114,11 @@
       if(!raw)continue;
       const heading=raw.match(/^([ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ]+\.)\s+(.{2,65}?)\.\s+([\s\S]+)$/u);
       if(heading)article.append(txt("h4",heading[1]+" "+heading[2],"exam-script-section-heading"));
+      const romanOnly=!heading?raw.match(/^([ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ]+\.)\s+([\s\S]+)$/u):null;
       const p=document.createElement("p");
-      p.className=heading?"exam-script-section-body":"exam-script-paragraph";
-      const body=heading?heading[3]:raw;
+      p.className=heading?"exam-script-section-body":romanOnly?"exam-script-numbered-body":"exam-script-paragraph";
+      if(romanOnly)p.append(txt("strong",romanOnly[1]+" ","exam-script-roman-number"));
+      const body=heading?heading[3]:romanOnly?romanOnly[2]:raw;
       body.split(/(\*\*[^*]+\*\*)/g).forEach(chunk=>{
         if(chunk.startsWith("**")&&chunk.endsWith("**")&&chunk.length>4)p.append(txt("strong",chunk.slice(2,-2)));
         else p.append(document.createTextNode(chunk));
