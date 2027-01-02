@@ -1964,15 +1964,28 @@
     container.append(figure);
   }
 
-  function renderEssayParagraph(value){
-    const paragraph=el("p","");
-    const chunks=String(value??"").split(/(\*\*[^*]+\*\*)/g);
+  // Format archived prose like a written exam script without editing source text.
+  // Roman numbered section lead-ins become their own headings; narrative remains intact.
+  function appendExamScriptParagraph(container, value){
+    const raw=String(value??"").trim();
+    if(!raw)return;
+    const matched=raw.match(/^([ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ]+\\.)\\s+(.{2,65}?)\\.\\s+([\\s\\S]+)$/u);
+    let body=raw;
+    if(matched){
+      const section=el("h5","exam-script-section-heading",matched[1]+" "+matched[2]);
+      container.append(section);
+      body=matched[3];
+    }
+    const p=el("p",matched?"exam-script-section-body":"exam-script-paragraph");
+    const chunks=body.split(/(\\*\\*[^*]+\\*\\*)/g);
     chunks.forEach(chunk=>{
-      if(chunk.startsWith("**")&&chunk.endsWith("**")&&chunk.length>4)
-        paragraph.append(el("strong","",chunk.slice(2,-2)));
-      else paragraph.append(document.createTextNode(chunk));
+      if(chunk.startsWith("**")&&chunk.endsWith("**")&&chunk.length>4){
+        p.append(el("strong","",chunk.slice(2,-2)));
+      }else{
+        p.append(document.createTextNode(chunk));
+      }
     });
-    return paragraph;
+    container.append(p);
   }
 
   function appendVerifiedEssaySolutions(container,item){
@@ -2029,7 +2042,7 @@
         article.append(list);
       }
       const content=el("div","verified-essay-prose");
-      (answer.paragraphs||[]).forEach(par=>content.append(renderEssayParagraph(par)));
+      (answer.paragraphs||[]).forEach(par=>appendExamScriptParagraph(content,par));
       article.append(content);
       if(Array.isArray(answer.graphs))answer.graphs.forEach(graph=>appendExamGraph(article,graph));
       if(answer.notes)article.append(el("p","answer-guide-caution",answer.notes));
