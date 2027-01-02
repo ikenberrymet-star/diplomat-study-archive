@@ -1973,6 +1973,9 @@
     block.append(h);
     const pending=(item.examParts||[]).filter(p=>/원본 PDF|원문 확인 필요|미확인|확인 필요/.test(text(p.task))).length;
     const supplementLinks={
+      "law-exam-2026-q1": ["./international-law-2026-primary-sources.html","2026 국제법 조약법·국가책임 원전 대조"],
+      "law-exam-2026-q2": ["./international-law-2026-primary-sources.html","2026 국제법 외교공관·ICJ 판례 원전 대조"],
+      "law-exam-2026-q3": ["./international-law-2026-primary-sources.html","2026 국제법 우주법 조문 대조"],
       "econ-exam-2026-q1": ["./economics-2026-q1-effort.html","임금·노력·최저임금 심화 보충자료"],
       "econ-exam-2026-q2": ["./economics-2026-q2-seigniorage.html","화폐주조차익·인플레이션 조세 그래프 보충자료"],
       "econ-exam-2026-q3": ["./economics-2026-q3-portfolio.html","포트폴리오 밸런스·신축가격 통화모형 보충자료"]
