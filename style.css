@@ -3284,3 +3284,25 @@ dialog.modal[open] {
   .verified-essay-prose strong{color:#111}
   .verified-essay-prose p{break-inside:avoid-page}
 }
+
+
+/* Preserve earlier recap material in an optional study fold;
+   show the exam-ready Roman-section answer first. */
+.exam-script-recap{
+  margin:7px 0 23px;
+  border:1px solid #dbe5ed;
+  border-radius:9px;
+  background:#f7fafc;
+  overflow:hidden;
+}
+.exam-script-recap>summary{
+  cursor:pointer;
+  padding:11px 15px;
+  color:#405e75;
+  font-size:13px;
+  font-weight:650;
+}
+.exam-script-recap[open]>summary{border-bottom:1px solid #e1e9f0}
+.exam-script-recap-body{padding:13px 18px 3px;color:#3d5064}
+.exam-script-recap-body p{font-size:14px;line-height:1.85;text-indent:1em;margin:0 0 13px;word-break:keep-all}
+@media print{.exam-script-recap{display:none!important}}
