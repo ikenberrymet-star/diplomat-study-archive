@@ -16285,7 +16285,7 @@
       ],
       "verified": true,
       "verificationStatus": "첨부 원본 문제지 대문항·배점 대조 완료. 기존 수험용 해설·목차는 공식 채점기준 아님.",
-      "verificationNote": "수험용 목차는 공식 채점기준이 아니라 출제 요구에 대한 작성 예시.",
+      "verificationNote": "수험용 목차는 공식 채점기준이 아니라 출제 요구에 대한 작성 예시. 2027-01-02: 공개된 비공식 문제 재게시의 문항 취지·배점과 저장된 요약 대조. 원본 직접 확인과 별개.",
       "sources": [
         {
           "label": "공식 문제지 게시 목록(원본 PDF의 공식 배포처)",
@@ -16298,6 +16298,10 @@
         {
           "label": "국가공무원 채용시스템 공식 서술형 기출 게시판(인접 게시물)",
           "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmDtl.do?pstId=4740"
+        },
+        {
+          "label": "2026년 외교관 국제정치학 문제지 재게시(비공식)",
+          "url": "https://www.scribd.com/document/1106481096/%E1%84%80%E1%85%AE%E1%86%A8%E1%84%8C%E1%85%A6%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%8E%E1%85%B5%E1%84%92%E1%85%A1%E1%86%A8-pdf"
         }
       ],
       "answerOutline": [
@@ -16465,7 +16469,7 @@
           "revisionGrade": "심화 개정",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "summary_registered_full_wording_not_independently_verified",
+            "originalQuestionText": "summary_crosschecked_with_public_unofficial_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -16512,7 +16516,7 @@
           "revisionGrade": "심화 개정",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "summary_registered_full_wording_not_independently_verified",
+            "originalQuestionText": "summary_crosschecked_with_public_unofficial_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -16559,7 +16563,7 @@
           "revisionGrade": "심화 개정",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "summary_registered_full_wording_not_independently_verified",
+            "originalQuestionText": "summary_crosschecked_with_public_unofficial_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -16614,7 +16618,9 @@
             "primarySourceContentChecked": false
           }
         ],
-        "substantiveVerificationCompleted": false
+        "substantiveVerificationCompleted": false,
+        "questionRepostSource": "https://www.scribd.com/document/1106481096/%E1%84%80%E1%85%AE%E1%86%A8%E1%84%8C%E1%85%A6%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%8E%E1%85%B5%E1%84%92%E1%85%A1%E1%86%A8-pdf",
+        "questionRepostStatus": "재게시 문제 요지와 일치 확인; 공식 PDF 문구 직접 대조 아님"
       }
     },
     {
@@ -16674,7 +16680,7 @@
       ],
       "verified": true,
       "verificationStatus": "첨부 원본 문제지 대문항·배점 대조 완료. 기존 수험용 해설·목차는 공식 채점기준 아님.",
-      "verificationNote": "수험용 목차는 공식 채점기준이 아니라 출제 요구에 대한 작성 예시.",
+      "verificationNote": "수험용 목차는 공식 채점기준이 아니라 출제 요구에 대한 작성 예시. 2027-01-02: 공개된 비공식 문제 재게시의 문항 취지·배점과 저장된 요약 대조. 원본 직접 확인과 별개.",
       "sources": [
         {
           "label": "공식 문제지 게시 목록(원본 PDF의 공식 배포처)",
@@ -16687,6 +16693,10 @@
         {
           "label": "국가공무원 채용시스템 공식 서술형 기출 게시판(인접 게시물)",
           "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmDtl.do?pstId=4740"
+        },
+        {
+          "label": "2026년 외교관 국제정치학 문제지 재게시(비공식)",
+          "url": "https://www.scribd.com/document/1106481096/%E1%84%80%E1%85%AE%E1%86%A8%E1%84%8C%E1%85%A6%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%8E%E1%85%B5%E1%84%92%E1%85%A1%E1%86%A8-pdf"
         }
       ],
       "answerOutline": [
@@ -16822,7 +16832,7 @@
           "revisionGrade": "심화 개정",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "summary_registered_full_wording_not_independently_verified",
+            "originalQuestionText": "summary_crosschecked_with_public_unofficial_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -16872,7 +16882,7 @@
           "revisionGrade": "심화 개정",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "summary_registered_full_wording_not_independently_verified",
+            "originalQuestionText": "summary_crosschecked_with_public_unofficial_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -16918,7 +16928,9 @@
             "primarySourceContentChecked": false
           }
         ],
-        "substantiveVerificationCompleted": false
+        "substantiveVerificationCompleted": false,
+        "questionRepostSource": "https://www.scribd.com/document/1106481096/%E1%84%80%E1%85%AE%E1%86%A8%E1%84%8C%E1%85%A6%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%8E%E1%85%B5%E1%84%92%E1%85%A1%E1%86%A8-pdf",
+        "questionRepostStatus": "재게시 문제 요지와 일치 확인; 공식 PDF 문구 직접 대조 아님"
       }
     },
     {
@@ -16977,7 +16989,7 @@
       ],
       "verified": true,
       "verificationStatus": "첨부 원본 문제지 대문항·배점 대조 완료. 기존 수험용 해설·목차는 공식 채점기준 아님.",
-      "verificationNote": "수험용 목차는 공식 채점기준이 아니라 출제 요구에 대한 작성 예시.",
+      "verificationNote": "수험용 목차는 공식 채점기준이 아니라 출제 요구에 대한 작성 예시. 2027-01-02: 공개된 비공식 문제 재게시의 문항 취지·배점과 저장된 요약 대조. 원본 직접 확인과 별개.",
       "sources": [
         {
           "label": "공식 문제지 게시 목록(원본 PDF의 공식 배포처)",
@@ -16990,6 +17002,10 @@
         {
           "label": "국가공무원 채용시스템 공식 서술형 기출 게시판(인접 게시물)",
           "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmDtl.do?pstId=4740"
+        },
+        {
+          "label": "2026년 외교관 국제정치학 문제지 재게시(비공식)",
+          "url": "https://www.scribd.com/document/1106481096/%E1%84%80%E1%85%AE%E1%86%A8%E1%84%8C%E1%85%A6%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%8E%E1%85%B5%E1%84%92%E1%85%A1%E1%86%A8-pdf"
         }
       ],
       "answerOutline": [
@@ -17133,7 +17149,7 @@
           "revisionGrade": "심화 개정",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "summary_registered_full_wording_not_independently_verified",
+            "originalQuestionText": "summary_crosschecked_with_public_unofficial_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -17182,7 +17198,7 @@
           "revisionGrade": "심화 개정",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "summary_registered_full_wording_not_independently_verified",
+            "originalQuestionText": "summary_crosschecked_with_public_unofficial_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -17228,7 +17244,9 @@
             "primarySourceContentChecked": false
           }
         ],
-        "substantiveVerificationCompleted": false
+        "substantiveVerificationCompleted": false,
+        "questionRepostSource": "https://www.scribd.com/document/1106481096/%E1%84%80%E1%85%AE%E1%86%A8%E1%84%8C%E1%85%A6%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%8E%E1%85%B5%E1%84%92%E1%85%A1%E1%86%A8-pdf",
+        "questionRepostStatus": "재게시 문제 요지와 일치 확인; 공식 PDF 문구 직접 대조 아님"
       }
     },
     {
