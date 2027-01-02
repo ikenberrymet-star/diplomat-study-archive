@@ -1963,6 +1963,17 @@
     container.append(figure);
   }
 
+  function renderEssayParagraph(value){
+    const paragraph=el("p","");
+    const chunks=String(value??"").split(/(\\*\\*[^*]+\\*\\*)/g);
+    chunks.forEach(chunk=>{
+      if(chunk.startsWith("**")&&chunk.endsWith("**")&&chunk.length>4)
+        paragraph.append(el("strong","",chunk.slice(2,-2)));
+      else paragraph.append(document.createTextNode(chunk));
+    });
+    return paragraph;
+  }
+
   function appendVerifiedEssaySolutions(container,item){
     if(item.type!=="exam"||!Array.isArray(item.essaySolutions)||!item.essaySolutions.length)return;
     const block=el("section","verified-exam-essay");
@@ -2016,7 +2027,7 @@
         article.append(list);
       }
       const content=el("div","verified-essay-prose");
-      (answer.paragraphs||[]).forEach(par=>content.append(el("p","",par)));
+      (answer.paragraphs||[]).forEach(par=>content.append(renderEssayParagraph(par)));
       article.append(content);
       if(Array.isArray(answer.graphs))answer.graphs.forEach(graph=>appendExamGraph(article,graph));
       if(answer.notes)article.append(el("p","answer-guide-caution",answer.notes));
