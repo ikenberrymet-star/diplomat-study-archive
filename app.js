@@ -915,7 +915,7 @@
   }
   function matchesStudyPath(item) {
     const p=state.studyPath;
-    if(p.subject==="all")return true;
+    if(p.subject==="all")return p.section==="기출"?item.type==="exam":item.type!=="exam";
     if(p.subject==="국제법") {if(!["국제법","국제경제법"].includes(item.subject))return false;}
     else if(item.subject!==p.subject)return false;
     if(p.section==="기출")return item.type==="exam";
@@ -940,6 +940,11 @@
       options.forEach(([value,label])=>{
         const active=p[field]===value;
         row.append(makeButton(label,"study-nav-button"+(active?" active":""),()=>{
+          if(field==="subject" && value==="국제정치학"){window.location.assign("./theory-map.html");return;}
+          if(field==="subject" && value==="경제학"){window.location.assign("./economics-guide.html");return;}
+          if(field==="section" && value==="기출"){window.location.assign("./exam-library.html?subject="+encodeURIComponent(p.subject));return;}
+          if(field==="section" && value==="자료" && p.subject==="국제정치학"){window.location.assign("./theory-map.html");return;}
+          if(field==="section" && value==="자료" && p.subject==="경제학"){window.location.assign("./economics-guide.html");return;}
           p[field]=value;
           if(field==="subject"){p.section="all";p.branch="all";p.kind="all";}
           if(field==="section"){p.branch="all";p.kind="all";}
