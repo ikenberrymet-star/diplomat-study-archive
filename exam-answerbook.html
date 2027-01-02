@@ -60,7 +60,7 @@
     if(warns(p))article.append(txt("p","⚠ 원문 확인 필요: 아래 문항 내용·수치는 실제 문제지와 대조해야 합니다.","notice"));
     else if(p?.task)article.append(txt("p","소문항 요약: "+p.task,"meta"));
     if(Array.isArray(a.outline)&&a.outline.length){const ol=document.createElement("ol");ol.className="outline";for(const line of a.outline)ol.append(txt("li",line));article.append(ol);}
-    for(const par of a.paragraphs||[])article.append(txt("p",par));
+    for(const par of a.paragraphs||[]){const p=document.createElement("p");String(par).split(/(\\*\\*[^*]+\\*\\*)/g).forEach(chunk=>{if(chunk.startsWith("**")&&chunk.endsWith("**")&&chunk.length>4)p.append(txt("strong",chunk.slice(2,-2)));else p.append(document.createTextNode(chunk));});article.append(p);}
     if(Array.isArray(a.graphs))for(const g of a.graphs)drawGraph(article,g);
     if(a.notes)article.append(txt("p","유의: "+a.notes,"small"));
     if(showSources&&Array.isArray(a.sources)&&a.sources.length){const ds=document.createElement("details");ds.className="sources";ds.append(txt("summary","문항 관련 근거·원전 링크 ("+a.sources.length+"개)"));const ul=document.createElement("ul");for(const source of a.sources){const li=document.createElement("li");appendLink(li,String(source.url||""),source.label||source.url);ul.append(li)}ds.append(ul);article.append(ds);}
