@@ -35,10 +35,16 @@ def main() -> int:
             errors.append(f"{ident}: number of parts vs essays differs")
         if int(exam.get("totalPoints", 0)) != sum(int(p.get("points", 0)) for p in questions):
             errors.append(f"{ident}: total score mismatch")
+        local_unresolved = 0
         for i, (part, answer) in enumerate(zip(questions, essays), 1):
             parts += 1
             if UNVERIFIED.search(str(part.get("task", ""))):
                 placeholder_parts += 1
+                local_unresolved += 1
+                if not part.get("studyTask"):
+                    errors.append(f"{ident}/{i}: unresolved question has no clearly labeled practice task")
+            if not isinstance(answer.get("qualityAssessment"), dict):
+                errors.append(f"{ident}/{i}: missing QA provenance")
             if int(part.get("points", -1)) != int(answer.get("points", -2)):
                 errors.append(f"{ident}/{i}: subquestion scoring mismatch")
             if not answer.get("outline"):
@@ -65,6 +71,14 @@ def main() -> int:
                     for pt in pts:
                         if not (isinstance(pt, list) and len(pt) == 2 and all(isinstance(v, (float, int)) and not isinstance(v, bool) for v in pt)):
                             errors.append(f"{ident}/{i}: malformed graph coordinate")
+        assessment = exam.get("examQualityAssessment", {})
+        if assessment.get("unresolvedQuestionTextCount") != local_unresolved:
+            errors.append(f"{ident}: stale unresolved-question count in exam metadata")
+        if assessment.get("substantiveVerificationCompleted") is True:
+            errors.append(f"{ident}: cannot claim substantive verification from automatic review")
+    declared = payload.get("qualityAssessmentPolicy", {}).get("unresolvedOriginalQuestionTexts")
+    if declared != placeholder_parts:
+        errors.append(f"stale global unresolved-question count: claimed {declared}, actual {placeholder_parts}")
     if len(exams) != 75 or parts != 198:
         errors.append(f"coverage drift: {len(exams)} exams, {parts} parts vs baseline 75/198")
     print(f"Exams: {len(exams)}; subquestions: {parts}; unresolved question text: {placeholder_parts}; graph specs: {plots}")
