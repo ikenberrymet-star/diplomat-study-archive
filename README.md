@@ -2,6 +2,18 @@
 
 외교관후보자 제2차시험 대비 국제정치학·국제법·경제학·학제통합논술 학습자료와 기출 서술형 해설을 모아 둔 정적 웹사이트입니다.
 
+## 2027-01-02 학습 중심 개편
+
+기본 접속 화면은 학습자료를 우선 보여준다. 국제정치학의 기존 카드형 목록과 기출 목록을 혼합하는 대신, 다음 세 영역을 분리하였다.
+
+- **국제정치학 이론 지도:** [theory-map.html](https://ikenberrymet-star.github.io/diplomat-study-archive/theory-map.html) — 현실주의/자유주의/구성주의/횡단 접근 → 이론 분파 → 학자·실제 저작 → 기출 연결. 기존 `archive.json`의 저자별 심화 설명을 활용한다.
+- **경제학 단원별 학습:** [economics-guide.html](https://ikenberrymet-star.github.io/diplomat-study-archive/economics-guide.html) — `economics-curriculum.json`의 미시 15개, 거시 6개, 국제경제 5개 학습 단원. 각 단원은 모형·전제, 풀이 순서, 일반적 이론의 함의, 흔한 오류, 관련 기출을 포함한다. 미시경제학의 주제분류는 이준구 『미시경제학』 제6판(문우사, 2014)의 공개 목차를 참조했고 이론 해설은 자체 작성했다.
+- **기출문제 원문·해설:** [exam-library.html](https://ikenberrymet-star.github.io/diplomat-study-archive/exam-library.html) — 연도·과목을 선택하면 그해 제1문~제3문의 소문항 요약 및 해설이 하나의 화면에 표시된다. 원문 PDF 확인 경로를 별도로 안내한다.
+
+**원문 PDF 현황:** 공식 PDF 바이너리는 아직 저장소에 게시되지 않았다. 따라서 실제 원문 PDF 뷰어를 작동하는 것처럼 가장하지 않는다. 확인 가능한 공식 기출 게시판과 공개된 PDF ZIP 게시물 링크를 표시하고, 현재 화면에 나타나는 질문은 `archive.json`의 **요약**임을 명시한다. 원본 PDF를 검증해 호스팅하고 파일별 URL이 확인된 경우에만 별도 PDF 프레임을 활성화할 수 있다.
+
+배포 작업 `update_news.yml`은 과거 5개 파일만 복사하던 방식을 바꾸어 공개 HTML·CSS·JS·JSON 파일을 전부 GitHub Pages에 포함하도록 수정했다. `validate_study_portal.py`는 2020~2026년 경제학·국제법·국제정치학의 각 연도 제1~3문 등록과 이론·단원 링크를 검사한다.
+
 ## 주요 메뉴
 
 - [학습 아카이브](https://ikenberrymet-star.github.io/diplomat-study-archive/) — 이론·판례·기출 검색 및 개인 메모
