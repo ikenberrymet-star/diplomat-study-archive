@@ -2010,6 +2010,7 @@
       const unresolved=/원본 PDF|원문 확인 필요|미확인|확인 필요/.test(qtask);
       if(unresolved){
         article.append(el("p","answer-guide-caution","⚠ 원문 미확인: 이 소문항의 문제문장·수치·제시문을 현재 페이지에서 확인할 수 없습니다. 아래 해설은 주제별 학습용 초안이며 문제 조건에 대한 완전한 정답으로 간주할 수 없습니다."));
+        if(qpart?.studyTask)article.append(el("p","exam-revision-stamp","해설에 근거해 재구성한 연습 논제(기출 원문 아님): "+qpart.studyTask));
       }else if(qtask){
         article.append(el("p","exam-revision-stamp","등록된 소문항 요약: "+qtask));
       }
