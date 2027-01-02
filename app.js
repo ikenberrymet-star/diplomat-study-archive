@@ -53,7 +53,7 @@
       sort: "newest",
       query: ""
     },
-    studyPath: {subject:"all", section:"all", branch:"all", kind:"all"},
+    studyPath: {subject:"국제정치학", section:"자료", branch:"국제정치이론", kind:"all"},
     chapterFilter:"all",
     personalTab: "bookmarks",
     activeMaterialId: null,
