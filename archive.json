@@ -40904,6 +40904,10 @@
         {
           "label": "공식 문제지 게시 목록(원본 PDF의 공식 배포처)",
           "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do"
+        },
+        {
+          "label": "2026년 외교관 경제학 문제지 공개 재게시(비공식, 공식 원본 대조 필요)",
+          "url": "https://www.scribd.com/document/1106481095/%E1%84%80%E1%85%A7%E1%86%BC%E1%84%8C%E1%85%A6%E1%84%92%E1%85%A1%E1%86%A8-%E1%84%8B%E1%85%AC%E1%84%80%E1%85%AD-pdf"
         }
       ],
       "title": "노동자 노력·최저임금·기업 이윤극대화",
@@ -40916,22 +40920,22 @@
       "verificationStatus": "첨부 원본 문제지 대문항·배점 대조 완료. 기존 수험용 해설·목차는 공식 채점기준 아님.",
       "examParts": [
         {
-          "task": "소문항 1: 원본 PDF 확인 필요",
+          "task": "생산 Q=20e−e², 가격 100, 임금 w=200e+최저임금인 기업의 이윤극대화 임금·이윤 계산 (10점)",
           "outline": [],
           "points": 10
         },
         {
-          "task": "소문항 2: 원본 PDF 확인 필요",
+          "task": "최저임금 1,000원에서 2,000원 인상 시 최적임금·이윤과 변화 설명 (10점)",
           "outline": [],
           "points": 10
         },
         {
-          "task": "소문항 3: 원본 PDF 확인 필요",
+          "task": "인상 후에도 종전 임금구조를 유지할 경우 이윤을 구하고 조정안과 노동자 노력유인을 비교 (20점)",
           "outline": [],
           "points": 20
         }
       ],
-      "questionText": "원본 문항: 사용자 첨부 2026년 경제학 문제지, 제1문. 핵심 주제: 노동자 노력·최저임금·기업 이윤극대화. 전문·수식·도표는 원본 PDF에서 확인할 것.",
+      "questionText": "1) [10점] 생산 Q=20e−e², 가격 100, 임금 w=200e+최저임금인 기업의 이윤극대화 임금·이윤 계산 (10점)\n2) [10점] 최저임금 1,000원에서 2,000원 인상 시 최적임금·이윤과 변화 설명 (10점)\n3) [20점] 인상 후에도 종전 임금구조를 유지할 경우 이윤을 구하고 조정안과 노동자 노력유인을 비교 (20점)",
       "summary": "[원본 확인] 2026년 경제학 제1문, 총 40점. 소문항: 10+10+20점. 주요 논점: 노동자 노력·최저임금·기업 이윤극대화.",
       "keywords": [
         "노동자 노력",
@@ -41278,7 +41282,7 @@
           "revisionStatus": "기출 원문의 함수·일계조건·비교정태와 그래프 설명을 포함한 독립 장문해설",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -41294,7 +41298,7 @@
               "sourceLinks": 1
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 채용시스템의 해당 문제지 PDF와 대조하여 재게시 텍스트의 정확성 확인"
           }
         },
         {
@@ -41423,7 +41427,7 @@
           ],
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -41439,7 +41443,7 @@
               "sourceLinks": 1
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 채용시스템의 해당 문제지 PDF와 대조하여 재게시 텍스트의 정확성 확인"
           }
         },
         {
@@ -41577,7 +41581,7 @@
           ],
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -41593,8 +41597,9 @@
               "sourceLinks": 1
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
-          }
+            "requiredNextCheck": "공식 채용시스템의 해당 문제지 PDF와 대조하여 재게시 텍스트의 정확성 확인"
+          },
+          "notes": " '동일한 임금구조 유지'의 구체적인 해석은 수험 답안에서 명시해야 한다. 기존 해설은 총임금 2800원 고정에 따른 노력 유인 저하를 가정하며, 재게시 문제 문구만으로 이 해석 외 가능성이 모두 배제된다고 단정하지 않는다."
         }
       ],
       "solutionStatus": "2026 경제학 계산·그래프·해석 심화 개정",
@@ -41603,11 +41608,11 @@
         "kind": "automated_completeness_and_consistency_only",
         "assessedAt": "2027-01-02",
         "partCount": 3,
-        "unresolvedQuestionTextCount": 3,
+        "unresolvedQuestionTextCount": 0,
         "parts": [
           {
             "part": 1,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -41616,7 +41621,7 @@
           },
           {
             "part": 2,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -41625,7 +41630,7 @@
           },
           {
             "part": 3,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -41633,8 +41638,11 @@
             "primarySourceContentChecked": false
           }
         ],
-        "substantiveVerificationCompleted": false
-      }
+        "substantiveVerificationCompleted": false,
+        "questionRepostSource": "https://www.scribd.com/document/1106481095/%E1%84%80%E1%85%A7%E1%86%BC%E1%84%8C%E1%85%A6%E1%84%92%E1%85%A1%E1%86%A8-%E1%84%8B%E1%85%AC%E1%84%80%E1%85%AD-pdf",
+        "questionRepostStatus": "공식 PDF와 독립 대조하지 않은 외부 재게시 텍스트"
+      },
+      "verificationNote": "2027-01-02 공개 재게시의 문제 구조·함수·배점과 기존 요약을 다시 대조. 공식 PDF 원본 동일성 및 해설 타당성 검증은 별개."
     },
     {
       "id": "econ-exam-2026-q2",
@@ -41648,6 +41656,10 @@
         {
           "label": "공식 문제지 게시 목록(원본 PDF의 공식 배포처)",
           "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do"
+        },
+        {
+          "label": "2026년 외교관 경제학 문제지 공개 재게시(비공식, 공식 원본 대조 필요)",
+          "url": "https://www.scribd.com/document/1106481095/%E1%84%80%E1%85%A7%E1%86%BC%E1%84%8C%E1%85%A6%E1%84%92%E1%85%A1%E1%86%A8-%E1%84%8B%E1%85%AC%E1%84%80%E1%85%AD-pdf"
         }
       ],
       "title": "화폐주조차익·인플레이션 조세",
@@ -41660,17 +41672,17 @@
       "verificationStatus": "첨부 원본 문제지 대문항·배점 대조 완료. 기존 수험용 해설·목차는 공식 채점기준 아님.",
       "examParts": [
         {
-          "task": "소문항 1: 원본 PDF 확인 필요",
+          "task": "실질화폐수요 M/P=0.4Y−1000i, Y=500, r=0.02에서 화폐주조차익 극대 인플레이션과 수입 (15점)",
           "outline": [],
           "points": 15
         },
         {
-          "task": "소문항 2: 원본 PDF 확인 필요",
+          "task": "실질소득·실질이자율과 화폐주조차익의 관계 및 인플레이션 조세의 의미 (15점)",
           "outline": [],
           "points": 15
         }
       ],
-      "questionText": "원본 문항: 사용자 첨부 2026년 경제학 문제지, 제2문. 핵심 주제: 화폐주조차익·인플레이션 조세. 전문·수식·도표는 원본 PDF에서 확인할 것.",
+      "questionText": "1) [15점] 실질화폐수요 M/P=0.4Y−1000i, Y=500, r=0.02에서 화폐주조차익 극대 인플레이션과 수입 (15점)\n2) [15점] 실질소득·실질이자율과 화폐주조차익의 관계 및 인플레이션 조세의 의미 (15점)",
       "summary": "[원본 확인] 2026년 경제학 제2문, 총 30점. 소문항: 15+15점. 주요 논점: 화폐주조차익·인플레이션 조세.",
       "keywords": [
         "화폐주조차익",
@@ -41920,7 +41932,7 @@
           "revisionStatus": "기출 원문의 함수·일계조건·비교정태와 그래프 설명을 포함한 독립 장문해설",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -41936,7 +41948,7 @@
               "sourceLinks": 1
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 채용시스템의 해당 문제지 PDF와 대조하여 재게시 텍스트의 정확성 확인"
           }
         },
         {
@@ -42066,7 +42078,7 @@
           ],
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -42082,7 +42094,7 @@
               "sourceLinks": 1
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 채용시스템의 해당 문제지 PDF와 대조하여 재게시 텍스트의 정확성 확인"
           }
         }
       ],
@@ -42091,11 +42103,11 @@
         "kind": "automated_completeness_and_consistency_only",
         "assessedAt": "2027-01-02",
         "partCount": 2,
-        "unresolvedQuestionTextCount": 2,
+        "unresolvedQuestionTextCount": 0,
         "parts": [
           {
             "part": 1,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -42104,7 +42116,7 @@
           },
           {
             "part": 2,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -42112,8 +42124,11 @@
             "primarySourceContentChecked": false
           }
         ],
-        "substantiveVerificationCompleted": false
-      }
+        "substantiveVerificationCompleted": false,
+        "questionRepostSource": "https://www.scribd.com/document/1106481095/%E1%84%80%E1%85%A7%E1%86%BC%E1%84%8C%E1%85%A6%E1%84%92%E1%85%A1%E1%86%A8-%E1%84%8B%E1%85%AC%E1%84%80%E1%85%AD-pdf",
+        "questionRepostStatus": "공식 PDF와 독립 대조하지 않은 외부 재게시 텍스트"
+      },
+      "verificationNote": "2027-01-02 공개 재게시의 문제 구조·함수·배점과 기존 요약을 다시 대조. 공식 PDF 원본 동일성 및 해설 타당성 검증은 별개."
     },
     {
       "id": "econ-exam-2026-q3",
@@ -42127,6 +42142,10 @@
         {
           "label": "공식 문제지 게시 목록(원본 PDF의 공식 배포처)",
           "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do"
+        },
+        {
+          "label": "2026년 외교관 경제학 문제지 공개 재게시(비공식, 공식 원본 대조 필요)",
+          "url": "https://www.scribd.com/document/1106481095/%E1%84%80%E1%85%A7%E1%86%BC%E1%84%8C%E1%85%A6%E1%84%92%E1%85%A1%E1%86%A8-%E1%84%8B%E1%85%AC%E1%84%80%E1%85%AD-pdf"
         }
       ],
       "title": "소국 공개시장매입·포트폴리오 밸런스 환율모형",
@@ -42139,17 +42158,17 @@
       "verificationStatus": "첨부 원본 문제지 대문항·배점 대조 완료. 기존 수험용 해설·목차는 공식 채점기준 아님.",
       "examParts": [
         {
-          "task": "소문항 1: 원본 PDF 확인 필요",
+          "task": "소국 중앙은행의 국내채권 공개시장매입에 따른 단기 포트폴리오 밸런스 조정·환율 변화 (외국인의 국내자산 미보유, 국내투자자 3자산 보유, 외채는 누적 경상수지 흑자) (15점)",
           "outline": [],
           "points": 15
         },
         {
-          "task": "소문항 2: 원본 PDF 확인 필요",
+          "task": "같은 정책에 대한 신축가격 환율결정모형의 예측을 포트폴리오 밸런스 모형과 비교 (15점)",
           "outline": [],
           "points": 15
         }
       ],
-      "questionText": "원본 문항: 사용자 첨부 2026년 경제학 문제지, 제3문. 핵심 주제: 소국 공개시장매입·포트폴리오 밸런스 환율모형. 전문·수식·도표는 원본 PDF에서 확인할 것.",
+      "questionText": "1) [15점] 소국 중앙은행의 국내채권 공개시장매입에 따른 단기 포트폴리오 밸런스 조정·환율 변화 (외국인의 국내자산 미보유, 국내투자자 3자산 보유, 외채는 누적 경상수지 흑자) (15점)\n2) [15점] 같은 정책에 대한 신축가격 환율결정모형의 예측을 포트폴리오 밸런스 모형과 비교 (15점)",
       "summary": "[원본 확인] 2026년 경제학 제3문, 총 30점. 소문항: 15+15점. 주요 논점: 소국 공개시장매입·포트폴리오 밸런스 환율모형.",
       "keywords": [
         "소국 공개시장매입",
@@ -42280,7 +42299,7 @@
           "revisionStatus": "기출 원문의 함수·일계조건·비교정태와 그래프 설명을 포함한 독립 장문해설",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -42296,7 +42315,7 @@
               "sourceLinks": 1
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 채용시스템의 해당 문제지 PDF와 대조하여 재게시 텍스트의 정확성 확인"
           }
         },
         {
@@ -42376,7 +42395,7 @@
           ],
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -42392,7 +42411,7 @@
               "sourceLinks": 1
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 채용시스템의 해당 문제지 PDF와 대조하여 재게시 텍스트의 정확성 확인"
           }
         }
       ],
@@ -42401,11 +42420,11 @@
         "kind": "automated_completeness_and_consistency_only",
         "assessedAt": "2027-01-02",
         "partCount": 2,
-        "unresolvedQuestionTextCount": 2,
+        "unresolvedQuestionTextCount": 0,
         "parts": [
           {
             "part": 1,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -42414,7 +42433,7 @@
           },
           {
             "part": 2,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -42422,8 +42441,11 @@
             "primarySourceContentChecked": false
           }
         ],
-        "substantiveVerificationCompleted": false
-      }
+        "substantiveVerificationCompleted": false,
+        "questionRepostSource": "https://www.scribd.com/document/1106481095/%E1%84%80%E1%85%A7%E1%86%BC%E1%84%8C%E1%85%A6%E1%84%92%E1%85%A1%E1%86%A8-%E1%84%8B%E1%85%AC%E1%84%80%E1%85%AD-pdf",
+        "questionRepostStatus": "공식 PDF와 독립 대조하지 않은 외부 재게시 텍스트"
+      },
+      "verificationNote": "2027-01-02 공개 재게시의 문제 구조·함수·배점과 기존 요약을 다시 대조. 공식 PDF 원본 동일성 및 해설 타당성 검증은 별개."
     },
     {
       "id": "integrated-exam-2020-I",
@@ -52967,8 +52989,10 @@
     "description": "전체 소문항의 목차·본문·배점·원문확인필요 표시·근거링크·그래프 현황을 형식상 점검한 기록이다. 공식 기출 PDF 및 원전 대조나 내용의 학술적 정확성 검증이 아니므로 완성모범답안 인증으로 표시하지 않는다.",
     "reviewedAt": "2027-01-02",
     "subquestionsReviewedStructurally": 198,
-    "unresolvedOriginalQuestionTexts": 69,
+    "unresolvedOriginalQuestionTexts": 62,
     "officialPrimarySourceLinkNotPresent": 111,
-    "independentlyVerifiedOriginalTexts": 0
+    "independentlyVerifiedOriginalTexts": 0,
+    "repostedQuestionParaphrasesCrosschecked": 7,
+    "repostedQuestionSourceUnofficial": true
   }
 }
