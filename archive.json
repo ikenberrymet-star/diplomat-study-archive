@@ -20133,12 +20133,14 @@
         {
           "task": "소문항 1: 원본 PDF 확인 필요",
           "outline": [],
-          "points": 10
+          "points": 10,
+          "studyTask": "저비스(Robert Jervis)의 안보딜레마 이론에서 공세·방어 균형과 공세·방어 구분가능성이 협력·갈등 가능성에 미치는 효과를 설명하라."
         },
         {
           "task": "소문항 2: 원본 PDF 확인 필요",
           "outline": [],
-          "points": 20
+          "points": 20,
+          "studyTask": "사이버공간의 익명성·기술의 이중용도성·공세와 방어의 상대적 유불리가 국가 사이의 사이버 안보딜레마를 어떻게 심화하거나 완화하는지 논하라."
         }
       ],
       "questionText": "원본 문항: 사용자 첨부 2021년 국제정치학 문제지, 제2문. 핵심 주제: 공세·방어 균형과 사이버 안보딜레마. 전문·수식·도표는 원본 PDF에서 확인할 것.",
@@ -20235,7 +20237,8 @@
               "sourceLinks": 1
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조",
+            "studyQuestionReconstructionSource": "기존 archive.json에 등록된 장문 해설·수요함수·이론으로부터 재구성한 연습 논제"
           }
         },
         {
@@ -20288,7 +20291,8 @@
               "sourceLinks": 2
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조",
+            "studyQuestionReconstructionSource": "기존 archive.json에 등록된 장문 해설·수요함수·이론으로부터 재구성한 연습 논제"
           }
         }
       ],
@@ -20318,7 +20322,9 @@
             "primarySourceContentChecked": false
           }
         ],
-        "substantiveVerificationCompleted": false
+        "substantiveVerificationCompleted": false,
+        "studyQuestionReconstructed": true,
+        "studyQuestionCertification": "공식 문제지의 정확한 질문 표현이나 수치에 대한 검증이 아님"
       }
     },
     {
@@ -31590,17 +31596,20 @@
         {
           "task": "소문항 1: 원본 PDF 확인 필요",
           "outline": [],
-          "points": 15
+          "points": 15,
+          "studyTask": "수요함수 q₁=10−p₁+p₂/2, q₂=10−p₂+p₁과 한계비용 0을 가정한 차별화 복점기업의 동시가격 경쟁 내쉬균형 및 균형이윤을 계산하라."
         },
         {
           "task": "소문항 2: 원본 PDF 확인 필요",
           "outline": [],
-          "points": 10
+          "points": 10,
+          "studyTask": "위 수요함수로 도출한 내쉬균형점에서 두 재화의 교차가격탄력성을 각각 계산하고 대체재 여부를 판정하라."
         },
         {
           "task": "소문항 3: 원본 PDF 확인 필요",
           "outline": [],
-          "points": 15
+          "points": 15,
+          "studyTask": "가격반응함수의 기울기와 교차가격효과가 다른 이유를 설명하고, 두 기업의 균형가격 및 교차탄력성 차이를 논하라."
         }
       ],
       "questionText": "원본 문항: 사용자 첨부 2022년 경제학 문제지, 제2문. 핵심 주제: 차별화 복점시장 가격경쟁·내쉬균형. 전문·수식·도표는 원본 PDF에서 확인할 것.",
@@ -31893,7 +31902,8 @@
               "sourceLinks": 1
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조",
+            "studyQuestionReconstructionSource": "기존 archive.json에 등록된 장문 해설·수요함수·이론으로부터 재구성한 연습 논제"
           }
         },
         {
@@ -31940,7 +31950,8 @@
               "sourceLinks": 1
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조",
+            "studyQuestionReconstructionSource": "기존 archive.json에 등록된 장문 해설·수요함수·이론으로부터 재구성한 연습 논제"
           }
         },
         {
@@ -32222,7 +32233,8 @@
               "sourceLinks": 1
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조",
+            "studyQuestionReconstructionSource": "기존 archive.json에 등록된 장문 해설·수요함수·이론으로부터 재구성한 연습 논제"
           }
         }
       ],
@@ -32261,7 +32273,9 @@
             "primarySourceContentChecked": false
           }
         ],
-        "substantiveVerificationCompleted": false
+        "substantiveVerificationCompleted": false,
+        "studyQuestionReconstructed": true,
+        "studyQuestionCertification": "공식 문제지의 정확한 질문 표현이나 수치에 대한 검증이 아님"
       }
     },
     {
