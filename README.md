@@ -10,7 +10,7 @@
 - **경제학 단원별 학습:** [economics-guide.html](https://ikenberrymet-star.github.io/diplomat-study-archive/economics-guide.html) — `economics-curriculum.json`의 미시 15개, 거시 6개, 국제경제 5개 학습 단원. 각 단원은 모형·전제, 풀이 순서, 일반적 이론의 함의, 흔한 오류, 관련 기출을 포함한다. 미시경제학의 주제분류는 이준구 『미시경제학』 제6판(문우사, 2014)의 공개 목차를 참조했고 이론 해설은 자체 작성했다.
 - **기출문제 원문·해설:** [exam-library.html](https://ikenberrymet-star.github.io/diplomat-study-archive/exam-library.html) — 연도·과목을 선택하면 그해 제1문~제3문의 소문항 요약 및 해설이 하나의 화면에 표시된다. 원문 PDF 확인 경로를 별도로 안내한다.
 
-**원문 PDF 현황:** 공식 PDF 바이너리는 아직 저장소에 게시되지 않았다. 따라서 실제 원문 PDF 뷰어를 작동하는 것처럼 가장하지 않는다. 확인 가능한 공식 기출 게시판과 공개된 PDF ZIP 게시물 링크를 표시하고, 현재 화면에 나타나는 질문은 `archive.json`의 **요약**임을 명시한다. 원본 PDF를 검증해 호스팅하고 파일별 URL이 확인된 경우에만 별도 PDF 프레임을 활성화할 수 있다.
+**원문 PDF 현황:** 공식 PDF 바이너리는 아직 저장소에 게시되지 않았다. 따라서 실제 원문 PDF 뷰어를 작동하는 것처럼 가장하지 않는다. 확인 가능한 공식 기출 게시판과 공개된 PDF ZIP 게시물 링크를 표시하고, 현재 화면에 나타나는 질문은 `archive.json`의 **요약**임을 명시한다. 원본 PDF를 검증해 호스팅하고 파일별 URL이 확인된 경우에만 자동 PDF 프레임을 활성화할 수 있다. 그 전에도 **사용자가 다운로드해 보유 중인 PDF를 `exam-library.html`에서 파일 선택으로 직접 열어 원문 바로 아래 해설을 읽을 수 있다. 이때 파일은 로컬 브라우저에서만 열리고 서버에 업로드되지 않는다.**
 
 배포 작업 `update_news.yml`은 과거 5개 파일만 복사하던 방식을 바꾸어 공개 HTML·CSS·JS·JSON 파일을 전부 GitHub Pages에 포함하도록 수정했다. `validate_study_portal.py`는 2020~2026년 경제학·국제법·국제정치학의 각 연도 제1~3문 등록과 이론·단원 링크를 검사한다.
 
