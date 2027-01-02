@@ -2042,7 +2042,23 @@
         article.append(list);
       }
       const content=el("div","verified-essay-prose");
-      (answer.paragraphs||[]).forEach(par=>appendExamScriptParagraph(content,par));
+      const paragraphs=Array.isArray(answer.paragraphs)?answer.paragraphs:[];
+      const isRoman=par=>/^[ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ]+\\.\\s+/.test(String(par));
+      const firstSection=paragraphs.findIndex(isRoman);
+      const sectionCount=paragraphs.filter(isRoman).length;
+      // An introductory recap followed by multiple Roman-numbered sections is
+      // editorial duplication, not extra examinable argument. Preserve it in a fold.
+      if(firstSection>0 && sectionCount>=2){
+        const recap=el("details","exam-script-recap");
+        recap.append(el("summary","","핵심 요약 보기 (상세 답안과 중복되는 부분)"));
+        const recapBody=el("div","exam-script-recap-body");
+        paragraphs.slice(0,firstSection).forEach(par=>appendExamScriptParagraph(recapBody,par));
+        recap.append(recapBody);
+        article.append(recap);
+        paragraphs.slice(firstSection).forEach(par=>appendExamScriptParagraph(content,par));
+      }else{
+        paragraphs.forEach(par=>appendExamScriptParagraph(content,par));
+      }
       article.append(content);
       if(Array.isArray(answer.graphs))answer.graphs.forEach(graph=>appendExamGraph(article,graph));
       if(answer.notes)article.append(el("p","answer-guide-caution",answer.notes));
