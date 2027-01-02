@@ -21017,6 +21017,10 @@
         {
           "label": "공식 문제지 게시 목록(원본 PDF의 공식 배포처)",
           "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do"
+        },
+        {
+          "label": "다른 직렬 동일 주제 문제 참고(외교관 직렬 원문은 별도 대조)",
+          "url": "https://renew.primeedunet.com/asset/images/event/diplomatic/diplomatic_page_230111_2/diplomatic_page_230111_pdf_3-f46fa216040fa9772dcef54e72b991c6.pdf"
         }
       ],
       "title": "유럽협조체제와 1871년 독일통일 이후 100년의 평화",
@@ -21029,17 +21033,17 @@
       "verificationStatus": "첨부 원본 문제지 대문항·배점 대조 완료. 기존 수험용 해설·목차는 공식 채점기준 아님.",
       "examParts": [
         {
-          "task": "소문항 1: 원본 PDF 확인 필요",
+          "task": "나폴레옹 전쟁 이후 성립한 유럽협조체제의 지정학적 의미와 강대국 협력·외교방식을 통한 평화 유지의 의의 분석 (10점; 다른 직렬에서 5점으로 출제된 동일 주제 대조)",
           "outline": [],
           "points": 10
         },
         {
-          "task": "소문항 2: 원본 PDF 확인 필요",
+          "task": "1871년 독일통일 이후 약 40년간 유럽 대전쟁이 회피된 이유를 국제체제·국가·개인 분석수준으로 설명 (20점; 다른 직렬에서 10점으로 출제된 동일 주제 대조)",
           "outline": [],
           "points": 20
         }
       ],
-      "questionText": "원본 문항: 사용자 첨부 2022년 국제정치학 문제지, 제3문. 핵심 주제: 유럽협조체제와 1871년 독일통일 이후 100년의 평화. 전문·수식·도표는 원본 PDF에서 확인할 것.",
+      "questionText": "1) [10점] 나폴레옹 전쟁 이후 성립한 유럽협조체제의 지정학적 의미와 강대국 협력·외교방식을 통한 평화 유지의 의의 분석 (10점; 다른 직렬에서 5점으로 출제된 동일 주제 대조)\n2) [20점] 1871년 독일통일 이후 약 40년간 유럽 대전쟁이 회피된 이유를 국제체제·국가·개인 분석수준으로 설명 (20점; 다른 직렬에서 10점으로 출제된 동일 주제 대조)",
       "summary": "[원본 확인] 2022년 국제정치학 제3문, 총 30점. 소문항: 10+20점. 주요 논점: 유럽협조체제와 1871년 독일통일 이후 100년의 평화.",
       "keywords": [
         "유럽협조체제와 1871년 독일통일 이후 100년의 평화"
@@ -21118,7 +21122,7 @@
           "revisionStatus": "2022 정치학 원전·역사·동맹론·국제정치경제 근거 보강",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "topic_crosschecked_with_other_exam_track_official_points_unverified",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -21134,7 +21138,7 @@
               "sourceLinks": 1
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "외교관후보자 공식 원문과 배점 직접 확인"
           }
         },
         {
@@ -21173,7 +21177,7 @@
           "revisionStatus": "2022 정치학 원전·역사·동맹론·국제정치경제 근거 보강",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "topic_crosschecked_with_other_exam_track_official_points_unverified",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -21189,7 +21193,7 @@
               "sourceLinks": 2
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "외교관후보자 공식 원문과 배점 직접 확인"
           }
         }
       ],
@@ -21197,11 +21201,11 @@
         "kind": "automated_completeness_and_consistency_only",
         "assessedAt": "2027-01-02",
         "partCount": 2,
-        "unresolvedQuestionTextCount": 2,
+        "unresolvedQuestionTextCount": 0,
         "parts": [
           {
             "part": 1,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "topic_crosschecked_with_other_exam_track_official_points_unverified",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -21210,7 +21214,7 @@
           },
           {
             "part": 2,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "topic_crosschecked_with_other_exam_track_official_points_unverified",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -21218,7 +21222,9 @@
             "primarySourceContentChecked": false
           }
         ],
-        "substantiveVerificationCompleted": false
+        "substantiveVerificationCompleted": false,
+        "questionRepostSource": "https://renew.primeedunet.com/asset/images/event/diplomatic/diplomatic_page_230111_2/diplomatic_page_230111_pdf_3-f46fa216040fa9772dcef54e72b991c6.pdf",
+        "questionRepostStatus": "다른 직렬의 동일 주제·다른 배점 출제자료에 근거한 학습용 요약, 외교관 직렬 문제 원문 직접 검증 미완료"
       }
     },
     {
@@ -21748,6 +21754,10 @@
         {
           "label": "공식 문제지 게시 목록(원본 PDF의 공식 배포처)",
           "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do"
+        },
+        {
+          "label": "다른 직렬 동일 주제 문제 참고(외교관 직렬 원문은 별도 대조)",
+          "url": "https://gosiwiki.com/essays/2024-5%EA%B8%89%ED%96%89%EC%A0%95-%EA%B5%AD%EC%A0%9C%EC%A0%95%EC%B9%98%ED%95%99/3/"
         }
       ],
       "title": "1815~1914 세력균형 변천과 유럽협조체제형 협력",
@@ -21760,17 +21770,17 @@
       "verificationStatus": "첨부 원본 문제지 대문항·배점 대조 완료. 기존 수험용 해설·목차는 공식 채점기준 아님.",
       "examParts": [
         {
-          "task": "소문항 1: 원본 PDF 확인 필요",
+          "task": "1815년 빈 체제부터 1914년 제1차 세계대전까지 유럽 세력균형의 성격과 변화를 설명 (14점; 동일 주제의 다른 직렬에서 7점 출제)",
           "outline": [],
           "points": 14
         },
         {
-          "task": "소문항 2: 원본 PDF 확인 필요",
+          "task": "제1차 세계대전 이후 유럽협조체제처럼 강대국 간 협력을 재현하려는 시도 두 가지를 들고 해당 시도들의 동기·한계를 설명 (16점; 동일 주제의 다른 직렬에서 8점 출제)",
           "outline": [],
           "points": 16
         }
       ],
-      "questionText": "원본 문항: 사용자 첨부 2024년 국제정치학 문제지, 제3문. 핵심 주제: 1815~1914 세력균형 변천과 유럽협조체제형 협력. 전문·수식·도표는 원본 PDF에서 확인할 것.",
+      "questionText": "1) [14점] 1815년 빈 체제부터 1914년 제1차 세계대전까지 유럽 세력균형의 성격과 변화를 설명 (14점; 동일 주제의 다른 직렬에서 7점 출제)\n2) [16점] 제1차 세계대전 이후 유럽협조체제처럼 강대국 간 협력을 재현하려는 시도 두 가지를 들고 해당 시도들의 동기·한계를 설명 (16점; 동일 주제의 다른 직렬에서 8점 출제)",
       "summary": "[원본 확인] 2024년 국제정치학 제3문, 총 30점. 소문항: 14+16점. 주요 논점: 1815~1914 세력균형 변천과 유럽협조체제형 협력.",
       "keywords": [
         "1815~1914 세력균형 변천과 유럽협조체제형 협력"
@@ -21852,7 +21862,7 @@
           "revisionStatus": "국제정치학 핵심 원전·이론의 구조와 구체 역사사실·정책적 반론으로 확장",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "topic_crosschecked_with_other_exam_track_official_points_unverified",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -21868,7 +21878,7 @@
               "sourceLinks": 2
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "외교관후보자 공식 원문과 배점 직접 확인"
           }
         },
         {
@@ -21906,7 +21916,7 @@
           "revisionStatus": "국제정치학 핵심 원전·이론의 구조와 구체 역사사실·정책적 반론으로 확장",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "topic_crosschecked_with_other_exam_track_official_points_unverified",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -21922,7 +21932,7 @@
               "sourceLinks": 2
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "외교관후보자 공식 원문과 배점 직접 확인"
           }
         }
       ],
@@ -21931,11 +21941,11 @@
         "kind": "automated_completeness_and_consistency_only",
         "assessedAt": "2027-01-02",
         "partCount": 2,
-        "unresolvedQuestionTextCount": 2,
+        "unresolvedQuestionTextCount": 0,
         "parts": [
           {
             "part": 1,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "topic_crosschecked_with_other_exam_track_official_points_unverified",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -21944,7 +21954,7 @@
           },
           {
             "part": 2,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "topic_crosschecked_with_other_exam_track_official_points_unverified",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -21952,7 +21962,9 @@
             "primarySourceContentChecked": false
           }
         ],
-        "substantiveVerificationCompleted": false
+        "substantiveVerificationCompleted": false,
+        "questionRepostSource": "https://gosiwiki.com/essays/2024-5%EA%B8%89%ED%96%89%EC%A0%95-%EA%B5%AD%EC%A0%9C%EC%A0%95%EC%B9%98%ED%95%99/3/",
+        "questionRepostStatus": "다른 직렬의 동일 주제·다른 배점 출제자료에 근거한 학습용 요약, 외교관 직렬 문제 원문 직접 검증 미완료"
       }
     },
     {
@@ -23344,7 +23356,7 @@
         },
         {
           "label": "2022년도 국제법 기출문제 재수록 강의계획(비공식)",
-          "url": "https://www.scribd.com/document/1052121252/%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%8C%E1%85%AE-%E1%84%80%E1%85%AE%E1%86%A8%E1%84%8C%E1%85%A6%E1%84%87%E1%85%A5%E1%86%B8-%E1%84%91%E1%85%A1%E1%86%AB%E1%84%85%E1%85%A8%E1%84%90%E1%85%B3%E1%86%A8%E1%80%80%E1%85%A1-%E1%84%80%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A8%E1%84%92%E1%85%AC%E1%86%A8%E1%84%89%E1%85%A5"
+          "url": "https://www.scribd.com/document/1052121252"
         }
       ],
       "title": "소수민족 탄압과 유엔 안전보장이사회의 권한",
@@ -23607,7 +23619,7 @@
           }
         ],
         "substantiveVerificationCompleted": false,
-        "questionRepostSource": "https://www.scribd.com/document/1052121252/%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%8C%E1%85%AE-%E1%84%80%E1%85%AE%E1%86%A8%E1%84%8C%E1%85%A6%E1%84%87%E1%85%A5%E1%86%B8-%E1%84%91%E1%85%A1%E1%86%AB%E1%84%85%E1%85%A8%E1%84%90%E1%85%B3%E1%86%A8%E1%80%80%E1%85%A1-%E1%84%80%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A8%E1%84%92%E1%85%AC%E1%86%A8%E1%84%89%E1%85%A5",
+        "questionRepostSource": "https://www.scribd.com/document/1052121252",
         "questionRepostStatus": "2022 국제법 문항 강의자료 재수록 내용의 좌우 다단 편집을 판독해 요약함, 공식 PDF 직접 대조 아님"
       },
       "verificationNote": " 2027-01-02: 강의계획 자료에 재수록된 2022년 기출과 요지·배점 대조. 원 출제 PDF·판례·조항 원문 독립 검증은 별도."
@@ -23627,7 +23639,7 @@
         },
         {
           "label": "2022년도 국제법 기출문제 재수록 강의계획(비공식)",
-          "url": "https://www.scribd.com/document/1052121252/%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%8C%E1%85%AE-%E1%84%80%E1%85%AE%E1%86%A8%E1%84%8C%E1%85%A6%E1%84%87%E1%85%A5%E1%86%B8-%E1%84%91%E1%85%A1%E1%86%AB%E1%84%85%E1%85%A8%E1%84%90%E1%85%B3%E1%86%A8%E1%80%80%E1%85%A1-%E1%84%80%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A8%E1%84%92%E1%85%AC%E1%86%A8%E1%84%89%E1%85%A5"
+          "url": "https://www.scribd.com/document/1052121252"
         }
       ],
       "title": "외교관의 면제·불가침성과 수용국의 의무",
@@ -23895,7 +23907,7 @@
           }
         ],
         "substantiveVerificationCompleted": false,
-        "questionRepostSource": "https://www.scribd.com/document/1052121252/%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%8C%E1%85%AE-%E1%84%80%E1%85%AE%E1%86%A8%E1%84%8C%E1%85%A6%E1%84%87%E1%85%A5%E1%86%B8-%E1%84%91%E1%85%A1%E1%86%AB%E1%84%85%E1%85%A8%E1%84%90%E1%85%B3%E1%86%A8%E1%80%80%E1%85%A1-%E1%84%80%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A8%E1%84%92%E1%85%AC%E1%86%A8%E1%84%89%E1%85%A5",
+        "questionRepostSource": "https://www.scribd.com/document/1052121252",
         "questionRepostStatus": "2022 국제법 문항 강의자료 재수록 내용의 좌우 다단 편집을 판독해 요약함, 공식 PDF 직접 대조 아님"
       },
       "verificationNote": " 2027-01-02: 강의계획 자료에 재수록된 2022년 기출과 요지·배점 대조. 원 출제 PDF·판례·조항 원문 독립 검증은 별도."
@@ -23915,7 +23927,7 @@
         },
         {
           "label": "2022년도 국제법 기출문제 재수록 강의계획(비공식)",
-          "url": "https://www.scribd.com/document/1052121252/%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%8C%E1%85%AE-%E1%84%80%E1%85%AE%E1%86%A8%E1%84%8C%E1%85%A6%E1%84%87%E1%85%A5%E1%86%B8-%E1%84%91%E1%85%A1%E1%86%AB%E1%84%85%E1%85%A8%E1%84%90%E1%85%B3%E1%86%A8%E1%80%80%E1%85%A1-%E1%84%80%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A8%E1%84%92%E1%85%AC%E1%86%A8%E1%84%89%E1%85%A5"
+          "url": "https://www.scribd.com/document/1052121252"
         }
       ],
       "title": "대기환경조약 체결 권한과 국가책임",
@@ -24115,7 +24127,7 @@
           }
         ],
         "substantiveVerificationCompleted": false,
-        "questionRepostSource": "https://www.scribd.com/document/1052121252/%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%8C%E1%85%AE-%E1%84%80%E1%85%AE%E1%86%A8%E1%84%8C%E1%85%A6%E1%84%87%E1%85%A5%E1%86%B8-%E1%84%91%E1%85%A1%E1%86%AB%E1%84%85%E1%85%A8%E1%84%90%E1%85%B3%E1%86%A8%E1%80%80%E1%85%A1-%E1%84%80%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A8%E1%84%92%E1%85%AC%E1%86%A8%E1%84%89%E1%85%A5",
+        "questionRepostSource": "https://www.scribd.com/document/1052121252",
         "questionRepostStatus": "2022 국제법 문항 강의자료 재수록 내용의 좌우 다단 편집을 판독해 요약함, 공식 PDF 직접 대조 아님"
       },
       "verificationNote": " 2027-01-02: 강의계획 자료에 재수록된 2022년 기출과 요지·배점 대조. 원 출제 PDF·판례·조항 원문 독립 검증은 별도."
@@ -53147,7 +53159,7 @@
     "description": "전체 소문항의 목차·본문·배점·원문확인필요 표시·근거링크·그래프 현황을 형식상 점검한 기록이다. 공식 기출 PDF 및 원전 대조나 내용의 학술적 정확성 검증이 아니므로 완성모범답안 인증으로 표시하지 않는다.",
     "reviewedAt": "2027-01-02",
     "subquestionsReviewedStructurally": 198,
-    "unresolvedOriginalQuestionTexts": 11,
+    "unresolvedOriginalQuestionTexts": 7,
     "officialPrimarySourceLinkNotPresent": 111,
     "independentlyVerifiedOriginalTexts": 0,
     "repostedQuestionParaphrasesCrosschecked": 23,
