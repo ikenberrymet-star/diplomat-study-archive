@@ -31,6 +31,11 @@ main{max-width:1220px;margin:0 auto;padding:35px 22px 90px}.eyebrow{font-size:.7
 const $=id=>document.getElementById(id), E=(tag,cls,content)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(content!==undefined)n.textContent=String(content);return n};
 const text=(val)=>String(val??"");
 const ROOT="https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do";
+const PDF_SOURCE_POSTS={
+  2026:{label:"2026 외교관 2차 문제지 공개 게시물 (ZIP 첨부, 비공식 재게시)",url:"https://cpla.lawschool.co.kr/nlawschool/board/infomation/view.asp?bbsCode=300&field=5&keyfield=&keyword=&mnNum=5&mock_type=&num=118276&pageNo=1&s_flag=&s_mid_code=&subMnNum=1"},
+  2025:{label:"2025 외교관 2차 문제지 PDF ZIP 공개 게시물 (비공식 재게시)",url:"https://renew.primeedunet.com/diplomatic/examInfo/getBoardDetail?pageNum=1&searchText=&searchType=&seq=50365&tab=prev_exam"},
+  2024:{label:"2024 외교관 2차 문제지 PDF ZIP 공개 게시물 (비공식 재게시)",url:"https://renew.primeedunet.com/diplomatic/examInfo/getBoardDetail?pageNum=1&searchText=&searchType=&seq=50364&tab=prev_exam"}
+};
 let exams=[];
 function addLink(parent,url,label){if(!/^https:\/\//.test(url||""))return;const a=E("a","",label);a.href=url;a.rel="noopener noreferrer";a.target="_blank";parent.append(a)}
 function rich(parent,str){text(str).split(/(\*\*[^*]+\*\*)/g).forEach(x=>{if(x.startsWith("**")&&x.endsWith("**")&&x.length>4)parent.append(E("strong","",x.slice(2,-2)));else parent.append(document.createTextNode(x))})}
@@ -66,7 +71,7 @@ function render(){
  const wrapper=E("article","paper");const head=E("header","year-head");head.append(E("span","question-meta",sub+" / "+year+"년"),E("h2","",year+"년 "+sub+" 기출문제"),E("p","",items.length+"개 대문항 · "+items.reduce((sum,x)=>sum+(x.essaySolutions||[]).length,0)+"개 소문항 해설"));wrapper.append(head);
  const pdf=E("div","pdf-panel");pdf.append(E("h3","","문제지 PDF 확인"));const supplied=items.find(x=>x.pdfVerifiedUrl&&/^https:\/\//.test(x.pdfVerifiedUrl));
  if(supplied){pdf.append(E("p","","공식 파일 직접 링크가 확인된 문제지입니다."));addLink(pdf,supplied.pdfVerifiedUrl,"원문 PDF 새 창에서 열기");const iframe=E("iframe","pdf-frame");iframe.src=supplied.pdfVerifiedUrl;iframe.title=year+"년 "+sub+" 기출문제 원본 PDF";iframe.loading="lazy";pdf.append(iframe);}
- else{pdf.append(E("p","","현재 저장소에 공식 PDF 파일이 없습니다. 아래 문항은 요약으로서 원문을 대체하지 않습니다. 공식 기출 게시판에서 "+year+"년 "+sub+"를 검색해 문제지를 확인하세요."));addLink(pdf,ROOT,"공식 기출문제 게시판에서 원문 확인");}
+ else{pdf.append(E("p","","현재 저장소에 공식 PDF 파일이 없습니다. 아래 문항은 요약으로서 원문을 대체하지 않습니다. 공식 기출 게시판에서 "+year+"년 "+sub+"를 검색해 문제지를 확인하세요."));addLink(pdf,ROOT,"국가공무원 채용시스템 공식 기출문제 게시판");if(PDF_SOURCE_POSTS[year]){const x=PDF_SOURCE_POSTS[year];addLink(pdf,x.url,x.label);}}
  wrapper.append(pdf);
  items.forEach((item,i)=>{const section=E("section","question");section.id=item.id;section.append(E("p","question-meta",item.questionNumber+" · "+(item.totalPoints||"배점 미상")+"점"),E("h3","",item.title));const statement=E("div","statement");statement.append(E("h4","","문항 요구사항 · 등록된 문제 요약"));const ol=E("ol");(item.examParts||[]).forEach((p,k)=>ol.append(E("li","",String(k+1)+"번 ["+p.points+"점] "+text(p.task))));statement.append(ol);const notice=E("p","warning","원문과 다른 축약 표현일 수 있습니다. 첨부표·그래프·수치·사실관계는 반드시 원본 PDF에서 확인하세요.");statement.append(notice);section.append(statement);(item.essaySolutions||[]).forEach((a,k)=>answer(section,a,k));wrapper.append(section);const link=E("a","",item.questionNumber+" · "+item.title);link.href="#"+item.id;toc.append(link);});
  host.append(wrapper);$("count").textContent=items.length+"개 대문항 · "+items.reduce((n,x)=>n+(x.essaySolutions||[]).length,0)+"개 소문항";
