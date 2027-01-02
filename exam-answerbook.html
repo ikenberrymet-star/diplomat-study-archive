@@ -31,6 +31,23 @@
 @media(max-width:850px){.part .exam-script-numbered-body{font-size:15.5px;line-height:1.9}}
 @media print{.part .exam-script-numbered-body{font-size:10.5pt;line-height:1.7;margin-bottom:10pt}}
 
+
+.exam-evidence-review{
+  margin:14px 0 18px;
+  padding:0;
+  border:1px solid #cbdce9;
+  border-radius:8px;
+  background:#f7fbff;
+  font-size:13px;
+  line-height:1.75;
+  color:#314d66;
+}
+.exam-evidence-review summary{padding:10px 14px;cursor:pointer;font-weight:700}
+.exam-evidence-review ul{padding:0 19px 10px 33px;margin:0}
+.exam-evidence-review li{margin:4px 0}
+.exam-evidence-review p{margin:8px 15px 13px}
+@media print{.exam-evidence-review{display:none!important}}
+
 </style>
 </head><body>
 <header><div class="bar"><strong>외교관 기출 서술형 답안집</strong><a href="./index.html">학습 아카이브</a><a href="./exam-review.html">원문 검증 현황</a><span id="status" class="meta">불러오는 중…</span>
@@ -126,6 +143,20 @@
       article.append(p);
     }
     if(Array.isArray(a.graphs))for(const g of a.graphs)drawGraph(article,g);
+    if(a.sourceReview?.verifiedIssues?.length){
+      const refs=document.createElement("details");refs.className="exam-evidence-review";
+      refs.append(txt("summary","원전 확인 범위"));
+      const ul=document.createElement("ul");for(const issue of a.sourceReview.verifiedIssues)ul.append(txt("li",issue));
+      refs.append(ul);if(a.sourceReview.scopeLimit)refs.append(txt("p",a.sourceReview.scopeLimit));
+      article.append(refs);
+    }
+    if(a.calculationAudit?.verifiedIdentity){
+      const refs=document.createElement("details");refs.className="exam-evidence-review";
+      refs.append(txt("summary","계산 검산 범위"));
+      refs.append(txt("p",a.calculationAudit.derived||a.calculationAudit.solution||"모형 항등식 검산"));
+      if(a.calculationAudit.limitation)refs.append(txt("p","한계: "+a.calculationAudit.limitation));
+      article.append(refs);
+    }
     if(a.notes)article.append(txt("p","유의: "+a.notes,"small"));
     if(showSources&&Array.isArray(a.sources)&&a.sources.length){const ds=document.createElement("details");ds.className="sources";ds.append(txt("summary","문항 관련 근거·원전 링크 ("+a.sources.length+"개)"));const ul=document.createElement("ul");for(const source of a.sources){const li=document.createElement("li");appendLink(li,String(source.url||""),source.label||source.url);ul.append(li)}ds.append(ul);article.append(ds);}
     section.append(article);
