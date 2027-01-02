@@ -23,6 +23,12 @@ on:
       - main
     paths:
       - 'index.html'
+      - '*.html'
+      - '*.css'
+      - '*.js'
+      - '*.json'
+      - 'scripts/validate_study_portal.py'
+      - '.github/workflows/validate_archive.yml'
       - 'style.css'
       - 'app.js'
       - 'archive.json'
@@ -127,8 +133,14 @@ jobs:
           set -euo pipefail
           python -m py_compile crawler.py
           python -m json.tool archive.json > /dev/null
+          python -m json.tool economics-curriculum.json > /dev/null
           python -m json.tool news.json > /dev/null
+          python scripts/validate_archive.py
+          python scripts/validate_study_portal.py
           node --check app.js
+          for script in /tmp/check_exam-library.js /tmp/check_theory-map.js /tmp/check_economics-guide.js; do
+            node --check "$script"
+          done
 
       - name: Package website files
         if: steps.mode.outputs.publish == 'true'
@@ -138,11 +150,17 @@ jobs:
 
           mkdir -p _site
 
-          for file in index.html style.css app.js archive.json news.json; do
+          for file in index.html style.css app.js archive.json news.json exam-library.html theory-map.html economics-guide.html economics-curriculum.json; do
             if [[ ! -f "$file" ]]; then
               echo "Missing required file: $file" >&2
               exit 1
             fi
+          done
+
+          # Include the existing reference essays, printable answerbook,
+          # and all new learning screens. Do not package private workflow files.
+          for file in ./*.html ./*.css ./*.js ./*.json; do
+            [[ -f "$file" ]] || continue
             cp "$file" _site/
           done
 
