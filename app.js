@@ -528,6 +528,7 @@
       answerGuide:isRecord(item.answerGuide)?item.answerGuide:null,
       examGuidance:isRecord(item.examGuidance)?item.examGuidance:null,
       examParts:Array.isArray(item.examParts)?item.examParts.filter(isRecord):[],
+      examQualityAssessment:isRecord(item.examQualityAssessment)?item.examQualityAssessment:null,
       sampleAnswers:Array.isArray(item.sampleAnswers)?item.sampleAnswers.filter(isRecord):[],
       essaySolutions:Array.isArray(item.essaySolutions)?item.essaySolutions.filter(isRecord):[]
     };
