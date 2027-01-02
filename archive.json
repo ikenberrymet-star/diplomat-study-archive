@@ -31904,6 +31904,17 @@
             "reviewedAt": "2027-01-02",
             "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조",
             "studyQuestionReconstructionSource": "기존 archive.json에 등록된 장문 해설·수요함수·이론으로부터 재구성한 연습 논제"
+          },
+          "calculationAudit": {
+            "part": 1,
+            "assumptions": "q1=10-p1+p2/2, q2=10-p2+p1, C1=C2=0, prices simultaneously chosen",
+            "firstOrderConditions": "10-2p1+p2/2=0; 10-2p2+p1=0",
+            "solution": "p1=50/7, p2=60/7, q1=50/7, q2=60/7, pi1=2500/49, pi2=3600/49",
+            "secondOrderConditions": "d2pi1/dp1^2=d2pi2/dp2^2=-2<0",
+            "verifiedMathematicalIdentity": true,
+            "status": "arithmetic_and_first_order_conditions_checked_against_archived_assumptions_only",
+            "originalExamDemandFunctionsIndependentlyVerified": false,
+            "reviewedAt": "2027-01-02"
           }
         },
         {
@@ -31952,6 +31963,15 @@
             "reviewedAt": "2027-01-02",
             "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조",
             "studyQuestionReconstructionSource": "기존 archive.json에 등록된 장문 해설·수요함수·이론으로부터 재구성한 연습 논제"
+          },
+          "calculationAudit": {
+            "part": 2,
+            "assumptions": "evaluate point cross-price elasticities at the solved price Nash equilibrium",
+            "solution": "epsilon12=(1/2)*(p2/q1)=3/5; epsilon21=1*(p1/q2)=5/6",
+            "verifiedMathematicalIdentity": true,
+            "status": "arithmetic_and_first_order_conditions_checked_against_archived_assumptions_only",
+            "originalExamDemandFunctionsIndependentlyVerified": false,
+            "reviewedAt": "2027-01-02"
           }
         },
         {
@@ -32235,6 +32255,15 @@
             "reviewedAt": "2027-01-02",
             "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조",
             "studyQuestionReconstructionSource": "기존 archive.json에 등록된 장문 해설·수요함수·이론으로부터 재구성한 연습 논제"
+          },
+          "calculationAudit": {
+            "part": 3,
+            "assumptions": "same linear demand and zero cost; each reaction function is conditional on the other price",
+            "solution": "dp1/dp2=1/4; dp2/dp1=1/2; p2-p1=10/7; both goods are demand substitutes",
+            "verifiedMathematicalIdentity": true,
+            "status": "arithmetic_and_first_order_conditions_checked_against_archived_assumptions_only",
+            "originalExamDemandFunctionsIndependentlyVerified": false,
+            "reviewedAt": "2027-01-02"
           }
         }
       ],
