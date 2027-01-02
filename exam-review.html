@@ -24,7 +24,7 @@
    (ex.examParts||[]).forEach((q,i)=>{
      const s=(ex.essaySolutions||[])[i]||{};
      const task=String(q.task||"");
-     list.push({subject:ex.subject,year:ex.year,id:ex.id,title:ex.title,part:i+1,task,points:Number(q.points)||0,solutionPoints:Number(s.points)||0,unresolved:/원본 PDF|원문 확인 필요|미확인|확인 필요/.test(task),length:(s.paragraphs||[]).join("").length,graphs:(s.graphs||[]).length,hasSolution:Array.isArray(s.paragraphs)&&s.paragraphs.length>0});
+     list.push({subject:ex.subject,year:ex.year,id:ex.id,title:ex.title,part:i+1,task,studyTask:String(q.studyTask||""),points:Number(q.points)||0,solutionPoints:Number(s.points)||0,unresolved:/원본 PDF|원문 확인 필요|미확인|확인 필요/.test(task),length:(s.paragraphs||[]).join("").length,graphs:(s.graphs||[]).length,hasSolution:Array.isArray(s.paragraphs)&&s.paragraphs.length>0});
    });
  }
  const sub=[...new Set(list.map(x=>x.subject))].sort(),years=[...new Set(list.map(x=>x.year))].sort((a,b)=>b-a);
@@ -40,7 +40,7 @@
   [[ "표시 소문항",shown.length ],["원문 확인 필요",unresolved],["해설 미등록",without],["배점 불일치",mismatch]].forEach(([k,v])=>{const div=document.createElement("div");div.className="stat";const name=document.createElement("span");name.textContent=k;const val=document.createElement("strong");val.textContent=v;div.append(name,val);$("stats").append(div)});
   $("count").textContent="등록 전체 "+exams.length+"개 대문항 / "+list.length+"개 소문항 중 "+shown.length+"개 표시";
   const frag=document.createDocumentFragment();
-  for(const x of shown){const tr=document.createElement("tr");td(tr,x.subject+" / "+x.year);const name=td(tr,x.title);const small=document.createElement("small");small.textContent=x.id;name.append(small);td(tr,x.part+"번: "+x.task);td(tr,x.points+"점");const status=td(tr,x.unresolved?"원문 확인 필요":"질문 요약 등록");status.className=x.unresolved?"warn":"ok";td(tr,x.length.toLocaleString());td(tr,x.graphs?"있음 ("+x.graphs+")":"없음");frag.append(tr);}
+  for(const x of shown){const tr=document.createElement("tr");td(tr,x.subject+" / "+x.year);const name=td(tr,x.title);const small=document.createElement("small");small.textContent=x.id;name.append(small);td(tr,x.part+"번: "+(x.task||"")+(x.studyTask?" / 학습용 연습 논제: "+x.studyTask:""));td(tr,x.points+"점");const status=td(tr,x.unresolved?"원문 확인 필요":"질문 요약 등록");status.className=x.unresolved?"warn":"ok";td(tr,x.length.toLocaleString());td(tr,x.graphs?"있음 ("+x.graphs+")":"없음");frag.append(tr);}
   $("rows").replaceChildren(frag);
  }
  $("subject").onchange=draw;$("year").onchange=draw;$("status").onchange=draw;$("word").oninput=draw;
