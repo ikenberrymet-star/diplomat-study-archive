@@ -2043,7 +2043,7 @@
       }
       const content=el("div","verified-essay-prose");
       const paragraphs=Array.isArray(answer.paragraphs)?answer.paragraphs:[];
-      const isRoman=par=>/^[ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ]+\\.\\s+/.test(String(par));
+      const isRoman=par=>/^[ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ]+\.\s+/.test(String(par));
       const firstSection=paragraphs.findIndex(isRoman);
       const sectionCount=paragraphs.filter(isRoman).length;
       // An introductory recap followed by multiple Roman-numbered sections is
