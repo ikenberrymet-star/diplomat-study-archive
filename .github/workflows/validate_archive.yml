@@ -1,0 +1,43 @@
+name: Validate exam archive
+
+on:
+  push:
+    paths:
+      - "archive.json"
+      - "app.js"
+      - "exam-answerbook.html"
+      - "scripts/validate_archive.py"
+      - ".github/workflows/validate_archive.yml"
+  pull_request:
+    paths:
+      - "archive.json"
+      - "app.js"
+      - "exam-answerbook.html"
+      - "scripts/validate_archive.py"
+      - ".github/workflows/validate_archive.yml"
+
+jobs:
+  archive-quality:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Validate archive JSON and scores
+        run: python scripts/validate_archive.py
+      - name: Check frontend JavaScript syntax
+        run: node --check app.js
+      - name: Check answerbook inline JavaScript syntax
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          s = Path("exam-answerbook.html").read_text(encoding="utf-8")
+          m = re.search(r"<script>(.*?)</script>", s, re.S)
+          assert m, "Missing inline script"
+          Path("/tmp/answerbook.js").write_text(m.group(1), encoding="utf-8")
+          PY
+          node --check /tmp/answerbook.js
