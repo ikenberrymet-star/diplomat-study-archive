@@ -72,6 +72,6 @@
   $("status").textContent=filtered.length+"개 대문항 / "+parts+"개 소문항 표시 / 원문 미확인 "+alerts+"개";
  }
  for(const id of ["subject","year","onlyUnverified","showSources"])$(id).addEventListener("change",render);
- $("query").addEventListener("input",render);$("print").onclick=()=>window.print();render();
+ $("query").addEventListener("input",render);$("print").onclick=()=>{document.querySelectorAll("details.sources").forEach(x=>x.open=true);window.print();};render();
 })().catch(error=>{document.getElementById("answers").textContent="답안 데이터를 불러오지 못했습니다: "+error.message;});
 </script></body></html>
