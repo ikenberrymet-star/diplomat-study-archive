@@ -1969,7 +1969,7 @@
   function appendExamScriptParagraph(container, value){
     const raw=String(value??"").trim();
     if(!raw)return;
-    const matched=raw.match(/^([ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ]+\\.)\\s+(.{2,65}?)\\.\\s+([\\s\\S]+)$/u);
+    const matched=raw.match(/^([ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ]+\.)\s+(.{2,65}?)\.\s+([\s\S]+)$/u);
     let body=raw;
     if(matched){
       const section=el("h5","exam-script-section-heading",matched[1]+" "+matched[2]);
@@ -1977,7 +1977,7 @@
       body=matched[3];
     }
     const p=el("p",matched?"exam-script-section-body":"exam-script-paragraph");
-    const chunks=body.split(/(\\*\\*[^*]+\\*\\*)/g);
+    const chunks=body.split(/(\*\*[^*]+\*\*)/g);
     chunks.forEach(chunk=>{
       if(chunk.startsWith("**")&&chunk.endsWith("**")&&chunk.length>4){
         p.append(el("strong","",chunk.slice(2,-2)));
