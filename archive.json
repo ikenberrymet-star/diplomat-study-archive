@@ -26219,6 +26219,10 @@
         {
           "label": "공식 문제지 게시 목록(원본 PDF의 공식 배포처)",
           "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do"
+        },
+        {
+          "label": "2026년 5급·외교관 공통 국제법 문제지 공개 재게시(비공식)",
+          "url": "https://www.scribd.com/document/1092596364/%EA%B5%AD%EC%A0%9C%EB%B2%95-%EA%B3%B5%ED%86%B5-pdf"
         }
       ],
       "title": "자율무기 통제협정과 국가책임·조약 위반",
@@ -26231,17 +26235,17 @@
       "verificationStatus": "첨부 원본 문제지 대문항·배점 대조 완료. 기존 수험용 해설·목차는 공식 채점기준 아님.",
       "examParts": [
         {
-          "task": "소문항 1: 원본 PDF 확인 필요",
+          "task": "자율무기 생산·시험금지 협정의 위반 사실과 A·B 양국의 조약법 비엔나협약 가입을 전제로, A국이 취할 조약법상 대응방법·요건·근거 검토 (15점)",
           "outline": [],
           "points": 15
         },
         {
-          "task": "소문항 2: 원본 PDF 확인 필요",
+          "task": "ILC 국가책임규정 초안에 비추어 A국이 B국의 자율무기 통제협정 의무 이행을 유도할 수 있는 대응조치의 목적·요건·한계 검토 (20점)",
           "outline": [],
           "points": 20
         }
       ],
-      "questionText": "원본 문항: 사용자 첨부 2026년 국제법 문제지, 제1문. 핵심 주제: 자율무기 통제협정과 국가책임·조약 위반. 전문·수식·도표는 원본 PDF에서 확인할 것.",
+      "questionText": "1) [15점] 자율무기 생산·시험금지 협정의 위반 사실과 A·B 양국의 조약법 비엔나협약 가입을 전제로, A국이 취할 조약법상 대응방법·요건·근거 검토 (15점)\n2) [20점] ILC 국가책임규정 초안에 비추어 A국이 B국의 자율무기 통제협정 의무 이행을 유도할 수 있는 대응조치의 목적·요건·한계 검토 (20점)",
       "summary": "[원본 확인] 2026년 국제법 제1문, 총 35점. 소문항: 15+20점. 주요 논점: 자율무기 통제협정과 국가책임·조약 위반.",
       "keywords": [
         "자율무기 통제협정과 국가책임",
@@ -26327,7 +26331,7 @@
           "revisionStatus": "조문별 누적요건·기초법리와 사실포섭·반론을 배점별로 확장. 조약/ICJ 공식 원전 확인.",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_2026_same_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -26343,7 +26347,7 @@
               "sourceLinks": 2
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 시험문제 PDF와 2026년 동일 과목 재게시 자료의 완전성 대조"
           }
         },
         {
@@ -26383,7 +26387,7 @@
           "revisionStatus": "조문별 누적요건·기초법리와 사실포섭·반론을 배점별로 확장. 조약/ICJ 공식 원전 확인.",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_2026_same_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -26399,7 +26403,7 @@
               "sourceLinks": 2
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 시험문제 PDF와 2026년 동일 과목 재게시 자료의 완전성 대조"
           }
         }
       ],
@@ -26409,11 +26413,11 @@
         "kind": "automated_completeness_and_consistency_only",
         "assessedAt": "2027-01-02",
         "partCount": 2,
-        "unresolvedQuestionTextCount": 2,
+        "unresolvedQuestionTextCount": 0,
         "parts": [
           {
             "part": 1,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_2026_same_exam_repost",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -26422,7 +26426,7 @@
           },
           {
             "part": 2,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_2026_same_exam_repost",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -26430,8 +26434,11 @@
             "primarySourceContentChecked": false
           }
         ],
-        "substantiveVerificationCompleted": false
-      }
+        "substantiveVerificationCompleted": false,
+        "questionRepostSource": "https://www.scribd.com/document/1092596364/%EA%B5%AD%EC%A0%9C%EB%B2%95-%EA%B3%B5%ED%86%B5-pdf",
+        "questionRepostStatus": "2026 국가5급(행정)·외교관 공통 국제법 문제지 공개 재게시와 요약 대조, 공식 PDF 직접 확인은 미완료"
+      },
+      "verificationNote": " 2027-01-02: 해당 시험 공통 국제법 문항 재게시 내용과 질문 요약·배점 대조. 공식 1차 원본과 독립 검증은 별도."
     },
     {
       "id": "law-exam-2026-q2",
@@ -26445,6 +26452,10 @@
         {
           "label": "공식 문제지 게시 목록(원본 PDF의 공식 배포처)",
           "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do"
+        },
+        {
+          "label": "2026년 5급·외교관 공통 국제법 문제지 공개 재게시(비공식)",
+          "url": "https://www.scribd.com/document/1092596364/%EA%B5%AD%EC%A0%9C%EB%B2%95-%EA%B3%B5%ED%86%B5-pdf"
         }
       ],
       "title": "대사관 인질·외교관 보호와 국가책임",
@@ -26457,22 +26468,22 @@
       "verificationStatus": "첨부 원본 문제지 대문항·배점 대조 완료. 기존 수험용 해설·목차는 공식 채점기준 아님.",
       "examParts": [
         {
-          "task": "소문항 1: 원본 PDF 확인 필요",
+          "task": "민간 청년들이 B국 대사관을 점거·외교관을 인질로 삼고 A국이 방치·지지한 사안의 외교관계 비엔나협약 위반 설명 (15점)",
           "outline": [],
           "points": 15
         },
         {
-          "task": "소문항 2: 원본 PDF 확인 필요",
+          "task": "ICJ 잠정조치 명령(order)이 판결이 아니라는 이유로 법적 구속력이 없다는 A국 주장 평가 (10점)",
           "outline": [],
           "points": 10
         },
         {
-          "task": "소문항 3: 원본 PDF 확인 필요",
+          "task": "ICJ 본안판결 불이행에 대한 유엔 안전보장이사회의 이행 확보 조치에 필요한 유엔헌장상 절차·요건 분석 (10점)",
           "outline": [],
           "points": 10
         }
       ],
-      "questionText": "원본 문항: 사용자 첨부 2026년 국제법 문제지, 제2문. 핵심 주제: 대사관 인질·외교관 보호와 국가책임. 전문·수식·도표는 원본 PDF에서 확인할 것.",
+      "questionText": "1) [15점] 민간 청년들이 B국 대사관을 점거·외교관을 인질로 삼고 A국이 방치·지지한 사안의 외교관계 비엔나협약 위반 설명 (15점)\n2) [10점] ICJ 잠정조치 명령(order)이 판결이 아니라는 이유로 법적 구속력이 없다는 A국 주장 평가 (10점)\n3) [10점] ICJ 본안판결 불이행에 대한 유엔 안전보장이사회의 이행 확보 조치에 필요한 유엔헌장상 절차·요건 분석 (10점)",
       "summary": "[원본 확인] 2026년 국제법 제2문, 총 35점. 소문항: 15+10+10점. 주요 논점: 대사관 인질·외교관 보호와 국가책임.",
       "keywords": [
         "대사관 인질",
@@ -26566,7 +26577,7 @@
           "revisionStatus": "조문별 누적요건·기초법리와 사실포섭·반론을 배점별로 확장. 조약/ICJ 공식 원전 확인.",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_2026_same_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -26582,7 +26593,7 @@
               "sourceLinks": 4
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 시험문제 PDF와 2026년 동일 과목 재게시 자료의 완전성 대조"
           }
         },
         {
@@ -26627,7 +26638,7 @@
           "revisionStatus": "조문별 누적요건·기초법리와 사실포섭·반론을 배점별로 확장. 조약/ICJ 공식 원전 확인.",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_2026_same_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -26643,7 +26654,7 @@
               "sourceLinks": 4
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 시험문제 PDF와 2026년 동일 과목 재게시 자료의 완전성 대조"
           }
         },
         {
@@ -26688,7 +26699,7 @@
           "revisionStatus": "조문별 누적요건·기초법리와 사실포섭·반론을 배점별로 확장. 조약/ICJ 공식 원전 확인.",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_2026_same_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -26704,7 +26715,7 @@
               "sourceLinks": 4
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 시험문제 PDF와 2026년 동일 과목 재게시 자료의 완전성 대조"
           }
         }
       ],
@@ -26714,11 +26725,11 @@
         "kind": "automated_completeness_and_consistency_only",
         "assessedAt": "2027-01-02",
         "partCount": 3,
-        "unresolvedQuestionTextCount": 3,
+        "unresolvedQuestionTextCount": 0,
         "parts": [
           {
             "part": 1,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_2026_same_exam_repost",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -26727,7 +26738,7 @@
           },
           {
             "part": 2,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_2026_same_exam_repost",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -26736,7 +26747,7 @@
           },
           {
             "part": 3,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_2026_same_exam_repost",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -26744,8 +26755,11 @@
             "primarySourceContentChecked": false
           }
         ],
-        "substantiveVerificationCompleted": false
-      }
+        "substantiveVerificationCompleted": false,
+        "questionRepostSource": "https://www.scribd.com/document/1092596364/%EA%B5%AD%EC%A0%9C%EB%B2%95-%EA%B3%B5%ED%86%B5-pdf",
+        "questionRepostStatus": "2026 국가5급(행정)·외교관 공통 국제법 문제지 공개 재게시와 요약 대조, 공식 PDF 직접 확인은 미완료"
+      },
+      "verificationNote": " 2027-01-02: 해당 시험 공통 국제법 문항 재게시 내용과 질문 요약·배점 대조. 공식 1차 원본과 독립 검증은 별도."
     },
     {
       "id": "law-exam-2026-q3",
@@ -26759,6 +26773,10 @@
         {
           "label": "공식 문제지 게시 목록(원본 PDF의 공식 배포처)",
           "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do"
+        },
+        {
+          "label": "2026년 5급·외교관 공통 국제법 문제지 공개 재게시(비공식)",
+          "url": "https://www.scribd.com/document/1092596364/%EA%B5%AD%EC%A0%9C%EB%B2%95-%EA%B3%B5%ED%86%B5-pdf"
         }
       ],
       "title": "달 자원 채굴·우주조약·국제책임과 손해배상",
@@ -26771,17 +26789,17 @@
       "verificationStatus": "첨부 원본 문제지 대문항·배점 대조 완료. 기존 수험용 해설·목차는 공식 채점기준 아님.",
       "examParts": [
         {
-          "task": "소문항 1: 원본 PDF 확인 필요",
+          "task": "달에서 민간기업의 희토류 채굴과 A국의 배타적 관할권 주장, 민간활동의 국가 허가·지속적 감독과 국가책임을 외기권조약으로 판단 (15점)",
           "outline": [],
           "points": 15
         },
         {
-          "task": "소문항 2: 원본 PDF 확인 필요",
+          "task": "달 채굴시설의 고장으로 발생한 파편이 B국 정부 탐사선을 파괴한 사안에서 우주손해배상책임협약상 절대책임·과실책임의 구분과 A국 책임 평가 (15점)",
           "outline": [],
           "points": 15
         }
       ],
-      "questionText": "원본 문항: 사용자 첨부 2026년 국제법 문제지, 제3문. 핵심 주제: 달 자원 채굴·우주조약·국제책임과 손해배상. 전문·수식·도표는 원본 PDF에서 확인할 것.",
+      "questionText": "1) [15점] 달에서 민간기업의 희토류 채굴과 A국의 배타적 관할권 주장, 민간활동의 국가 허가·지속적 감독과 국가책임을 외기권조약으로 판단 (15점)\n2) [15점] 달 채굴시설의 고장으로 발생한 파편이 B국 정부 탐사선을 파괴한 사안에서 우주손해배상책임협약상 절대책임·과실책임의 구분과 A국 책임 평가 (15점)",
       "summary": "[원본 확인] 2026년 국제법 제3문, 총 30점. 소문항: 15+15점. 주요 논점: 달 자원 채굴·우주조약·국제책임과 손해배상.",
       "keywords": [
         "달 자원 채굴",
@@ -26866,7 +26884,7 @@
           "revisionStatus": "조문별 누적요건·기초법리와 사실포섭·반론을 배점별로 확장. 조약/ICJ 공식 원전 확인.",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_2026_same_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -26882,7 +26900,7 @@
               "sourceLinks": 2
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 시험문제 PDF와 2026년 동일 과목 재게시 자료의 완전성 대조"
           }
         },
         {
@@ -26918,7 +26936,7 @@
           "revisionStatus": "조문별 누적요건·기초법리와 사실포섭·반론을 배점별로 확장. 조약/ICJ 공식 원전 확인.",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_2026_same_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -26934,7 +26952,7 @@
               "sourceLinks": 2
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 시험문제 PDF와 2026년 동일 과목 재게시 자료의 완전성 대조"
           }
         }
       ],
@@ -26943,11 +26961,11 @@
         "kind": "automated_completeness_and_consistency_only",
         "assessedAt": "2027-01-02",
         "partCount": 2,
-        "unresolvedQuestionTextCount": 2,
+        "unresolvedQuestionTextCount": 0,
         "parts": [
           {
             "part": 1,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_2026_same_exam_repost",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -26956,7 +26974,7 @@
           },
           {
             "part": 2,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_2026_same_exam_repost",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -26964,8 +26982,11 @@
             "primarySourceContentChecked": false
           }
         ],
-        "substantiveVerificationCompleted": false
-      }
+        "substantiveVerificationCompleted": false,
+        "questionRepostSource": "https://www.scribd.com/document/1092596364/%EA%B5%AD%EC%A0%9C%EB%B2%95-%EA%B3%B5%ED%86%B5-pdf",
+        "questionRepostStatus": "2026 국가5급(행정)·외교관 공통 국제법 문제지 공개 재게시와 요약 대조, 공식 PDF 직접 확인은 미완료"
+      },
+      "verificationNote": " 2027-01-02: 해당 시험 공통 국제법 문항 재게시 내용과 질문 요약·배점 대조. 공식 1차 원본과 독립 검증은 별도."
     },
     {
       "id": "econ-exam-2020-q1",
@@ -53105,7 +53126,7 @@
     "description": "전체 소문항의 목차·본문·배점·원문확인필요 표시·근거링크·그래프 현황을 형식상 점검한 기록이다. 공식 기출 PDF 및 원전 대조나 내용의 학술적 정확성 검증이 아니므로 완성모범답안 인증으로 표시하지 않는다.",
     "reviewedAt": "2027-01-02",
     "subquestionsReviewedStructurally": 198,
-    "unresolvedOriginalQuestionTexts": 26,
+    "unresolvedOriginalQuestionTexts": 19,
     "officialPrimarySourceLinkNotPresent": 111,
     "independentlyVerifiedOriginalTexts": 0,
     "repostedQuestionParaphrasesCrosschecked": 23,
