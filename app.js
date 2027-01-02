@@ -1965,7 +1965,7 @@
 
   function renderEssayParagraph(value){
     const paragraph=el("p","");
-    const chunks=String(value??"").split(/(\\*\\*[^*]+\\*\\*)/g);
+    const chunks=String(value??"").split(/(\*\*[^*]+\*\*)/g);
     chunks.forEach(chunk=>{
       if(chunk.startsWith("**")&&chunk.endsWith("**")&&chunk.length>4)
         paragraph.append(el("strong","",chunk.slice(2,-2)));
