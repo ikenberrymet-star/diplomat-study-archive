@@ -44,7 +44,7 @@ const info={
 };
 const escapeId=s=>encodeURIComponent(s).replaceAll("%","_");
 const linked=(parent,href,label,cls="")=>{const a=E("a",cls,label);a.href=href;parent.append(a);return a};
-function addTheory(target,item,exams){
+function addTheory(target,item,groupId){
  const card=E("article","theory");card.id="theory-"+escapeId(item.id);
  card.append(E("h4","",item.title+" — "+(item.author||"저자 확인 필요")));
  card.append(E("p","book",(item.year||"연도 미확인")+" · "+(item.originalTitle||"대표 저작 서지 확인 필요")));
@@ -55,7 +55,7 @@ function addTheory(target,item,exams){
  const related=(item.relatedIds||[]).map(id=>byId.get(id)).filter(x=>x&&x.type==="exam");
  if(related.length){const div=E("div","exam-bridge");div.append(E("h5","","기출로 연결"));related.slice(0,8).forEach(x=>linked(div,"./exam-library.html?subject="+encodeURIComponent(x.subject)+"&year="+x.year+"#"+x.id,x.year+" "+x.questionNumber+" · "+x.title));div.append(E("p","muted","관련성이 있다고 해서 출제기관이 이 학자를 정답 이론으로 지정했다는 의미는 아닙니다."));card.append(div);}
  if((item.sources||[]).length){const d=E("details","sources");d.append(E("summary","","저작·논문·근거 링크 보기"));const ul=E("ul");for(const source of item.sources){const li=E("li");if(/^https?:\/\//.test(source.url||""))linked(li,source.url,source.label||source.url);ul.append(li);}d.append(ul);card.append(d);}
- card.append(linked(E("div"),"#"+info[item.paradigm]?.id||"#realism","목차로 돌아가기","return"));target.append(card);
+ const up=E("div");linked(up,"#"+groupId,"패러다임 목차로 돌아가기","return");card.append(up);target.append(card);
 }
 for(const g of payload.irTheoryHierarchy||[]){
  const key=info[g.name]?g.name:"기타·횡단접근",meta=info[key],family=E("section","family");
@@ -69,7 +69,7 @@ for(const g of payload.irTheoryHierarchy||[]){
   section.append(E("h3","",branch.name),E("p","","아래 이론을 순서대로 읽고 핵심 가정과 설명 대상의 차이를 비교하세요."));
   const list=E("ul","index-list");
   entries.forEach(item=>{const li=E("li");linked(li,"#theory-"+escapeId(item.id),item.title+" ("+(item.author||"학자 미상")+")");li.append(E("small","",(item.year||"")+(item.originalTitle?" · "+item.originalTitle:"")));list.append(li);});
-  section.append(list);entries.forEach(item=>addTheory(section,item));family.append(section);side.append(linked(E("div"),"#"+bid,"　"+branch.name));no+=entries.length;
+  section.append(list);entries.forEach(item=>addTheory(section,item,meta.id));family.append(section);side.append(linked(E("div"),"#"+bid,"　"+branch.name));no+=entries.length;
  }
  if(no)root.append(family);
 }
