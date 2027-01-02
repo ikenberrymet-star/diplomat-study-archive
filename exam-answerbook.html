@@ -85,7 +85,7 @@
     else if(p?.task)article.append(txt("p","소문항 요약: "+p.task,"meta"));
     if(Array.isArray(a.outline)&&a.outline.length){const ol=document.createElement("ol");ol.className="outline";for(const line of a.outline)ol.append(txt("li",line));article.append(ol);}
     const paragraphs=Array.isArray(a.paragraphs)?a.paragraphs:[];
-    const isRoman=par=>/^[ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ]+\\.\\s+/.test(String(par));
+    const isRoman=par=>/^[ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ]+\.\s+/.test(String(par));
     const romanStart=paragraphs.findIndex(isRoman);
     const romanCount=paragraphs.filter(isRoman).length;
     let displayParagraphs=paragraphs;
