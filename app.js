@@ -1170,7 +1170,10 @@
     }
 
     if(item.verified===false)header.append(el("span","study-verify",item.type==="exam"?"원문 대조 필요":"검증 필요"));
-    if(item.type==="exam"&&item.sourceVerification)header.append(el("span","exam-original-confirmed","첨부 PDF 배점 확인"));
+    if(item.type==="exam"&&item.sourceVerification)header.append(el("span","exam-original-confirmed","기존 문제지 배점 확인 기록"));
+    if(item.type==="exam"&&item.examQualityAssessment?.unresolvedQuestionTextCount>0){
+      header.append(el("span","study-verify","원문 확인 필요 "+item.examQualityAssessment.unresolvedQuestionTextCount+"개"));
+    }
     if(item.type==="exam"&&item.essaySolutions?.length)header.append(el("span","exam-solution-complete","서술형 해설 "+item.essaySolutions.length+"개"));
     if(item.type==="exam"&&!item.essaySolutions?.length)header.append(el("span","exam-solution-pending","상세 해설 미작성"));
     if(item.subject==="국제정치학"&&item.type==="concept"&&item.relatedIds?.some(id=>id.startsWith("ir-exam-"))){
@@ -2282,7 +2285,10 @@
     if(item.type==="exam"&&item.sourceVerification){
       appendTextSection(area,"원본 PDF 검증 정보",item.sourceVerification+"\n원본 파일: "+(item.originalFile||"파일명 확인 필요")+(item.originalPdfHosted===false?"\n※ 현재 GitHub Pages에서 원본 PDF를 직접 내려받을 수는 없습니다. 첨부 ZIP에 원본이 보관되어 있습니다.":""));
       if(Array.isArray(item.examParts)&&item.examParts.length){
-        appendListSection(area,"원본에서 확인한 소문항 배점",item.examParts.map((part,i)=>(i+1)+") "+(part.points==null?"미확인":part.points+"점")+": "+(part.task||"문항 원문 참조")));
+        appendListSection(area,"등록된 소문항 배점 및 문제 요약(원문 검증과 별개)",item.examParts.map((part,i)=>(i+1)+") "+(part.points==null?"미확인":part.points+"점")+": "+(part.task||"문항 원문 참조")));
+      }
+      if(item.examQualityAssessment?.unresolvedQuestionTextCount>0){
+        area.append(el("p","status-warning","⚠ 이 문제의 소문항 "+item.examQualityAssessment.unresolvedQuestionTextCount+"개는 원문 질문 문구의 재확인이 필요합니다. 기존 PDF 배점 확인 기록이 개별 논증·계산·법적 근거의 검증을 뜻하지는 않습니다."));
       }
     }
     if(item.subject==="국제정치학"){
