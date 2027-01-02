@@ -3306,3 +3306,16 @@ dialog.modal[open] {
 .exam-script-recap-body{padding:13px 18px 3px;color:#3d5064}
 .exam-script-recap-body p{font-size:14px;line-height:1.85;text-indent:1em;margin:0 0 13px;word-break:keep-all}
 @media print{.exam-script-recap{display:none!important}}
+
+
+/* Roman numeral paragraphs lacking a distinct subheading are kept intact,
+   with their numeral aligned like a written exam answer. */
+.verified-essay-prose .exam-script-numbered-body{
+  font-size:inherit;line-height:inherit;
+  padding-left:1.75em;text-indent:-1.75em;
+  margin:1.3em 0 1.12em;word-break:keep-all;
+  white-space:pre-line;
+}
+.verified-essay-prose .exam-script-roman-number{font-weight:800;color:#204d75;margin-right:.28em}
+@media(max-width:650px){.verified-essay-prose .exam-script-numbered-body{font-size:inherit;line-height:inherit}}
+@media print{.verified-essay-prose .exam-script-numbered-body{font-size:inherit;line-height:inherit}}
