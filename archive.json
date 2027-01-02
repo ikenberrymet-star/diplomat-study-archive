@@ -25455,6 +25455,10 @@
         {
           "label": "공식 문제지 게시 목록(원본 PDF의 공식 배포처)",
           "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do"
+        },
+        {
+          "label": "2025년 해당 시험과목 문제지 비공식 공개 재게시(공식 원본 별도 대조 필요)",
+          "url": "https://www.scribd.com/document/982341015/250704-5%EA%B8%89-2%EC%B0%A8-%ED%96%89%EC%A0%95-%EA%B5%AD%EC%A0%9C%EB%B2%95"
         }
       ],
       "title": "영해 내 선박 범죄·저조노출지·해양경계",
@@ -25467,22 +25471,22 @@
       "verificationStatus": "첨부 원본 문제지 대문항·배점 대조 완료. 기존 수험용 해설·목차는 공식 채점기준 아님.",
       "examParts": [
         {
-          "task": "소문항 1: 원본 PDF 확인 필요",
+          "task": "A국 항구에서 출항해 A국 영해를 통항하는 B국 외국상선 안 범죄에 대해 A국이 형사관할권을 행사할 수 있는지 분석",
           "outline": [],
           "points": 10
         },
         {
-          "task": "소문항 2: 원본 PDF 확인 필요",
+          "task": "C·D국이 영유권을 다투는 고조시에도 잠기는 지형(밤섬)에 C국이 높이 150m 시설물을 설치한 경우 지형의 법적 지위와 영유권 주장 분석",
           "outline": [],
           "points": 15
         },
         {
-          "task": "소문항 3: 원본 PDF 확인 필요",
+          "task": "E국 EEZ 내에서 발생한 F국 선박과 E국 선박의 충돌·사망 사고에 관해 E국이 F국 선장을 형사기소할 수 있는지 검토",
           "outline": [],
           "points": 15
         }
       ],
-      "questionText": "원본 문항: 사용자 첨부 2025년 국제법 문제지, 제1문. 핵심 주제: 영해 내 선박 범죄·저조노출지·해양경계. 전문·수식·도표는 원본 PDF에서 확인할 것.",
+      "questionText": "1) [10점] A국 항구에서 출항해 A국 영해를 통항하는 B국 외국상선 안 범죄에 대해 A국이 형사관할권을 행사할 수 있는지 분석\n2) [15점] C·D국이 영유권을 다투는 고조시에도 잠기는 지형(밤섬)에 C국이 높이 150m 시설물을 설치한 경우 지형의 법적 지위와 영유권 주장 분석\n3) [15점] E국 EEZ 내에서 발생한 F국 선박과 E국 선박의 충돌·사망 사고에 관해 E국이 F국 선장을 형사기소할 수 있는지 검토",
       "summary": "[원본 확인] 2025년 국제법 제1문, 총 40점. 소문항: 10+15+15점. 주요 논점: 영해 내 선박 범죄·저조노출지·해양경계.",
       "keywords": [
         "영해 내 선박 범죄",
@@ -25561,7 +25565,7 @@
           "revisionStatus": "2025년 국제법 조문·법률요건·ICJ 판례의 사실관계 및 사안포섭 심화",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -25577,7 +25581,7 @@
               "sourceLinks": 1
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 채용시스템 기출 PDF의 문구·수치·제시문 원문 대조"
           }
         },
         {
@@ -25609,7 +25613,7 @@
           "revisionStatus": "2025년 국제법 조문·법률요건·ICJ 판례의 사실관계 및 사안포섭 심화",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -25625,7 +25629,7 @@
               "sourceLinks": 1
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 채용시스템 기출 PDF의 문구·수치·제시문 원문 대조"
           }
         },
         {
@@ -25656,7 +25660,7 @@
           "revisionStatus": "2025년 국제법 조문·법률요건·ICJ 판례의 사실관계 및 사안포섭 심화",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -25672,7 +25676,7 @@
               "sourceLinks": 1
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 채용시스템 기출 PDF의 문구·수치·제시문 원문 대조"
           }
         }
       ],
@@ -25681,11 +25685,11 @@
         "kind": "automated_completeness_and_consistency_only",
         "assessedAt": "2027-01-02",
         "partCount": 3,
-        "unresolvedQuestionTextCount": 3,
+        "unresolvedQuestionTextCount": 0,
         "parts": [
           {
             "part": 1,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -25694,7 +25698,7 @@
           },
           {
             "part": 2,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -25703,7 +25707,7 @@
           },
           {
             "part": 3,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -25711,8 +25715,11 @@
             "primarySourceContentChecked": false
           }
         ],
-        "substantiveVerificationCompleted": false
-      }
+        "substantiveVerificationCompleted": false,
+        "questionRepostSource": "https://www.scribd.com/document/982341015/250704-5%EA%B8%89-2%EC%B0%A8-%ED%96%89%EC%A0%95-%EA%B5%AD%EC%A0%9C%EB%B2%95",
+        "questionRepostStatus": "공개 재게시 문항을 요약·대조했으며 공식 원본의 세부내용 검증은 별개"
+      },
+      "verificationNote": " 2027-01-02: 공개 재게시 자료로 질문 취지·배점 요약을 재구성. 공식 PDF의 세부 제시문·자료 대조는 미완료."
     },
     {
       "id": "law-exam-2025-q2",
@@ -25726,6 +25733,10 @@
         {
           "label": "공식 문제지 게시 목록(원본 PDF의 공식 배포처)",
           "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do"
+        },
+        {
+          "label": "2025년 해당 시험과목 문제지 비공식 공개 재게시(공식 원본 별도 대조 필요)",
+          "url": "https://www.scribd.com/document/982341015/250704-5%EA%B8%89-2%EC%B0%A8-%ED%96%89%EC%A0%95-%EA%B5%AD%EC%A0%9C%EB%B2%95"
         }
       ],
       "title": "분리장벽 권고의견·자결권·강행규범과 조약",
@@ -25738,17 +25749,17 @@
       "verificationStatus": "첨부 원본 문제지 대문항·배점 대조 완료. 기존 수험용 해설·목차는 공식 채점기준 아님.",
       "examParts": [
         {
-          "task": "소문항 1: 원본 PDF 확인 필요",
+          "task": "점령지 분리장벽에 관한 ICJ 권고적 의견의 취지를 전제로 민족자결권의 법적 내용·행사 범위를 설명",
           "outline": [],
           "points": 15
         },
         {
-          "task": "소문항 2: 원본 PDF 확인 필요",
+          "task": "자결권의 대세적 의무·강행규범적 성격과 A국이 C국에 점령지 일부를 군사기지로 임대한 조약의 효력 평가",
           "outline": [],
           "points": 15
         }
       ],
-      "questionText": "원본 문항: 사용자 첨부 2025년 국제법 문제지, 제2문. 핵심 주제: 분리장벽 권고의견·자결권·강행규범과 조약. 전문·수식·도표는 원본 PDF에서 확인할 것.",
+      "questionText": "1) [15점] 점령지 분리장벽에 관한 ICJ 권고적 의견의 취지를 전제로 민족자결권의 법적 내용·행사 범위를 설명\n2) [15점] 자결권의 대세적 의무·강행규범적 성격과 A국이 C국에 점령지 일부를 군사기지로 임대한 조약의 효력 평가",
       "summary": "[원본 확인] 2025년 국제법 제2문, 총 30점. 소문항: 15+15점. 주요 논점: 분리장벽 권고의견·자결권·강행규범과 조약.",
       "keywords": [
         "분리장벽 권고의견",
@@ -25832,7 +25843,7 @@
           "revisionStatus": "2025년 국제법 조문·법률요건·ICJ 판례의 사실관계 및 사안포섭 심화",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -25848,7 +25859,7 @@
               "sourceLinks": 2
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 채용시스템 기출 PDF의 문구·수치·제시문 원문 대조"
           }
         },
         {
@@ -25887,7 +25898,7 @@
           "revisionStatus": "2025년 국제법 조문·법률요건·ICJ 판례의 사실관계 및 사안포섭 심화",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -25903,7 +25914,7 @@
               "sourceLinks": 3
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 채용시스템 기출 PDF의 문구·수치·제시문 원문 대조"
           }
         }
       ],
@@ -25912,11 +25923,11 @@
         "kind": "automated_completeness_and_consistency_only",
         "assessedAt": "2027-01-02",
         "partCount": 2,
-        "unresolvedQuestionTextCount": 2,
+        "unresolvedQuestionTextCount": 0,
         "parts": [
           {
             "part": 1,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -25925,7 +25936,7 @@
           },
           {
             "part": 2,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -25933,8 +25944,11 @@
             "primarySourceContentChecked": false
           }
         ],
-        "substantiveVerificationCompleted": false
-      }
+        "substantiveVerificationCompleted": false,
+        "questionRepostSource": "https://www.scribd.com/document/982341015/250704-5%EA%B8%89-2%EC%B0%A8-%ED%96%89%EC%A0%95-%EA%B5%AD%EC%A0%9C%EB%B2%95",
+        "questionRepostStatus": "공개 재게시 문항을 요약·대조했으며 공식 원본의 세부내용 검증은 별개"
+      },
+      "verificationNote": " 2027-01-02: 공개 재게시 자료로 질문 취지·배점 요약을 재구성. 공식 PDF의 세부 제시문·자료 대조는 미완료."
     },
     {
       "id": "law-exam-2025-q3",
@@ -25948,6 +25962,10 @@
         {
           "label": "공식 문제지 게시 목록(원본 PDF의 공식 배포처)",
           "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do"
+        },
+        {
+          "label": "2025년 해당 시험과목 문제지 비공식 공개 재게시(공식 원본 별도 대조 필요)",
+          "url": "https://www.scribd.com/document/982341015/250704-5%EA%B8%89-2%EC%B0%A8-%ED%96%89%EC%A0%95-%EA%B5%AD%EC%A0%9C%EB%B2%95"
         }
       ],
       "title": "기후변화·국가책임과 해양법의 의무",
@@ -25960,17 +25978,17 @@
       "verificationStatus": "첨부 원본 문제지 대문항·배점 대조 완료. 기존 수험용 해설·목차는 공식 채점기준 아님.",
       "examParts": [
         {
-          "task": "소문항 1: 원본 PDF 확인 필요",
+          "task": "태평양 소도서국 3개국이 설립한 기후 관련 국제기구가 ICJ에 권고적 의견을 요청할 권한을 갖는지 평가",
           "outline": [],
           "points": 10
         },
         {
-          "task": "소문항 2: 원본 PDF 확인 필요",
+          "task": "기후변화에 관한 관습국제법상 예방·주의·협력 등 국가의무를 관련 국제환경법 원칙으로 설명",
           "outline": [],
           "points": 20
         }
       ],
-      "questionText": "원본 문항: 사용자 첨부 2025년 국제법 문제지, 제3문. 핵심 주제: 기후변화·국가책임과 해양법의 의무. 전문·수식·도표는 원본 PDF에서 확인할 것.",
+      "questionText": "1) [10점] 태평양 소도서국 3개국이 설립한 기후 관련 국제기구가 ICJ에 권고적 의견을 요청할 권한을 갖는지 평가\n2) [20점] 기후변화에 관한 관습국제법상 예방·주의·협력 등 국가의무를 관련 국제환경법 원칙으로 설명",
       "summary": "[원본 확인] 2025년 국제법 제3문, 총 30점. 소문항: 10+20점. 주요 논점: 기후변화·국가책임과 해양법의 의무.",
       "keywords": [
         "기후변화",
@@ -26048,7 +26066,7 @@
           "revisionStatus": "2025년 국제법 조문·법률요건·ICJ 판례의 사실관계 및 사안포섭 심화",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -26064,7 +26082,7 @@
               "sourceLinks": 1
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 채용시스템 기출 PDF의 문구·수치·제시문 원문 대조"
           }
         },
         {
@@ -26102,7 +26120,7 @@
           "revisionStatus": "2025년 국제법 조문·법률요건·ICJ 판례의 사실관계 및 사안포섭 심화",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -26118,7 +26136,7 @@
               "sourceLinks": 2
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 채용시스템 기출 PDF의 문구·수치·제시문 원문 대조"
           }
         }
       ],
@@ -26127,11 +26145,11 @@
         "kind": "automated_completeness_and_consistency_only",
         "assessedAt": "2027-01-02",
         "partCount": 2,
-        "unresolvedQuestionTextCount": 2,
+        "unresolvedQuestionTextCount": 0,
         "parts": [
           {
             "part": 1,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -26140,7 +26158,7 @@
           },
           {
             "part": 2,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -26148,8 +26166,11 @@
             "primarySourceContentChecked": false
           }
         ],
-        "substantiveVerificationCompleted": false
-      }
+        "substantiveVerificationCompleted": false,
+        "questionRepostSource": "https://www.scribd.com/document/982341015/250704-5%EA%B8%89-2%EC%B0%A8-%ED%96%89%EC%A0%95-%EA%B5%AD%EC%A0%9C%EB%B2%95",
+        "questionRepostStatus": "공개 재게시 문항을 요약·대조했으며 공식 원본의 세부내용 검증은 별개"
+      },
+      "verificationNote": " 2027-01-02: 공개 재게시 자료로 질문 취지·배점 요약을 재구성. 공식 PDF의 세부 제시문·자료 대조는 미완료."
     },
     {
       "id": "law-exam-2026-q1",
@@ -39232,6 +39253,10 @@
         {
           "label": "공식 문제지 게시 목록(원본 PDF의 공식 배포처)",
           "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do"
+        },
+        {
+          "label": "2025년 해당 시험과목 문제지 비공식 공개 재게시(공식 원본 별도 대조 필요)",
+          "url": "https://www.scribd.com/document/1038106074/250704-5%EA%B8%89-2%EC%B0%A8-%EC%99%B8%EA%B5%90-%EA%B2%BD%EC%A0%9C%ED%95%99"
         }
       ],
       "title": "주택 임대료 상한·보조금·사회후생",
@@ -39244,22 +39269,22 @@
       "verificationStatus": "첨부 원본 문제지 대문항·배점 대조 완료. 기존 수험용 해설·목차는 공식 채점기준 아님.",
       "examParts": [
         {
-          "task": "소문항 1: 원본 PDF 확인 필요",
+          "task": "주택시장 공급 P=Q_s+40·수요 P=−2Q_d+160에서 임대료 상한 60 시행 시 초과수요를 해소할 임대인 단위보조금 산정",
           "outline": [],
           "points": 10
         },
         {
-          "task": "소문항 2: 원본 PDF 확인 필요",
+          "task": "임대료 상한 95와 단위당 세금 30을 동시에 시행할 때 임대인의 실수취가격·세입자 지불가격과 조세귀착 계산",
           "outline": [],
           "points": 15
         },
         {
-          "task": "소문항 3: 원본 PDF 확인 필요",
+          "task": "제1·2소문항에서 검토한 정책 I·II의 사회후생 효과 비교",
           "outline": [],
           "points": 10
         }
       ],
-      "questionText": "원본 문항: 사용자 첨부 2025년 경제학 문제지, 제1문. 핵심 주제: 주택 임대료 상한·보조금·사회후생. 전문·수식·도표는 원본 PDF에서 확인할 것.",
+      "questionText": "1) [10점] 주택시장 공급 P=Q_s+40·수요 P=−2Q_d+160에서 임대료 상한 60 시행 시 초과수요를 해소할 임대인 단위보조금 산정\n2) [15점] 임대료 상한 95와 단위당 세금 30을 동시에 시행할 때 임대인의 실수취가격·세입자 지불가격과 조세귀착 계산\n3) [10점] 제1·2소문항에서 검토한 정책 I·II의 사회후생 효과 비교",
       "summary": "[원본 확인] 2025년 경제학 제1문, 총 35점. 소문항: 10+15+10점. 주요 논점: 주택 임대료 상한·보조금·사회후생.",
       "keywords": [
         "주택 임대료 상한",
@@ -39540,7 +39565,7 @@
           "revisionStatus": "2025년 기출 계산식의 연립·원단위 검산 및 그래프를 포함한 상세 논증",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -39556,7 +39581,7 @@
               "sourceLinks": 1
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 채용시스템 기출 PDF의 문구·수치·제시문 원문 대조"
           }
         },
         {
@@ -39587,7 +39612,7 @@
           "revisionStatus": "2025년 기출 계산식의 연립·원단위 검산 및 그래프를 포함한 상세 논증",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -39603,7 +39628,7 @@
               "sourceLinks": 1
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 채용시스템 기출 PDF의 문구·수치·제시문 원문 대조"
           }
         },
         {
@@ -39865,7 +39890,7 @@
           ],
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -39881,7 +39906,7 @@
               "sourceLinks": 1
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 채용시스템 기출 PDF의 문구·수치·제시문 원문 대조"
           }
         }
       ],
@@ -39890,11 +39915,11 @@
         "kind": "automated_completeness_and_consistency_only",
         "assessedAt": "2027-01-02",
         "partCount": 3,
-        "unresolvedQuestionTextCount": 3,
+        "unresolvedQuestionTextCount": 0,
         "parts": [
           {
             "part": 1,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -39903,7 +39928,7 @@
           },
           {
             "part": 2,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -39912,7 +39937,7 @@
           },
           {
             "part": 3,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -39920,8 +39945,11 @@
             "primarySourceContentChecked": false
           }
         ],
-        "substantiveVerificationCompleted": false
-      }
+        "substantiveVerificationCompleted": false,
+        "questionRepostSource": "https://www.scribd.com/document/1038106074/250704-5%EA%B8%89-2%EC%B0%A8-%EC%99%B8%EA%B5%90-%EA%B2%BD%EC%A0%9C%ED%95%99",
+        "questionRepostStatus": "공개 재게시 문항을 요약·대조했으며 공식 원본의 세부내용 검증은 별개"
+      },
+      "verificationNote": " 2027-01-02: 공개 재게시 자료로 질문 취지·배점 요약을 재구성. 공식 PDF의 세부 제시문·자료 대조는 미완료."
     },
     {
       "id": "econ-exam-2025-q2",
@@ -39935,6 +39963,10 @@
         {
           "label": "공식 문제지 게시 목록(원본 PDF의 공식 배포처)",
           "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do"
+        },
+        {
+          "label": "2025년 해당 시험과목 문제지 비공식 공개 재게시(공식 원본 별도 대조 필요)",
+          "url": "https://www.scribd.com/document/1038106074/250704-5%EA%B8%89-2%EC%B0%A8-%EC%99%B8%EA%B5%90-%EA%B2%BD%EC%A0%9C%ED%95%99"
         }
       ],
       "title": "필립스곡선·오쿤 법칙·인플레이션 기대",
@@ -39947,22 +39979,22 @@
       "verificationStatus": "첨부 원본 문제지 대문항·배점 대조 완료. 기존 수험용 해설·목차는 공식 채점기준 아님.",
       "examParts": [
         {
-          "task": "소문항 1: 원본 PDF 확인 필요",
+          "task": "기대인플레이션 부가 필립스곡선 π=πᵉ−β(u−uⁿ), 자연실업률 5%, β=0.4의 단기·장기 관계 설명과 도해",
           "outline": [],
           "points": 10
         },
         {
-          "task": "소문항 2: 원본 PDF 확인 필요",
+          "task": "필립스곡선·오쿤 법칙(성장률=3%−2×실업률 변화)을 이용한 인플레이션 5%p 인하의 실업·성장 손실 및 희생률 계산",
           "outline": [],
           "points": 15
         },
         {
-          "task": "소문항 3: 원본 PDF 확인 필요",
+          "task": "초기 인플레이션 10%를 5%로 낮추는 고통 없는 디스인플레이션의 기대조정 가능성과 전제 분석",
           "outline": [],
           "points": 10
         }
       ],
-      "questionText": "원본 문항: 사용자 첨부 2025년 경제학 문제지, 제2문. 핵심 주제: 필립스곡선·오쿤 법칙·인플레이션 기대. 전문·수식·도표는 원본 PDF에서 확인할 것.",
+      "questionText": "1) [10점] 기대인플레이션 부가 필립스곡선 π=πᵉ−β(u−uⁿ), 자연실업률 5%, β=0.4의 단기·장기 관계 설명과 도해\n2) [15점] 필립스곡선·오쿤 법칙(성장률=3%−2×실업률 변화)을 이용한 인플레이션 5%p 인하의 실업·성장 손실 및 희생률 계산\n3) [10점] 초기 인플레이션 10%를 5%로 낮추는 고통 없는 디스인플레이션의 기대조정 가능성과 전제 분석",
       "summary": "[원본 확인] 2025년 경제학 제2문, 총 35점. 소문항: 10+15+10점. 주요 논점: 필립스곡선·오쿤 법칙·인플레이션 기대.",
       "keywords": [
         "필립스곡선",
@@ -40139,7 +40171,7 @@
           "revisionStatus": "2025년 기출 계산식의 연립·원단위 검산 및 그래프를 포함한 상세 논증",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -40155,7 +40187,7 @@
               "sourceLinks": 1
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 채용시스템 기출 PDF의 문구·수치·제시문 원문 대조"
           }
         },
         {
@@ -40507,7 +40539,7 @@
           ],
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -40523,7 +40555,7 @@
               "sourceLinks": 1
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 채용시스템 기출 PDF의 문구·수치·제시문 원문 대조"
           }
         },
         {
@@ -40555,7 +40587,7 @@
           "revisionStatus": "2025년 기출 계산식의 연립·원단위 검산 및 그래프를 포함한 상세 논증",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -40571,7 +40603,7 @@
               "sourceLinks": 1
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 채용시스템 기출 PDF의 문구·수치·제시문 원문 대조"
           }
         }
       ],
@@ -40580,11 +40612,11 @@
         "kind": "automated_completeness_and_consistency_only",
         "assessedAt": "2027-01-02",
         "partCount": 3,
-        "unresolvedQuestionTextCount": 3,
+        "unresolvedQuestionTextCount": 0,
         "parts": [
           {
             "part": 1,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -40593,7 +40625,7 @@
           },
           {
             "part": 2,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -40602,7 +40634,7 @@
           },
           {
             "part": 3,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -40610,8 +40642,11 @@
             "primarySourceContentChecked": false
           }
         ],
-        "substantiveVerificationCompleted": false
-      }
+        "substantiveVerificationCompleted": false,
+        "questionRepostSource": "https://www.scribd.com/document/1038106074/250704-5%EA%B8%89-2%EC%B0%A8-%EC%99%B8%EA%B5%90-%EA%B2%BD%EC%A0%9C%ED%95%99",
+        "questionRepostStatus": "공개 재게시 문항을 요약·대조했으며 공식 원본의 세부내용 검증은 별개"
+      },
+      "verificationNote": " 2027-01-02: 공개 재게시 자료로 질문 취지·배점 요약을 재구성. 공식 PDF의 세부 제시문·자료 대조는 미완료."
     },
     {
       "id": "econ-exam-2025-q3",
@@ -40625,6 +40660,10 @@
         {
           "label": "공식 문제지 게시 목록(원본 PDF의 공식 배포처)",
           "url": "https://gongmuwon.gosi.kr/oprut/EvmArDescriptionPrblmLst.do"
+        },
+        {
+          "label": "2025년 해당 시험과목 문제지 비공식 공개 재게시(공식 원본 별도 대조 필요)",
+          "url": "https://www.scribd.com/document/1038106074/250704-5%EA%B8%89-2%EC%B0%A8-%EC%99%B8%EA%B5%90-%EA%B2%BD%EC%A0%9C%ED%95%99"
         }
       ],
       "title": "유위험 이자율평가(UIP)·기대환율과 통화정책",
@@ -40637,22 +40676,22 @@
       "verificationStatus": "첨부 원본 문제지 대문항·배점 대조 완료. 기존 수험용 해설·목차는 공식 채점기준 아님.",
       "examParts": [
         {
-          "task": "소문항 1: 원본 PDF 확인 필요",
+          "task": "원/달러 환율과 한미 단기금리·미래 환율기대에 관한 유위험 이자율평가(UIP) 성립 가정과 균형관계 도출",
           "outline": [],
           "points": 10
         },
         {
-          "task": "소문항 2: 원본 PDF 확인 필요",
+          "task": "미국이 t시점에 t+2의 금리인상을 예고할 때 현재 원/달러 환율의 반응을 UIP 관점에서 설명",
           "outline": [],
           "points": 10
         },
         {
-          "task": "소문항 3: 원본 PDF 확인 필요",
+          "task": "미래 미국 금리인상 발표로 인한 원/달러 환율 변동을 완화하기 위한 한국은행의 금리정책과 유의사항 분석",
           "outline": [],
           "points": 10
         }
       ],
-      "questionText": "원본 문항: 사용자 첨부 2025년 경제학 문제지, 제3문. 핵심 주제: 유위험 이자율평가(UIP)·기대환율과 통화정책. 전문·수식·도표는 원본 PDF에서 확인할 것.",
+      "questionText": "1) [10점] 원/달러 환율과 한미 단기금리·미래 환율기대에 관한 유위험 이자율평가(UIP) 성립 가정과 균형관계 도출\n2) [10점] 미국이 t시점에 t+2의 금리인상을 예고할 때 현재 원/달러 환율의 반응을 UIP 관점에서 설명\n3) [10점] 미래 미국 금리인상 발표로 인한 원/달러 환율 변동을 완화하기 위한 한국은행의 금리정책과 유의사항 분석",
       "summary": "[원본 확인] 2025년 경제학 제3문, 총 30점. 소문항: 10+10+10점. 주요 논점: 유위험 이자율평가(UIP)·기대환율과 통화정책.",
       "keywords": [
         "유위험 이자율평가(UIP)",
@@ -40756,7 +40795,7 @@
           "revisionStatus": "2025년 기출 계산식의 연립·원단위 검산 및 그래프를 포함한 상세 논증",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -40772,7 +40811,7 @@
               "sourceLinks": 1
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 채용시스템 기출 PDF의 문구·수치·제시문 원문 대조"
           }
         },
         {
@@ -40804,7 +40843,7 @@
           "revisionStatus": "2025년 기출 계산식의 연립·원단위 검산 및 그래프를 포함한 상세 논증",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -40820,7 +40859,7 @@
               "sourceLinks": 1
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 채용시스템 기출 PDF의 문구·수치·제시문 원문 대조"
           }
         },
         {
@@ -40852,7 +40891,7 @@
           "revisionStatus": "2025년 기출 계산식의 연립·원단위 검산 및 그래프를 포함한 상세 논증",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
-            "originalQuestionText": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionText": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "essayExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -40868,7 +40907,7 @@
               "sourceLinks": 1
             },
             "reviewedAt": "2027-01-02",
-            "requiredNextCheck": "공식 문제지에서 해당 소문항 원문·조건·배점 재대조"
+            "requiredNextCheck": "공식 채용시스템 기출 PDF의 문구·수치·제시문 원문 대조"
           }
         }
       ],
@@ -40877,11 +40916,11 @@
         "kind": "automated_completeness_and_consistency_only",
         "assessedAt": "2027-01-02",
         "partCount": 3,
-        "unresolvedQuestionTextCount": 3,
+        "unresolvedQuestionTextCount": 0,
         "parts": [
           {
             "part": 1,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -40890,7 +40929,7 @@
           },
           {
             "part": 2,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -40899,7 +40938,7 @@
           },
           {
             "part": 3,
-            "originalQuestionStatus": "not_reproduced_requires_official_pdf_comparison",
+            "originalQuestionStatus": "paraphrase_crosschecked_with_public_unofficial_exam_repost",
             "answerExists": true,
             "outlineExists": true,
             "pointsConsistent": true,
@@ -40907,8 +40946,11 @@
             "primarySourceContentChecked": false
           }
         ],
-        "substantiveVerificationCompleted": false
-      }
+        "substantiveVerificationCompleted": false,
+        "questionRepostSource": "https://www.scribd.com/document/1038106074/250704-5%EA%B8%89-2%EC%B0%A8-%EC%99%B8%EA%B5%90-%EA%B2%BD%EC%A0%9C%ED%95%99",
+        "questionRepostStatus": "공개 재게시 문항을 요약·대조했으며 공식 원본의 세부내용 검증은 별개"
+      },
+      "verificationNote": " 2027-01-02: 공개 재게시 자료로 질문 취지·배점 요약을 재구성. 공식 PDF의 세부 제시문·자료 대조는 미완료."
     },
     {
       "id": "econ-exam-2026-q1",
@@ -53007,10 +53049,10 @@
     "description": "전체 소문항의 목차·본문·배점·원문확인필요 표시·근거링크·그래프 현황을 형식상 점검한 기록이다. 공식 기출 PDF 및 원전 대조나 내용의 학술적 정확성 검증이 아니므로 완성모범답안 인증으로 표시하지 않는다.",
     "reviewedAt": "2027-01-02",
     "subquestionsReviewedStructurally": 198,
-    "unresolvedOriginalQuestionTexts": 62,
+    "unresolvedOriginalQuestionTexts": 46,
     "officialPrimarySourceLinkNotPresent": 111,
     "independentlyVerifiedOriginalTexts": 0,
-    "repostedQuestionParaphrasesCrosschecked": 7,
+    "repostedQuestionParaphrasesCrosschecked": 23,
     "repostedQuestionSourceUnofficial": true
   }
 }
