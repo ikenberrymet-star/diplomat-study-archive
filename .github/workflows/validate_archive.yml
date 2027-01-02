@@ -6,6 +6,12 @@ on:
       - "archive.json"
       - "app.js"
       - "exam-answerbook.html"
+      - "exam-library.html"
+      - "theory-map.html"
+      - "economics-guide.html"
+      - "economics-curriculum.json"
+      - "index.html"
+      - "scripts/validate_study_portal.py"
       - "scripts/validate_archive.py"
       - ".github/workflows/validate_archive.yml"
   pull_request:
@@ -13,6 +19,12 @@ on:
       - "archive.json"
       - "app.js"
       - "exam-answerbook.html"
+      - "exam-library.html"
+      - "theory-map.html"
+      - "economics-guide.html"
+      - "economics-curriculum.json"
+      - "index.html"
+      - "scripts/validate_study_portal.py"
       - "scripts/validate_archive.py"
       - ".github/workflows/validate_archive.yml"
 
@@ -28,6 +40,13 @@ jobs:
           python-version: "3.11"
       - name: Validate archive JSON and scores
         run: python scripts/validate_archive.py
+      - name: Validate study portal, theory links and chapter curriculum
+        run: python scripts/validate_study_portal.py
+      - name: Check new study screens JavaScript syntax
+        run: |
+          node --check /tmp/check_exam-library.js
+          node --check /tmp/check_theory-map.js
+          node --check /tmp/check_economics-guide.js
       - name: Check frontend JavaScript syntax
         run: node --check app.js
       - name: Check answerbook inline JavaScript syntax
