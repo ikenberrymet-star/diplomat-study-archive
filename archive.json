@@ -26642,8 +26642,8 @@
           ],
           "kind": "독립 작성된 수험용 해설",
           "status": "원문 기출·공식 조약/판례와 대조하여 작성; 공식 채점표 아님",
-          "revisionGrade": "원전 대조 보강",
-          "revisionStatus": "조문별 누적요건·기초법리와 사실포섭·반론을 배점별로 확장. 조약/ICJ 공식 원전 확인.",
+          "revisionGrade": "심화 개정",
+          "revisionStatus": "원전 대조 보강",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
             "originalQuestionText": "paraphrase_crosschecked_with_public_2026_same_exam_repost",
@@ -26656,10 +26656,10 @@
             "examPdfDirectlyComparedInCurrentReview": false,
             "fullScholarlyAccuracyCertified": false,
             "counts": {
-              "paragraphs": 7,
-              "characters": 1642,
+              "paragraphs": 4,
+              "characters": 1010,
               "graphs": 0,
-              "sourceLinks": 4
+              "sourceLinks": 6
             },
             "reviewedAt": "2027-01-02",
             "requiredNextCheck": "공식 시험문제 PDF와 2026년 동일 과목 재게시 자료의 완전성 대조"
@@ -26753,7 +26753,7 @@
               "paragraphs": 6,
               "characters": 1013,
               "graphs": 0,
-              "sourceLinks": 4
+              "sourceLinks": 5
             },
             "reviewedAt": "2027-01-02",
             "requiredNextCheck": "공식 시험문제 PDF와 2026년 동일 과목 재게시 자료의 완전성 대조"
@@ -27061,10 +27061,10 @@
             "examPdfDirectlyComparedInCurrentReview": false,
             "fullScholarlyAccuracyCertified": false,
             "counts": {
-              "paragraphs": 8,
-              "characters": 1584,
+              "paragraphs": 9,
+              "characters": 1917,
               "graphs": 0,
-              "sourceLinks": 2
+              "sourceLinks": 3
             },
             "reviewedAt": "2027-01-02",
             "requiredNextCheck": "공식 시험문제 PDF와 2026년 동일 과목 재게시 자료의 완전성 대조"
@@ -38026,8 +38026,8 @@
             }
           ],
           "status": "원본 공식 시험지 수식·그래프와 단계별 미분·후생계산 대조",
-          "revisionGrade": "공식 구분 보강",
-          "revisionStatus": "2024년 경제학 수요·공급·수요독점·후생과 RBC 효용 최적화의 단계별 해설",
+          "revisionGrade": "심화 개정",
+          "revisionStatus": "공식 구분 보강",
           "qualityAssessment": {
             "reviewType": "automated_structural_review_not_substantive_validation",
             "originalQuestionText": "summary_registered_full_wording_not_independently_verified",
@@ -38040,8 +38040,8 @@
             "examPdfDirectlyComparedInCurrentReview": false,
             "fullScholarlyAccuracyCertified": false,
             "counts": {
-              "paragraphs": 6,
-              "characters": 840,
+              "paragraphs": 4,
+              "characters": 779,
               "graphs": 0,
               "sourceLinks": 1
             },
@@ -42642,8 +42642,8 @@
             "examPdfDirectlyComparedInCurrentReview": false,
             "fullScholarlyAccuracyCertified": false,
             "counts": {
-              "paragraphs": 7,
-              "characters": 1446,
+              "paragraphs": 8,
+              "characters": 1697,
               "graphs": 1,
               "sourceLinks": 1
             },
