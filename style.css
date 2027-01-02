@@ -3319,3 +3319,20 @@ dialog.modal[open] {
 .verified-essay-prose .exam-script-roman-number{font-weight:800;color:#204d75;margin-right:.28em}
 @media(max-width:650px){.verified-essay-prose .exam-script-numbered-body{font-size:inherit;line-height:inherit}}
 @media print{.verified-essay-prose .exam-script-numbered-body{font-size:inherit;line-height:inherit}}
+
+
+.exam-evidence-review{
+  margin:14px 0 18px;
+  padding:0;
+  border:1px solid #cbdce9;
+  border-radius:8px;
+  background:#f7fbff;
+  font-size:13px;
+  line-height:1.75;
+  color:#314d66;
+}
+.exam-evidence-review summary{padding:10px 14px;cursor:pointer;font-weight:700}
+.exam-evidence-review ul{padding:0 19px 10px 33px;margin:0}
+.exam-evidence-review li{margin:4px 0}
+.exam-evidence-review p{margin:8px 15px 13px}
+@media print{.exam-evidence-review{display:none!important}}
