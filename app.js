@@ -1971,12 +1971,16 @@
     if(!raw)return;
     const matched=raw.match(/^([ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ]+\.)\s+(.{2,65}?)\.\s+([\s\S]+)$/u);
     let body=raw;
+    const romanOnly=!matched?raw.match(/^([ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ]+\.)\s+([\s\S]+)$/u):null;
     if(matched){
       const section=el("h5","exam-script-section-heading",matched[1]+" "+matched[2]);
       container.append(section);
       body=matched[3];
+    }else if(romanOnly){
+      body=romanOnly[2];
     }
-    const p=el("p",matched?"exam-script-section-body":"exam-script-paragraph");
+    const p=el("p",matched?"exam-script-section-body":romanOnly?"exam-script-numbered-body":"exam-script-paragraph");
+    if(romanOnly)p.append(el("strong","exam-script-roman-number",romanOnly[1]+" "));
     const chunks=body.split(/(\*\*[^*]+\*\*)/g);
     chunks.forEach(chunk=>{
       if(chunk.startsWith("**")&&chunk.endsWith("**")&&chunk.length>4){
